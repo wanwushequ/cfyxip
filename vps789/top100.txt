@@ -1,4 +1,4 @@
-162.159.198.1:443#VPS789优选域名 TOP100 | 11-29 07:12 | BestCF.pages.dev
+162.159.198.1:443#VPS789优选域名 TOP100 | 11-29 07:42 | BestCF.pages.dev
 cfyx.aliyun.20237737.xyz:443#VPS789优选 | cfyx.aliyun.20237737.xyz
 youxuan.cf.123456.xyz:443#VPS789优选 | youxuan.cf.123456.xyz
 cfsaas.080112.xyz:443#VPS789优选 | cfsaas.080112.xyz
@@ -83,7 +83,6 @@ staticdelivery.nexusmods.com:443#VPS789优选 | staticdelivery.nexusmods.com
 cfvip.cf.3666888.xyz:443#VPS789优选 | cfvip.cf.3666888.xyz
 cf.254301.xyz:443#VPS789优选 | cf.254301.xyz
 yg9.ygkkk.dpdns.org:443#VPS789优选 | yg9.ygkkk.dpdns.org
-www.galgamex.net:443#VPS789优选 | www.galgamex.net
 imooo.de:443#VPS789优选 | imooo.de
 www.vastnovel.com:443#VPS789优选 | www.vastnovel.com
 www.akasantech.com:443#VPS789优选 | www.akasantech.com
@@ -93,6 +92,7 @@ cfip-ct.stoeaves.us.ci:443#VPS789优选 | cfip-ct.stoeaves.us.ci
 play.mc.js.cool:443#VPS789优选 | play.mc.js.cool
 cf.qq.ms:443#VPS789优选 | cf.qq.ms
 cdn.fiatnorm.us.kg:443#VPS789优选 | cdn.fiatnorm.us.kg
+www.galgamex.net:443#VPS789优选 | www.galgamex.net
 www.shopify.com:443#VPS789优选 | www.shopify.com
 serviceshub.samsclub.com:443#VPS789优选 | serviceshub.samsclub.com
 sanwang.cf.3666888.xyz:443#VPS789优选 | sanwang.cf.3666888.xyz
