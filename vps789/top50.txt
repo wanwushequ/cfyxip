@@ -1,4 +1,4 @@
-162.159.198.1:443#VPS789优选域名 TOP50 | 11-29 04:42 | BestCF.pages.dev
+162.159.198.1:443#VPS789优选域名 TOP50 | 11-29 05:12 | BestCF.pages.dev
 cfyx.aliyun.20237737.xyz:443#VPS789优选 | cfyx.aliyun.20237737.xyz
 youxuan.cf.123456.xyz:443#VPS789优选 | youxuan.cf.123456.xyz
 cfsaas.080112.xyz:443#VPS789优选 | cfsaas.080112.xyz
@@ -22,6 +22,7 @@ cfplus.255520.xyz:443#VPS789优选 | cfplus.255520.xyz
 www.carousell.sg:443#VPS789优选 | www.carousell.sg
 dongbanghong.com:443#VPS789优选 | dongbanghong.com
 prizepicks.com:443#VPS789优选 | prizepicks.com
+cf.553314.xyz:443#VPS789优选 | cf.553314.xyz
 1.cloudflare.19931110.xyz:443#VPS789优选 | 1.cloudflare.19931110.xyz
 cf.xreak.top:443#VPS789优选 | cf.xreak.top
 cloudflare.19931110.xyz:443#VPS789优选 | cloudflare.19931110.xyz
@@ -45,7 +46,6 @@ www.mlkj888.com:443#VPS789优选 | www.mlkj888.com
 china-telecom.cname.cloudflare.468123.xyz:443#VPS789优选 | china-telecom.cname.cloudflare.468123.xyz
 china-mobile.cname.cloudflare.468123.xyz:443#VPS789优选 | china-mobile.cname.cloudflare.468123.xyz
 shanghai.mfa.gov.ua:443#VPS789优选 | shanghai.mfa.gov.ua
-cf.553314.xyz:443#VPS789优选 | cf.553314.xyz
 cf.cloudflare.182682.xyz:443#VPS789优选 | cf.cloudflare.182682.xyz
 cdn1.jwcmdr.top:443#VPS789优选 | cdn1.jwcmdr.top
 down.anycast.mom:443#VPS789优选 | down.anycast.mom
