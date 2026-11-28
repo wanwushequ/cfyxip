@@ -24,13 +24,13 @@ prizepicks.com
 1.cloudflare.19931110.xyz
 cf.xreak.top
 cloudflare.19931110.xyz
+mail.notion.com
 comet57.cf.090227.xyz
 doordash.com
 delta68.cf.090227.xyz
 dianomi.com
 w3.org
 investor.apple.com
-mail.notion.com
 ip.skk.moe
 mfa.gov.ua
 linear.app
@@ -191,10 +191,10 @@ store.rg-adguard.net
 app.rebase.tv
 zero-trust-client.cloudflareclient.com
 moegirl.icu
-gateway.ipfsscan.io
 img.dexbug.com
 upfile.live
 www.5199dy.com
+xx.knit.bid
 cf.legspcpd.top
 i.loli.net
-japan.com
+gateway.ipfsscan.io
