@@ -165,6 +165,7 @@ cloudflare.tv
 yg4.ygkkk.dpdns.org
 yg5.ygkkk.dpdns.org
 bizclikmedia.com
+cfyx.sjzhk.top
 tajikistan.mfa.gov.ua
 www.cancilleria.gov.co
 virtualcommtraining.verizon.com
@@ -183,7 +184,6 @@ blog.cloudflare.com
 video.ouo.chat
 cf.cf.636949.xyz
 n8n.io
-cfyx.sjzhk.top
 cf.mon3tr.top
 cf.v8.longsays.com
 v.recipes
