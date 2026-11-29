@@ -82,6 +82,7 @@ staticdelivery.nexusmods.com
 cfvip.cf.3666888.xyz
 cf.254301.xyz
 yg9.ygkkk.dpdns.org
+www.galgamex.net
 imooo.de
 www.vastnovel.com
 www.akasantech.com
@@ -91,7 +92,6 @@ cfip-ct.stoeaves.us.ci
 play.mc.js.cool
 cf.qq.ms
 cdn.fiatnorm.us.kg
-www.galgamex.net
 www.shopify.com
 serviceshub.samsclub.com
 sanwang.cf.3666888.xyz
@@ -142,16 +142,16 @@ www.dg22.top
 cloudflare.com
 cu.zxy88.eu.org
 53.fs1.hubspotusercontent-na1.net
-yong.880805.xyz
 redis.io
 cloudflare.tv
-appstorrent.ru
 dogechain.info
 api.uniapi.io
+yong.880805.xyz
 kwiat.com
 yg5.ygkkk.dpdns.org
 dns.163189.xyz
 jojolsj.jojojing.top
+appstorrent.ru
 1.cf.636949.xyz
 c-power.com.cn
 db-ip.com
@@ -195,6 +195,6 @@ gateway.ipfsscan.io
 img.dexbug.com
 www.5199dy.com
 xx.knit.bid
+yg3.ygkkk.dpdns.org
 cf.legspcpd.top
 tailwindcss.com
-japan.com
