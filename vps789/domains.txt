@@ -81,6 +81,7 @@ openai.com
 linear.app
 gh-proxy.com
 m.iyf.tv
+jobsdb.com
 youxuan.cf.090227.xyz
 yg12.ygkkk.dpdns.org
 ping.ctrl.li
@@ -100,16 +101,15 @@ xbjzcdn.sjzhk.top
 down.anycast.mom
 merlin.ns.cloudflare.com
 midjourney.com
-jobsdb.com
 www.sofi.com
 mail.zrf.me
+www.epicgames.com
 www.5199dy.com
 cf.130519.xyz
 constitution.congress.gov
 www.mastervolt.com
 dango.co
 sanwang.cf.3666888.xyz
-cf.254301.xyz
 cdn.555586.xyz
 yg6.ygkkk.dpdns.org
 yg9.ygkkk.dpdns.org
@@ -118,8 +118,8 @@ www.mlkj888.com
 www.dg22.top
 www.akasantech.com
 prompt.gzcrtw.com
-www.epicgames.com
 packtpub.com
+cf.254301.xyz
 api.uniapi.io
 store.ubi.com
 p.etime.vip
@@ -168,7 +168,6 @@ bizclikmedia.com
 tajikistan.mfa.gov.ua
 www.cancilleria.gov.co
 virtualcommtraining.verizon.com
-sharray.net
 9mod.com
 www.applevis.com
 www.canadatype.com
@@ -187,6 +186,7 @@ cfyx.sjzhk.top
 cf.mon3tr.top
 cf.v8.longsays.com
 v.recipes
+sharray.net
 www.acces-maroc.ma
 dx.doi.org
 guide.for.edu.sg
