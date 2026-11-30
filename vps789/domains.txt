@@ -141,6 +141,7 @@ yg12.ygkkk.dpdns.org
 hzytjy.cn
 ctlmt.info
 gamebanana.com
+icook.tw
 dnew.cc
 help.kolet.com
 crinacle.com
@@ -149,7 +150,6 @@ codexradar.com
 www.spaceship.com
 n8n.io
 shields.io
-icook.tw
 dogechain.info
 api.uniapi.io
 mvnrepository.com
@@ -164,6 +164,7 @@ visa.com
 sellerlogic.com
 www.scayle.com
 mrmacintosh.com
+esm.run
 cdnjs.loli.net
 tailwindcss.com
 kickstarter.com
@@ -176,7 +177,6 @@ duckybot.xyz
 worldvectorlogo.com
 wsrv.nl
 www.people.inc
-cdn1.jwcmdr.top
 blog.646474.xyz
 icook.hk
 www.ventusky.com
@@ -184,7 +184,6 @@ www.redboxtools.com
 pttime.org
 yong.m123.org
 www.zendesk.com
-esm.run
 blog.cloudflare.com
 example.com
 db-ip.com
@@ -198,3 +197,4 @@ blog.raindew.576555.xyz
 www.postman.com
 debot.ai
 www.vmware.com
+mogas.com
