@@ -16,6 +16,7 @@ china-telecom.cname.cloudflare.468123.xyz
 cf.468123.xyz
 cloudflare.468123.xyz
 1.cloudflare.19931110.xyz
+harbor58.cf.123456.xyz
 da.mfa.gov.ua
 spring.io
 m.iyf.tv
@@ -40,7 +41,6 @@ cdn.fiatnorm.us.kg
 53.fs1.hubspotusercontent-na1.net
 doordash.com
 yx.ars.cc.cd
-harbor58.cf.123456.xyz
 cdns.doon.eu.org
 staticdelivery.nexusmods.com
 linear.app
@@ -106,7 +106,6 @@ www.shopify.com
 openai.com
 www.mc.js.cool
 cfvip.cf.3666888.xyz
-cdn.555586.xyz
 6.cf.3666888.xyz
 www.xiaoshuofen.com
 greim.no
@@ -117,8 +116,10 @@ kinsta.com
 iphey.com
 www.jp.pima.gov
 kwiat.com
+cdn.555586.xyz
 china.mfa.gov.ua
 www.crazygames.fr
+buyshoes.shop
 www.nexusmods.com
 www.bangbenjiaju.com
 www.sloomb.com
@@ -142,6 +143,7 @@ gamebanana.com
 dnew.cc
 networksolutions.com
 help.kolet.com
+crinacle.com
 yg5.ygkkk.dpdns.org
 codexradar.com
 n8n.io
@@ -150,8 +152,8 @@ icook.tw
 dogechain.info
 api.uniapi.io
 mvnrepository.com
+sellerlogic.com
 duggal.com
-buyshoes.shop
 www.dwk.com
 yg1.ygkkk.dpdns.org
 kniu.cc
@@ -161,7 +163,6 @@ tarkov-market.com
 warframe.market
 visa.com
 www.scayle.com
-crinacle.com
 duckybot.xyz
 mrmacintosh.com
 cdnjs.loli.net
@@ -172,11 +173,12 @@ kickstarter.com
 www.whoer.net
 www.dentoncounty.gov
 qoj.ac
-sellerlogic.com
+10.cf.3666888.xyz
 yong.m123.org
 worldvectorlogo.com
 wsrv.nl
 www.people.inc
+cf.witcorn.eu.org
 blog.646474.xyz
 cf.v8.longsays.com
 www.ventusky.com
@@ -189,12 +191,10 @@ example.com
 db-ip.com
 cf.090227.xyz
 ping.pe
+iili.io
 japan.com
 www.speedtest.net
 blog.raindew.576555.xyz
 www.postman.com
+debot.ai
 www.vmware.com
-sanwang.cf.3666888.xyz
-sg.cf.3666888.xyz
-vip.cf.3666888.xyz
-yg3.ygkkk.dpdns.org
