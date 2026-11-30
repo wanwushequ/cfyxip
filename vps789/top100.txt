@@ -1,4 +1,4 @@
-162.159.198.1:443#VPS789优选域名 TOP100 | 11-30 12:42 | BestCF.pages.dev
+162.159.198.1:443#VPS789优选域名 TOP100 | 11-30 13:12 | BestCF.pages.dev
 ctsg.cfyx.aliyun.20237737.xyz:443#VPS789优选 | ctsg.cfyx.aliyun.20237737.xyz
 youxuan.cf.123456.xyz:443#VPS789优选 | youxuan.cf.123456.xyz
 cfsaas.080112.xyz:443#VPS789优选 | cfsaas.080112.xyz
@@ -14,6 +14,7 @@ www.mfyx.cn:443#VPS789优选 | www.mfyx.cn
 mfa.gov.ua:443#VPS789优选 | mfa.gov.ua
 fn.130519.xyz:443#VPS789优选 | fn.130519.xyz
 www.5h.com:443#VPS789优选 | www.5h.com
+china-telecom.cname.cloudflare.468123.xyz:443#VPS789优选 | china-telecom.cname.cloudflare.468123.xyz
 cf.468123.xyz:443#VPS789优选 | cf.468123.xyz
 cdn.ddeed.de:443#VPS789优选 | cdn.ddeed.de
 cf.92555.xyz:443#VPS789优选 | cf.92555.xyz
@@ -26,7 +27,6 @@ cm.cf.090902.xyz:443#VPS789优选 | cm.cf.090902.xyz
 www.wto.org:443#VPS789优选 | www.wto.org
 w3.org:443#VPS789优选 | w3.org
 yg11.ygkkk.dpdns.org:443#VPS789优选 | yg11.ygkkk.dpdns.org
-china-telecom.cname.cloudflare.468123.xyz:443#VPS789优选 | china-telecom.cname.cloudflare.468123.xyz
 cfgo.timelate.com:443#VPS789优选 | cfgo.timelate.com
 cfplus.255520.xyz:443#VPS789优选 | cfplus.255520.xyz
 www.blibli.com:443#VPS789优选 | www.blibli.com
@@ -34,9 +34,9 @@ cf.553314.xyz:443#VPS789优选 | cf.553314.xyz
 cfip-ct.stoeaves.us.ci:443#VPS789优选 | cfip-ct.stoeaves.us.ci
 cf.cloudflare.182682.xyz:443#VPS789优选 | cf.cloudflare.182682.xyz
 cf.legspcpd.top:443#VPS789优选 | cf.legspcpd.top
+delta68.cf.090227.xyz:443#VPS789优选 | delta68.cf.090227.xyz
 cdns.doon.eu.org:443#VPS789优选 | cdns.doon.eu.org
 www.shopify.com:443#VPS789优选 | www.shopify.com
-cf.877771.xyz:443#VPS789优选 | cf.877771.xyz
 coreweave.com:443#VPS789优选 | coreweave.com
 www.crazygames.fr:443#VPS789优选 | www.crazygames.fr
 www.leics.police.uk:443#VPS789优选 | www.leics.police.uk
@@ -52,15 +52,15 @@ www.vastnovel.com:443#VPS789优选 | www.vastnovel.com
 prizepicks.com:443#VPS789优选 | prizepicks.com
 cf.vvhan.com:443#VPS789优选 | cf.vvhan.com
 1.cloudflare.19931110.xyz:443#VPS789优选 | 1.cloudflare.19931110.xyz
+cf.777791.xyz:443#VPS789优选 | cf.777791.xyz
 doordash.com:443#VPS789优选 | doordash.com
 yx.ars.cc.cd:443#VPS789优选 | yx.ars.cc.cd
-delta68.cf.090227.xyz:443#VPS789优选 | delta68.cf.090227.xyz
 www.jp.pima.gov:443#VPS789优选 | www.jp.pima.gov
 academy.7shifts.com:443#VPS789优选 | academy.7shifts.com
 wppaunz.com:443#VPS789优选 | wppaunz.com
+cf.877771.xyz:443#VPS789优选 | cf.877771.xyz
 cu.877774.xyz:443#VPS789优选 | cu.877774.xyz
 staticdelivery.nexusmods.com:443#VPS789优选 | staticdelivery.nexusmods.com
-linear.app:443#VPS789优选 | linear.app
 cf.3666888.xyz:443#VPS789优选 | cf.3666888.xyz
 www.bis.gov:443#VPS789优选 | www.bis.gov
 www.vmware.com:443#VPS789优选 | www.vmware.com
@@ -75,21 +75,19 @@ www.carousell.sg:443#VPS789优选 | www.carousell.sg
 cfip-avg.stoeaves.us.ci:443#VPS789优选 | cfip-avg.stoeaves.us.ci
 cdn.fiatnorm.us.kg:443#VPS789优选 | cdn.fiatnorm.us.kg
 www.deepl.com:443#VPS789优选 | www.deepl.com
-cf.777791.xyz:443#VPS789优选 | cf.777791.xyz
 mail.notion.com:443#VPS789优选 | mail.notion.com
 53.fs1.hubspotusercontent-na1.net:443#VPS789优选 | 53.fs1.hubspotusercontent-na1.net
 kinsta.com:443#VPS789优选 | kinsta.com
-xbjzcdn.sjzhk.top:443#VPS789优选 | xbjzcdn.sjzhk.top
 nova21.cf.090227.xyz:443#VPS789优选 | nova21.cf.090227.xyz
 openai.com:443#VPS789优选 | openai.com
 cf.130519.xyz:443#VPS789优选 | cf.130519.xyz
+linear.app:443#VPS789优选 | linear.app
 gh-proxy.com:443#VPS789优选 | gh-proxy.com
 constitution.congress.gov:443#VPS789优选 | constitution.congress.gov
 m.iyf.tv:443#VPS789优选 | m.iyf.tv
 youxuan.cf.090227.xyz:443#VPS789优选 | youxuan.cf.090227.xyz
 sanwang.cf.3666888.xyz:443#VPS789优选 | sanwang.cf.3666888.xyz
 www.mlkj888.com:443#VPS789优选 | www.mlkj888.com
-greim.no:443#VPS789优选 | greim.no
 www.sloomb.com:443#VPS789优选 | www.sloomb.com
 www.dg22.top:443#VPS789优选 | www.dg22.top
 www.akasantech.com:443#VPS789优选 | www.akasantech.com
@@ -99,4 +97,6 @@ funko.com:443#VPS789优选 | funko.com
 cloudflare.19931110.xyz:443#VPS789优选 | cloudflare.19931110.xyz
 down.anycast.mom:443#VPS789优选 | down.anycast.mom
 midjourney.com:443#VPS789优选 | midjourney.com
+jobsdb.com:443#VPS789优选 | jobsdb.com
+www.sofi.com:443#VPS789优选 | www.sofi.com
 162.159.197.1:443#VPS789优选域名 | 分享免费优选网 BestCF.pages.dev
