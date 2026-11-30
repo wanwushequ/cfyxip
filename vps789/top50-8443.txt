@@ -1,4 +1,4 @@
-162.159.198.1:8443#VPS789优选域名 TOP50 | 12-01 04:12 | BestCF.pages.dev
+162.159.198.1:8443#VPS789优选域名 TOP50 | 12-01 04:42 | BestCF.pages.dev
 ip.skk.moe:8443#VPS789优选 | ip.skk.moe
 cfyx.qdqqd.com:8443#VPS789优选 | cfyx.qdqqd.com
 cfyx.aliyun.20237737.xyz:8443#VPS789优选 | cfyx.aliyun.20237737.xyz
@@ -22,6 +22,7 @@ da.mfa.gov.ua:8443#VPS789优选 | da.mfa.gov.ua
 spring.io:8443#VPS789优选 | spring.io
 w3.org:8443#VPS789优选 | w3.org
 m.iyf.tv:8443#VPS789优选 | m.iyf.tv
+cfplus.255520.xyz:8443#VPS789优选 | cfplus.255520.xyz
 cf.553314.xyz:8443#VPS789优选 | cf.553314.xyz
 cf.cloudflare.182682.xyz:8443#VPS789优选 | cf.cloudflare.182682.xyz
 cf.777791.xyz:8443#VPS789优选 | cf.777791.xyz
@@ -34,7 +35,6 @@ www.bis.gov:8443#VPS789优选 | www.bis.gov
 www.mfyx.cn:8443#VPS789优选 | www.mfyx.cn
 china-unicom.cname.cloudflare.468123.xyz:8443#VPS789优选 | china-unicom.cname.cloudflare.468123.xyz
 chinwa.cf.090227.xyz:8443#VPS789优选 | chinwa.cf.090227.xyz
-cfplus.255520.xyz:8443#VPS789优选 | cfplus.255520.xyz
 yx.cf.090227.xyz:8443#VPS789优选 | yx.cf.090227.xyz
 www.oopt.eu.cc:8443#VPS789优选 | www.oopt.eu.cc
 cdn.ddeed.de:8443#VPS789优选 | cdn.ddeed.de
