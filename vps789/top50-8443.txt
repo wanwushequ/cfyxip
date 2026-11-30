@@ -1,4 +1,4 @@
-162.159.198.1:8443#VPS789优选域名 TOP50 | 12-01 01:42 | BestCF.pages.dev
+162.159.198.1:8443#VPS789优选域名 TOP50 | 12-01 02:12 | BestCF.pages.dev
 ip.skk.moe:8443#VPS789优选 | ip.skk.moe
 cfyx.qdqqd.com:8443#VPS789优选 | cfyx.qdqqd.com
 cfyx.aliyun.20237737.xyz:8443#VPS789优选 | cfyx.aliyun.20237737.xyz
@@ -18,14 +18,16 @@ cloudflare.468123.xyz:8443#VPS789优选 | cloudflare.468123.xyz
 cf.vvhan.com:8443#VPS789优选 | cf.vvhan.com
 1.cloudflare.19931110.xyz:8443#VPS789优选 | 1.cloudflare.19931110.xyz
 da.mfa.gov.ua:8443#VPS789优选 | da.mfa.gov.ua
+www.sofi.com:8443#VPS789优选 | www.sofi.com
 m.iyf.tv:8443#VPS789优选 | m.iyf.tv
 cf.553314.xyz:8443#VPS789优选 | cf.553314.xyz
 cf.cloudflare.182682.xyz:8443#VPS789优选 | cf.cloudflare.182682.xyz
 cf.777791.xyz:8443#VPS789优选 | cf.777791.xyz
 cloudflare.19931110.xyz:8443#VPS789优选 | cloudflare.19931110.xyz
+comet57.cf.090227.xyz:8443#VPS789优选 | comet57.cf.090227.xyz
 cd.cloudflare.19931110.xyz:8443#VPS789优选 | cd.cloudflare.19931110.xyz
 youxuan.cf.123456.xyz:8443#VPS789优选 | youxuan.cf.123456.xyz
-www.sofi.com:8443#VPS789优选 | www.sofi.com
+w3.org:8443#VPS789优选 | w3.org
 spring.io:8443#VPS789优选 | spring.io
 www.mfyx.cn:8443#VPS789优选 | www.mfyx.cn
 cfplus.255520.xyz:8443#VPS789优选 | cfplus.255520.xyz
@@ -35,9 +37,7 @@ cdn.fiatnorm.us.kg:8443#VPS789优选 | cdn.fiatnorm.us.kg
 53.fs1.hubspotusercontent-na1.net:8443#VPS789优选 | 53.fs1.hubspotusercontent-na1.net
 doordash.com:8443#VPS789优选 | doordash.com
 yx.ars.cc.cd:8443#VPS789优选 | yx.ars.cc.cd
-www.jp.pima.gov:8443#VPS789优选 | www.jp.pima.gov
-w3.org:8443#VPS789优选 | w3.org
-comet57.cf.090227.xyz:8443#VPS789优选 | comet57.cf.090227.xyz
+cdns.doon.eu.org:8443#VPS789优选 | cdns.doon.eu.org
 fn.130519.xyz:8443#VPS789优选 | fn.130519.xyz
 linear.app:8443#VPS789优选 | linear.app
 tajikistan.mfa.gov.ua:8443#VPS789优选 | tajikistan.mfa.gov.ua
@@ -46,7 +46,7 @@ www.wto.org:8443#VPS789优选 | www.wto.org
 www.bis.gov:8443#VPS789优选 | www.bis.gov
 www.leics.police.uk:8443#VPS789优选 | www.leics.police.uk
 jobsdb.com:8443#VPS789优选 | jobsdb.com
-yg8.ygkkk.dpdns.org:8443#VPS789优选 | yg8.ygkkk.dpdns.org
+youxuan.cf.090227.xyz:8443#VPS789优选 | youxuan.cf.090227.xyz
 imooo.de:8443#VPS789优选 | imooo.de
 china-unicom.cname.cloudflare.468123.xyz:8443#VPS789优选 | china-unicom.cname.cloudflare.468123.xyz
 162.159.197.1:8443#VPS789优选域名 | 分享免费优选网 BestCF.pages.dev
