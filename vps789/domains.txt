@@ -154,7 +154,6 @@ scribblehub.com
 n8n.io
 kwiat.com
 9mod.com
-builtbybuffalo.com
 www.petronaftco.com
 www.timbuktutravel.com
 codexradar.com
@@ -164,6 +163,7 @@ api.uniapi.io
 www.dentoncounty.gov
 virtualcommtraining.verizon.com
 codeforces.com
+builtbybuffalo.com
 yg1.ygkkk.dpdns.org
 investor.apple.com
 worldvectorlogo.com
