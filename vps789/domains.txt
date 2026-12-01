@@ -32,6 +32,7 @@ www.mfyx.cn
 www.mlkj888.com
 china-unicom.cname.cloudflare.468123.xyz
 chinwa.cf.090227.xyz
+dongbanghong.com
 www.deepl.com
 cf.xreak.top
 delta68.cf.090227.xyz
@@ -47,7 +48,6 @@ www.nexusmods.com
 cnllm.com
 kniu.cc
 www.oopt.eu.cc
-dongbanghong.com
 www.dg22.top
 www.giannidelprete.it
 prompt.gzcrtw.com
@@ -100,7 +100,7 @@ cf.vvhan.com
 131.youxuan.cf.090227.xyz
 s.ee
 cf.3666888.xyz
-www.petronaftco.com
+www.jp.pima.gov
 zen-browser.app
 nova21.cf.090227.xyz
 linear.app
@@ -114,7 +114,6 @@ funko.com
 mail.notion.com
 merlin.ns.cloudflare.com
 time.is
-www.jp.pima.gov
 dianomi.com
 yg11.ygkkk.dpdns.org
 comet57.cf.090227.xyz
@@ -123,19 +122,19 @@ openai.com
 kickstarter.com
 spring.io
 www.postman.com
+www.hugedomains.com
 guide.for.edu.sg
 www.crazygames.fr
 www.leics.police.uk
 yg13.ygkkk.dpdns.org
 www.akasantech.com
-lt.1930812.xyz
 aimagazine.com
 api2-ide.imgnxa.com
 cdn.jwcmdr.top
 dx.doi.org
-www.hugedomains.com
 academy.7shifts.com
 fictiv.com
+www.petronaftco.com
 china.mfa.gov.ua
 yg5.ygkkk.dpdns.org
 shanghai.mfa.gov.ua
@@ -149,6 +148,8 @@ www.applevis.com
 resources.biginterview.com
 test.509666.xyz
 ping.ctrl.li
+www.blibli.com
+lt.1930812.xyz
 codewars.com
 scribblehub.com
 n8n.io
@@ -166,7 +167,6 @@ codeforces.com
 www.dwk.com
 yg1.ygkkk.dpdns.org
 investor.apple.com
-www.blibli.com
 worldvectorlogo.com
 mail.zrf.me
 cf.yj250.bond
@@ -174,6 +174,7 @@ cdn1.jwcmdr.top
 gamebanana.com
 warframe.market
 cfyx.sjzhk.top
+cf.mon3tr.top
 ct.090227.xyz
 v.recipes
 networksolutions.com
@@ -197,4 +198,3 @@ www.itedev.com
 www.acces-maroc.ma
 edgeone.gh-proxy.org
 example.com
-tailwindcss.com
