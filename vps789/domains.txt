@@ -122,6 +122,7 @@ openai.com
 kickstarter.com
 spring.io
 www.postman.com
+www.hugedomains.com
 guide.for.edu.sg
 www.crazygames.fr
 www.leics.police.uk
@@ -131,7 +132,6 @@ aimagazine.com
 api2-ide.imgnxa.com
 cdn.jwcmdr.top
 dx.doi.org
-www.hugedomains.com
 academy.7shifts.com
 fictiv.com
 china.mfa.gov.ua
@@ -183,18 +183,18 @@ duggal.com
 www.dwk.com
 www.redboxtools.com
 www.hdmoli.com
+www.itedev.com
 oxylabs.io
 cfip-cu.stoeaves.us.ci
 moegirl.icu
 www.udacity.com
 icook.tw
 ahrefs.com
+qoj.ac
 sellerlogic.com
 buyshoes.shop
 support.communilink.net
 cf.998866.top
 yg4.ygkkk.dpdns.org
-www.itedev.com
 www.acces-maroc.ma
 img.856518.xyz
-example.com
