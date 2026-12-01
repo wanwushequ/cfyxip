@@ -9,6 +9,7 @@ cfsaas.080112.xyz
 img.css.sd
 ikankeji.com
 china-mobile.cname.cloudflare.468123.xyz
+www.oopt.eu.cc
 cmcc.vvvv.ee
 www.5h.com
 cdn.7zz.cn
@@ -22,7 +23,6 @@ spring.io
 w3.org
 m.iyf.tv
 cfplus.255520.xyz
-www.oopt.eu.cc
 cf.553314.xyz
 cf.cloudflare.182682.xyz
 cf.777791.xyz
@@ -39,6 +39,7 @@ yx.cf.090227.xyz
 cdn.ddeed.de
 cdn.fiatnorm.us.kg
 53.fs1.hubspotusercontent-na1.net
+cdn.jwcmdr.top
 doordash.com
 yx.ars.cc.cd
 cdns.doon.eu.org
@@ -56,7 +57,6 @@ www.giannidelprete.it
 cf.qq.ms
 131.youxuan.cf.090227.xyz
 mail.notion.com
-cdn.jwcmdr.top
 cloudflare.seeck.cn
 delta68.cf.090227.xyz
 fn.130519.xyz
@@ -100,6 +100,7 @@ www.deepl.com
 v.recipes
 dianomi.com
 wppaunz.com
+ct.hw.090227.xyz
 neko.cloudflaree.eu.org
 ip.sb
 www.shopify.com
@@ -108,8 +109,8 @@ www.5199dy.com
 www.mc.js.cool
 cfvip.cf.3666888.xyz
 6.cf.3666888.xyz
+china.mfa.gov.ua
 www.xiaoshuofen.com
-ct.hw.090227.xyz
 greim.no
 funko.com
 down.anycast.mom
@@ -117,7 +118,6 @@ kinsta.com
 iphey.com
 www.jp.pima.gov
 kwiat.com
-china.mfa.gov.ua
 www.crazygames.fr
 buyshoes.shop
 cdn.555586.xyz
@@ -127,11 +127,11 @@ cdn.2x.nz
 www.sloomb.com
 www.dg22.top
 cf.mon3tr.top
+singapore.com
 dx.doi.org
 www.hugedomains.com
 i.loli.net
 www.udacity.com
-singapore.com
 virtualcommtraining.verizon.com
 dango.co
 networksolutions.com
