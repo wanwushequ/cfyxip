@@ -89,7 +89,6 @@ cf.3666888.xyz
 gh-proxy.com
 m.iyf.tv
 yg9.ygkkk.dpdns.org
-www.sofi.com
 www.xiaoshuofen.com
 greim.no
 cdn.7zz.cn
@@ -100,9 +99,10 @@ cf.vvhan.com
 131.youxuan.cf.090227.xyz
 s.ee
 cdn1.jwcmdr.top
-nova21.cf.090227.xyz
 www.jp.pima.gov
+www.sofi.com
 zen-browser.app
+nova21.cf.090227.xyz
 linear.app
 p.etime.vip
 yg3.ygkkk.dpdns.org
@@ -113,10 +113,10 @@ funko.com
 4gxb7l7p40.cloudflare-gateway.com
 mail.notion.com
 merlin.ns.cloudflare.com
-comet57.cf.090227.xyz
 time.is
 dianomi.com
 yg11.ygkkk.dpdns.org
+comet57.cf.090227.xyz
 ping.pe
 openai.com
 kickstarter.com
@@ -124,6 +124,7 @@ spring.io
 www.postman.com
 www.hugedomains.com
 guide.for.edu.sg
+academy.7shifts.com
 www.crazygames.fr
 www.leics.police.uk
 china.mfa.gov.ua
@@ -133,7 +134,6 @@ aimagazine.com
 api2-ide.imgnxa.com
 cdn.jwcmdr.top
 dx.doi.org
-academy.7shifts.com
 fictiv.com
 yg5.ygkkk.dpdns.org
 shanghai.mfa.gov.ua
@@ -183,7 +183,6 @@ duggal.com
 www.dwk.com
 www.redboxtools.com
 www.hdmoli.com
-www.itedev.com
 oxylabs.io
 cfip-cu.stoeaves.us.ci
 moegirl.icu
@@ -195,6 +194,7 @@ buyshoes.shop
 support.communilink.net
 cf.998866.top
 yg4.ygkkk.dpdns.org
+www.itedev.com
 www.acces-maroc.ma
 example.com
 tailwindcss.com
