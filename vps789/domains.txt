@@ -180,9 +180,11 @@ v.recipes
 networksolutions.com
 uptimerobot.com
 duggal.com
+builtbybuffalo.com
 www.redboxtools.com
 support.communilink.net
 www.hdmoli.com
+www.itedev.com
 oxylabs.io
 cfip-cu.stoeaves.us.ci
 moegirl.icu
@@ -191,10 +193,8 @@ icook.tw
 yong.880805.xyz
 ahrefs.com
 buyshoes.shop
-builtbybuffalo.com
 cf.998866.top
 yg4.ygkkk.dpdns.org
-www.itedev.com
 www.acces-maroc.ma
 edgeone.gh-proxy.org
 example.com
