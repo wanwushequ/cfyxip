@@ -20,7 +20,6 @@ cloudflare.468123.xyz
 harbor58.cf.123456.xyz
 da.mfa.gov.ua
 spring.io
-w3.org
 m.iyf.tv
 cfplus.255520.xyz
 cf.553314.xyz
@@ -42,6 +41,7 @@ cdn.fiatnorm.us.kg
 cdn.jwcmdr.top
 doordash.com
 yx.ars.cc.cd
+w3.org
 cdns.doon.eu.org
 staticdelivery.nexusmods.com
 linear.app
@@ -118,7 +118,6 @@ dx.doi.org
 www.jp.pima.gov
 kwiat.com
 cfvip.cf.3666888.xyz
-6.cf.3666888.xyz
 www.crazygames.fr
 buyshoes.shop
 cdn.555586.xyz
@@ -128,15 +127,18 @@ cdn.2x.nz
 www.sloomb.com
 www.dg22.top
 cf.mon3tr.top
-singapore.com
 www.hugedomains.com
+6.cf.3666888.xyz
 i.loli.net
 www.udacity.com
+singapore.com
 virtualcommtraining.verizon.com
 dango.co
 networksolutions.com
 codeforces.com
+yg1.ygkkk.dpdns.org
 yg12.ygkkk.dpdns.org
+kniu.cc
 101yaoye.com
 hzytjy.cn
 ctlmt.info
@@ -144,6 +146,7 @@ gamebanana.com
 n8n.io
 dnew.cc
 duggal.com
+www.scayle.com
 help.kolet.com
 crinacle.com
 yg5.ygkkk.dpdns.org
@@ -154,17 +157,15 @@ dogechain.info
 api.uniapi.io
 mvnrepository.com
 www.dwk.com
-yg1.ygkkk.dpdns.org
-kniu.cc
 tarkov-market.com
 warframe.market
 visa.com
 sellerlogic.com
-www.scayle.com
 mrmacintosh.com
 appstorrent.ru
 esm.run
 cdnjs.loli.net
+blog.cloudflare.com
 www.spaceship.com
 tailwindcss.com
 icook.hk
@@ -176,7 +177,6 @@ qoj.ac
 duckybot.xyz
 worldvectorlogo.com
 www.people.inc
-cf.witcorn.eu.org
 blog.646474.xyz
 cf.v8.longsays.com
 www.ventusky.com
@@ -186,7 +186,6 @@ yong.m123.org
 store.rg-adguard.net
 www.zendesk.com
 wsrv.nl
-blog.cloudflare.com
 example.com
 db-ip.com
 cf.090227.xyz
@@ -198,3 +197,4 @@ debot.ai
 www.vmware.com
 sanwang.cf.3666888.xyz
 vip.cf.3666888.xyz
+yg3.ygkkk.dpdns.org
