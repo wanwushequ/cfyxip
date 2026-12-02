@@ -38,7 +38,7 @@ flowvy-proxy/desktop|0.3.6|2026-11-13
 freephilx/FlClash-Lite|0.9.5|2026-11-27
 fw876/helloworld|198.5|2026-11-17
 genyleap/GenyConnect|1.4.950|2026-09-14
-getsurfboard/surfboard|mobile-2.36.0|2026-11-21
+getsurfboard/surfboard|mobile-2.36.1|2026-11-28
 hiddify/hiddify-app|5.9.15|2026-11-19
 hiddify/hiddify-next|5.9.15|2026-11-19
 ibigbug/clash-rs|0.10.12|2026-11-15
