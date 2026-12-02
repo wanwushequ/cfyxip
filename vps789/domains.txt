@@ -37,7 +37,6 @@ www.deepl.com
 cf.xreak.top
 delta68.cf.090227.xyz
 cf.92555.xyz
-w3.org
 www.zendesk.com
 cloudflare.182682.xyz
 fn.130519.xyz
@@ -54,6 +53,7 @@ prompt.gzcrtw.com
 cm.cf.090902.xyz
 53.fs1.hubspotusercontent-na1.net
 doordash.com
+w3.org
 jobsdb.com
 yg6.ygkkk.dpdns.org
 cdn.fiatnorm.us.kg
@@ -120,6 +120,7 @@ time.is
 ping.pe
 openai.com
 kickstarter.com
+aandd.co.jp
 spring.io
 www.postman.com
 www.hugedomains.com
@@ -137,7 +138,6 @@ dx.doi.org
 fictiv.com
 yg5.ygkkk.dpdns.org
 shanghai.mfa.gov.ua
-aandd.co.jp
 singapore.com
 japan.com
 www.mc.js.cool
@@ -146,6 +146,7 @@ www.bis.gov
 www.applevis.com
 resources.biginterview.com
 test.509666.xyz
+www.hdmoli.com
 ping.ctrl.li
 www.blibli.com
 www.oopt.eu.cc
@@ -156,7 +157,6 @@ kwiat.com
 9mod.com
 www.petronaftco.com
 www.timbuktutravel.com
-www.hdmoli.com
 codexradar.com
 cdnjs.loli.net
 ip.sb
@@ -175,7 +175,6 @@ gamebanana.com
 warframe.market
 cfyx.sjzhk.top
 v4.gh-proxy.org
-cf.mon3tr.top
 ct.090227.xyz
 v.recipes
 networksolutions.com
@@ -184,7 +183,6 @@ duggal.com
 www.dwk.com
 www.redboxtools.com
 oxylabs.io
-cfip-cu.stoeaves.us.ci
 moegirl.icu
 www.udacity.com
 icook.tw
@@ -198,3 +196,5 @@ cf.998866.top
 yg4.ygkkk.dpdns.org
 www.itedev.com
 www.acces-maroc.ma
+tailwindcss.com
+web.yanling.pp.ua
