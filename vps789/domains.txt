@@ -112,12 +112,11 @@ yx.cf.090227.xyz
 funko.com
 4gxb7l7p40.cloudflare-gateway.com
 mail.notion.com
-cdn1.jwcmdr.top
 merlin.ns.cloudflare.com
-time.is
+comet57.cf.090227.xyz
 dianomi.com
 yg11.ygkkk.dpdns.org
-comet57.cf.090227.xyz
+time.is
 ping.pe
 openai.com
 kickstarter.com
@@ -161,7 +160,6 @@ www.hdmoli.com
 codexradar.com
 cdnjs.loli.net
 ip.sb
-api.uniapi.io
 www.dentoncounty.gov
 virtualcommtraining.verizon.com
 codeforces.com
@@ -171,6 +169,7 @@ investor.apple.com
 worldvectorlogo.com
 mail.zrf.me
 cf.yj250.bond
+cdn1.jwcmdr.top
 cf.cf.636949.xyz
 gamebanana.com
 warframe.market
@@ -189,6 +188,8 @@ cfip-cu.stoeaves.us.ci
 moegirl.icu
 www.udacity.com
 icook.tw
+dogechain.info
+api.uniapi.io
 ahrefs.com
 sellerlogic.com
 buyshoes.shop
@@ -197,4 +198,3 @@ cf.998866.top
 yg4.ygkkk.dpdns.org
 www.itedev.com
 www.acces-maroc.ma
-tailwindcss.com
