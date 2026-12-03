@@ -124,7 +124,6 @@ codexradar.com
 www.zendesk.com
 www.postman.com
 constitution.congress.gov
-qoj.ac
 www.vastnovel.com
 cfip-ct.stoeaves.us.ci
 funko.com
@@ -134,6 +133,7 @@ use.fontawesome.com
 nova21.cf.090227.xyz
 cf.mon3tr.top
 npmjs.com
+qoj.ac
 zen-browser.app
 prizepicks.com
 neko.cloudflaree.eu.org
