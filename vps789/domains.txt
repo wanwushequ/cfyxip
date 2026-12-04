@@ -33,10 +33,10 @@ cdn.ddeed.de
 comet57.cf.090227.xyz
 cdnjs.loli.net
 ip.sb
+youxuan.cf.090227.xyz
 china-unicom.cname.cloudflare.468123.xyz
 cloudflare.182682.xyz
 japan.com
-youxuan.cf.090227.xyz
 cloudflare.468123.xyz
 yx.ars.cc.cd
 codeforces.com
@@ -76,6 +76,7 @@ use.fontawesome.com
 visa.com
 api.uniapi.io
 cfsaas.080112.xyz
+tajikistan.mfa.gov.ua
 www.postman.com
 redis.io
 dx.doi.org
@@ -101,10 +102,10 @@ warframe.market
 www.visa.com.hk
 v.recipes
 icook.tw
-tajikistan.mfa.gov.ua
 da.mfa.gov.ua
 www.wto.org
 mvnrepository.com
+www.bis.gov
 mogas.com
 help.kolet.com
 yg11.ygkkk.dpdns.org
@@ -113,7 +114,6 @@ cloudflare-ip.mofashi.ltd
 kickstarter.com
 linear.app
 packtpub.com
-www.bis.gov
 m.iyf.tv
 www.ventusky.com
 chinwa.cf.090227.xyz
@@ -139,13 +139,13 @@ down.anycast.mom
 cfyx.sjzhk.top
 mfa.gov.ua
 dnew.cc
+serviceshub.samsclub.com
 builtbybuffalo.com
 www.canadatype.com
 wppaunz.com
 www.udacity.com
 spring.io
 www.mastervolt.com
-serviceshub.samsclub.com
 crinacle.com
 cfyx.qdqqd.com
 yg12.ygkkk.dpdns.org

@@ -1,4 +1,4 @@
-162.159.198.1:443#VPS789优选域名 TOP50 | 12-05 06:41 | BestCF.pages.dev
+162.159.198.1:443#VPS789优选域名 TOP50 | 12-05 07:12 | BestCF.pages.dev
 www.galgamex.net:443#VPS789优选 | www.galgamex.net
 101yaoye.com:443#VPS789优选 | 101yaoye.com
 cloudflare.19931110.xyz:443#VPS789优选 | cloudflare.19931110.xyz
@@ -34,10 +34,10 @@ cdn.ddeed.de:443#VPS789优选 | cdn.ddeed.de
 comet57.cf.090227.xyz:443#VPS789优选 | comet57.cf.090227.xyz
 cdnjs.loli.net:443#VPS789优选 | cdnjs.loli.net
 ip.sb:443#VPS789优选 | ip.sb
+youxuan.cf.090227.xyz:443#VPS789优选 | youxuan.cf.090227.xyz
 china-unicom.cname.cloudflare.468123.xyz:443#VPS789优选 | china-unicom.cname.cloudflare.468123.xyz
 cloudflare.182682.xyz:443#VPS789优选 | cloudflare.182682.xyz
 japan.com:443#VPS789优选 | japan.com
-youxuan.cf.090227.xyz:443#VPS789优选 | youxuan.cf.090227.xyz
 cloudflare.468123.xyz:443#VPS789优选 | cloudflare.468123.xyz
 yx.ars.cc.cd:443#VPS789优选 | yx.ars.cc.cd
 codeforces.com:443#VPS789优选 | codeforces.com
