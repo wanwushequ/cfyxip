@@ -66,6 +66,8 @@ www.akasantech.com
 cf.553314.xyz
 cfip-ct.stoeaves.us.ci
 worldvectorlogo.com
+www.deepl.com
+my.vultr.com
 use.fontawesome.com
 visa.com
 api.uniapi.io
@@ -74,6 +76,7 @@ www.postman.com
 dx.doi.org
 yg3.ygkkk.dpdns.org
 gamebanana.com
+warframe.market
 cdns.doon.eu.org
 cu.877774.xyz
 www.whoer.net
@@ -83,9 +86,6 @@ www.leics.police.uk
 www.mfyx.cn
 www.itedev.com
 www.dg22.top
-www.deepl.com
-my.vultr.com
-warframe.market
 time.is
 v.recipes
 icook.tw
@@ -110,6 +110,7 @@ s.ee
 53.fs1.hubspotusercontent-na1.net
 smapi.xystem138.com
 db-ip.com
+midjourney.com
 obsidian.md
 tailwindcss.com
 coreweave.com
@@ -126,7 +127,6 @@ yg9.ygkkk.dpdns.org
 yx.cf.090227.xyz
 1.cloudflare.19931110.xyz
 down.anycast.mom
-midjourney.com
 cfyx.sjzhk.top
 kickstarter.com
 www.jp.pima.gov
@@ -141,6 +141,7 @@ builtbybuffalo.com
 crinacle.com
 cfyx.qdqqd.com
 yg12.ygkkk.dpdns.org
+www.carousell.sg
 yong.m123.org
 www.sloomb.com
 dongbanghong.com
@@ -154,7 +155,6 @@ www.mc.js.cool
 www.crazygames.fr
 www.revechat.com
 greim.no
-www.carousell.sg
 www.giannidelprete.it
 blog.cloudflare.com
 cloudflare.seeck.cn
@@ -180,6 +180,7 @@ cmcc.vvvv.ee
 virtualcommtraining.verizon.com
 fictiv.com
 www.redboxtools.com
+duckybot.xyz
 hentaiverse.org
 n8n.io
 blog.646474.xyz
@@ -197,4 +198,3 @@ saas.sin.fan
 ct.877774.xyz
 blog.raindew.576555.xyz
 www.fastsoso.cn
-p.etime.vip
