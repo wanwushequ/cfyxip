@@ -1,4 +1,4 @@
-162.159.198.1:8443#VPS789优选域名 TOP100 | 12-05 06:12 | BestCF.pages.dev
+162.159.198.1:8443#VPS789优选域名 TOP100 | 12-05 06:41 | BestCF.pages.dev
 www.galgamex.net:8443#VPS789优选 | www.galgamex.net
 101yaoye.com:8443#VPS789优选 | 101yaoye.com
 cloudflare.19931110.xyz:8443#VPS789优选 | cloudflare.19931110.xyz
@@ -55,6 +55,7 @@ yg5.ygkkk.dpdns.org:8443#VPS789优选 | yg5.ygkkk.dpdns.org
 codexradar.com:8443#VPS789优选 | codexradar.com
 i.loli.net:8443#VPS789优选 | i.loli.net
 cf.v8.longsays.com:8443#VPS789优选 | cf.v8.longsays.com
+ping.pe:8443#VPS789优选 | ping.pe
 www.speedtest.net:8443#VPS789优选 | www.speedtest.net
 store.ubi.com:8443#VPS789优选 | store.ubi.com
 staticdelivery.nexusmods.com:8443#VPS789优选 | staticdelivery.nexusmods.com
@@ -84,7 +85,6 @@ yg3.ygkkk.dpdns.org:8443#VPS789优选 | yg3.ygkkk.dpdns.org
 gamebanana.com:8443#VPS789优选 | gamebanana.com
 cdns.doon.eu.org:8443#VPS789优选 | cdns.doon.eu.org
 time.is:8443#VPS789优选 | time.is
-ping.pe:8443#VPS789优选 | ping.pe
 cu.877774.xyz:8443#VPS789优选 | cu.877774.xyz
 www.whoer.net:8443#VPS789优选 | www.whoer.net
 debot.ai:8443#VPS789优选 | debot.ai

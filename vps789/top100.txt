@@ -1,4 +1,4 @@
-162.159.198.1:443#VPS789优选域名 TOP100 | 12-05 06:12 | BestCF.pages.dev
+162.159.198.1:443#VPS789优选域名 TOP100 | 12-05 06:41 | BestCF.pages.dev
 www.galgamex.net:443#VPS789优选 | www.galgamex.net
 101yaoye.com:443#VPS789优选 | 101yaoye.com
 cloudflare.19931110.xyz:443#VPS789优选 | cloudflare.19931110.xyz
@@ -55,6 +55,7 @@ yg5.ygkkk.dpdns.org:443#VPS789优选 | yg5.ygkkk.dpdns.org
 codexradar.com:443#VPS789优选 | codexradar.com
 i.loli.net:443#VPS789优选 | i.loli.net
 cf.v8.longsays.com:443#VPS789优选 | cf.v8.longsays.com
+ping.pe:443#VPS789优选 | ping.pe
 www.speedtest.net:443#VPS789优选 | www.speedtest.net
 store.ubi.com:443#VPS789优选 | store.ubi.com
 staticdelivery.nexusmods.com:443#VPS789优选 | staticdelivery.nexusmods.com
@@ -84,7 +85,6 @@ yg3.ygkkk.dpdns.org:443#VPS789优选 | yg3.ygkkk.dpdns.org
 gamebanana.com:443#VPS789优选 | gamebanana.com
 cdns.doon.eu.org:443#VPS789优选 | cdns.doon.eu.org
 time.is:443#VPS789优选 | time.is
-ping.pe:443#VPS789优选 | ping.pe
 cu.877774.xyz:443#VPS789优选 | cu.877774.xyz
 www.whoer.net:443#VPS789优选 | www.whoer.net
 debot.ai:443#VPS789优选 | debot.ai

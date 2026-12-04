@@ -54,6 +54,7 @@ yg5.ygkkk.dpdns.org
 codexradar.com
 i.loli.net
 cf.v8.longsays.com
+ping.pe
 www.speedtest.net
 store.ubi.com
 staticdelivery.nexusmods.com
@@ -83,7 +84,6 @@ yg3.ygkkk.dpdns.org
 gamebanana.com
 cdns.doon.eu.org
 time.is
-ping.pe
 cu.877774.xyz
 www.whoer.net
 debot.ai
@@ -98,6 +98,7 @@ www.itedev.com
 www.dg22.top
 53.fs1.hubspotusercontent-na1.net
 warframe.market
+www.visa.com.hk
 v.recipes
 icook.tw
 tajikistan.mfa.gov.ua
@@ -109,7 +110,7 @@ help.kolet.com
 yg11.ygkkk.dpdns.org
 www.sofi.com
 cloudflare-ip.mofashi.ltd
-www.visa.com.hk
+kickstarter.com
 linear.app
 packtpub.com
 www.bis.gov
@@ -121,7 +122,7 @@ smapi.xystem138.com
 midjourney.com
 obsidian.md
 tailwindcss.com
-kickstarter.com
+jobsdb.com
 www.acces-maroc.ma
 funko.com
 fn.130519.xyz
@@ -138,7 +139,6 @@ down.anycast.mom
 cfyx.sjzhk.top
 mfa.gov.ua
 dnew.cc
-jobsdb.com
 builtbybuffalo.com
 www.canadatype.com
 wppaunz.com
@@ -169,17 +169,18 @@ cfip.1323123.xyz
 cdn.nodeimage.com
 www.whatismyip.com
 cf.130519.xyz
+duggal.com
 zen-browser.app
 visa.com.tw
+yd.hhhhh.eu.org
 cdn1.jwcmdr.top
-duggal.com
 hk.cf.3666888.xyz
 www.vastnovel.com
 prizepicks.com
 cfip-avg.stoeaves.us.ci
-yd.hhhhh.eu.org
 noc.one
 www.people.inc
+sanctuarywealth.com
 www.scayle.com
 www.redboxtools.com
 cmcc.vvvv.ee
@@ -197,4 +198,3 @@ yg6.ygkkk.dpdns.org
 cloudflare.com
 royalroad.com
 cf.090227.xyz
-cf2.996616.xyz
