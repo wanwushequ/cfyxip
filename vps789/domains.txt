@@ -70,6 +70,7 @@ cfip-ct.stoeaves.us.ci
 worldvectorlogo.com
 www.deepl.com
 my.vultr.com
+db-ip.com
 use.fontawesome.com
 visa.com
 api.uniapi.io
@@ -82,6 +83,7 @@ yg3.ygkkk.dpdns.org
 gamebanana.com
 cdns.doon.eu.org
 time.is
+ping.pe
 cu.877774.xyz
 www.whoer.net
 debot.ai
@@ -95,7 +97,6 @@ www.mfyx.cn
 www.itedev.com
 www.dg22.top
 53.fs1.hubspotusercontent-na1.net
-db-ip.com
 warframe.market
 v.recipes
 icook.tw
@@ -109,7 +110,6 @@ yg11.ygkkk.dpdns.org
 www.sofi.com
 cloudflare-ip.mofashi.ltd
 www.visa.com.hk
-ping.pe
 linear.app
 packtpub.com
 www.bis.gov
@@ -139,13 +139,13 @@ cfyx.sjzhk.top
 mfa.gov.ua
 dnew.cc
 jobsdb.com
+builtbybuffalo.com
 www.canadatype.com
 wppaunz.com
 www.udacity.com
 spring.io
 www.mastervolt.com
 serviceshub.samsclub.com
-builtbybuffalo.com
 crinacle.com
 cfyx.qdqqd.com
 yg12.ygkkk.dpdns.org
@@ -167,6 +167,7 @@ www.giannidelprete.it
 cloudflare.seeck.cn
 cfip.1323123.xyz
 cdn.nodeimage.com
+www.whatismyip.com
 cf.130519.xyz
 zen-browser.app
 visa.com.tw
@@ -197,4 +198,3 @@ cloudflare.com
 royalroad.com
 cf.090227.xyz
 cf2.996616.xyz
-dash.cloudflare.com
