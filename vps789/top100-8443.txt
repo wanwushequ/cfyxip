@@ -1,4 +1,4 @@
-162.159.198.1:8443#VPS789优选域名 TOP100 | 12-06 05:12 | BestCF.pages.dev
+162.159.198.1:8443#VPS789优选域名 TOP100 | 12-06 05:42 | BestCF.pages.dev
 cfyx.dnspod.20237737.xyz:8443#VPS789优选 | cfyx.dnspod.20237737.xyz
 cf.3666888.xyz:8443#VPS789优选 | cf.3666888.xyz
 www.5h.com:8443#VPS789优选 | www.5h.com
@@ -80,6 +80,7 @@ www.deepl.com:8443#VPS789优选 | www.deepl.com
 kinsta.com:8443#VPS789优选 | kinsta.com
 cf.92555.xyz:8443#VPS789优选 | cf.92555.xyz
 academy.7shifts.com:8443#VPS789优选 | academy.7shifts.com
+www.bis.gov:8443#VPS789优选 | www.bis.gov
 yg11.ygkkk.dpdns.org:8443#VPS789优选 | yg11.ygkkk.dpdns.org
 www.udacity.com:8443#VPS789优选 | www.udacity.com
 store.ubi.com:8443#VPS789优选 | store.ubi.com
@@ -93,7 +94,6 @@ cloudflare-ip.mofashi.ltd:8443#VPS789优选 | cloudflare-ip.mofashi.ltd
 linear.app:8443#VPS789优选 | linear.app
 wppaunz.com:8443#VPS789优选 | wppaunz.com
 www.giannidelprete.it:8443#VPS789优选 | www.giannidelprete.it
-cf.553314.xyz:8443#VPS789优选 | cf.553314.xyz
 www.government.is:8443#VPS789优选 | www.government.is
 www.whoer.net:8443#VPS789优选 | www.whoer.net
 www.vmware.com:8443#VPS789优选 | www.vmware.com
