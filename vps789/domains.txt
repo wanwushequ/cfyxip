@@ -117,11 +117,11 @@ mfa.gov.ua
 constitution.congress.gov
 qoj.ac
 cdnjs.loli.net
+cf.v8.longsays.com
 dash.cloudflare.com
 www.npmjs.com
 cdnjs.cloudflare.com
 visa.com
-cf.v8.longsays.com
 serviceshub.samsclub.com
 www.zendesk.com
 tailwindcss.com
@@ -140,6 +140,7 @@ rocketreach.co
 mogas.com
 buyshoes.shop
 yx.cf.090227.xyz
+gamebanana.com
 i.loli.net
 gateway.ipfsscan.io
 singapore.com
@@ -156,6 +157,7 @@ images.chesscomfiles.com
 my.vultr.com
 merlin.ns.cloudflare.com
 doordash.com
+cdn.tzpro.xyz
 upfile.live
 icook.hk
 dynadot.com
@@ -169,8 +171,10 @@ grass.io
 codexradar.com
 www.elegantthemes.com
 ping.pe
+aqua-aria.company
 aandd.co.jp
 virtualcommtraining.verizon.com
+sharray.net
 duggal.com
 www.dwk.com
 cfvip.cf.3666888.xyz
@@ -185,7 +189,6 @@ kaspa.stream
 appstorrent.ru
 registry.yarnpkg.com
 cf.yj250.bond
-aqua-aria.company
 nist.gov
 dogechain.info
 yong.880805.xyz
@@ -195,6 +198,3 @@ networksolutions.com
 elegantthemes.com
 sellerlogic.com
 hitcon.org
-c-power.com.cn
-cmcc.hw.090227.xyz
-lt.1930812.xyz
