@@ -89,12 +89,12 @@ cfyx.aliyun.20237737.xyz
 nexusmods.com
 yg9.ygkkk.dpdns.org
 cdn1.jwcmdr.top
-cloudflare.seeck.cn
 cf-cname.xingpingcn.top
 cloudflare-ip.mofashi.ltd
 linear.app
 wppaunz.com
 www.giannidelprete.it
+cloudflare.seeck.cn
 www.government.is
 www.whoer.net
 www.vmware.com
@@ -141,7 +141,6 @@ mogas.com
 buyshoes.shop
 yx.cf.090227.xyz
 gamebanana.com
-i.loli.net
 gateway.ipfsscan.io
 singapore.com
 m.iyf.tv
@@ -157,6 +156,7 @@ images.chesscomfiles.com
 my.vultr.com
 merlin.ns.cloudflare.com
 doordash.com
+i.loli.net
 cdn.tzpro.xyz
 upfile.live
 icook.hk
@@ -171,6 +171,7 @@ grass.io
 codexradar.com
 www.elegantthemes.com
 ping.pe
+videodelivery.net
 aqua-aria.company
 aandd.co.jp
 virtualcommtraining.verizon.com
@@ -197,4 +198,3 @@ tinyurl.com
 networksolutions.com
 elegantthemes.com
 sellerlogic.com
-hitcon.org
