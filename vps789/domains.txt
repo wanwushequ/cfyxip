@@ -117,11 +117,11 @@ dash.cloudflare.com
 www.npmjs.com
 cdnjs.cloudflare.com
 visa.com
+dx.doi.org
 serviceshub.samsclub.com
 www.bis.gov
 www.zendesk.com
 tailwindcss.com
-dx.doi.org
 www.ventusky.com
 help.kolet.com
 www.revechat.com
@@ -181,6 +181,8 @@ play.mc.js.cool
 kaspa.stream
 appstorrent.ru
 registry.yarnpkg.com
+cf.yj250.bond
+upfile.live
 aqua-aria.company
 nist.gov
 dogechain.info
@@ -196,5 +198,3 @@ rankmath.com
 www.ntu.edu.sg
 cf.877774.xyz
 bestcf.030101.xyz
-ali.nonull.pp.ua
-saas.sin.fan
