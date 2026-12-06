@@ -11,6 +11,7 @@ www.oopt.eu.cc
 www.sloomb.com
 cf.xreak.top
 cf.92555.xyz
+www.shopify.com
 ip.skk.moe
 mfa.gov.ua
 www.wto.org
@@ -55,6 +56,7 @@ www.udacity.com
 www.5199dy.com
 linear.app
 cfyx.dnspod.20237737.xyz
+coreweave.com
 www.mc.js.cool
 www.5h.com
 hk.cf.3666888.xyz
@@ -65,7 +67,6 @@ cdn.2x.nz
 www.deepl.com
 cd.cloudflare.19931110.xyz
 use.fontawesome.com
-www.shopify.com
 cloudflare.182682.xyz
 openai.com
 fn.130519.xyz
@@ -108,10 +109,10 @@ npmjs.com
 www.hdmoli.com
 kniu.cc
 cdn.fiatnorm.us.kg
-cfyx.sjzhk.top
 delta68.cf.090227.xyz
 time.is
 v.recipes
+cfyx.sjzhk.top
 ping.pe
 www.whoer.net
 www.elysee.fr
@@ -128,8 +129,10 @@ api.uniapi.io
 debot.ai
 www.hugedomains.com
 codeforces.com
+yg5.ygkkk.dpdns.org
 pubs.acs.org
 s.ee
+redis.io
 www.ventusky.com
 cdnjs.cloudflare.com
 pttime.org
@@ -140,8 +143,6 @@ www.zendesk.com
 iphey.com
 i.loli.net
 moegirl.icu
-redis.io
-yg5.ygkkk.dpdns.org
 investor.apple.com
 www.carousell.sg
 www.trumpstruth.org
@@ -167,7 +168,6 @@ kinsta.com
 warframe.market
 icook.tw
 dogechain.info
-coreweave.com
 help.kolet.com
 dexari.com
 cf1.v8.longsays.com
@@ -176,6 +176,7 @@ oxylabs.io
 kick.com
 macked.app
 www.proxyrarbg.to
+www.people.inc
 www.transgenderdor.org
 gamebanana.com
 cal.com
@@ -192,9 +193,8 @@ pt.btschool.club
 uspto.gov
 yx.cf.090227.xyz
 linkvertise.com
-cdn.sketch.com
 my.vultr.com
-www.people.inc
 merlin.ns.cloudflare.com
 obsidian.md
 cfip.1323123.xyz
+i.111666.best
