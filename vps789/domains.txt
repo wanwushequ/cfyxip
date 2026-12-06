@@ -46,6 +46,7 @@ cloudflare.468123.xyz
 www.gov.il
 131.youxuan.cf.090227.xyz
 cloudflare.19931110.xyz
+mail.notion.com
 cdn1.jwcmdr.top
 nova21.cf.090227.xyz
 w3.org
@@ -96,7 +97,6 @@ fw8je9.cf.3666888.xyz
 img.css.sd
 wppaunz.com
 prizepicks.com
-cf.553314.xyz
 down.anycast.mom
 yx.ars.cc.cd
 cf.0sm.com
@@ -107,12 +107,14 @@ singapore.com
 npmjs.com
 www.hdmoli.com
 kniu.cc
+cf.553314.xyz
 cdn.fiatnorm.us.kg
 cfyx.sjzhk.top
 delta68.cf.090227.xyz
 time.is
 ping.pe
 www.whoer.net
+www.elysee.fr
 9mod.com
 cdn.cf.3666888.xyz
 yg2.ygkkk.dpdns.org
@@ -125,8 +127,8 @@ v.recipes
 api.uniapi.io
 debot.ai
 www.hugedomains.com
-www.elysee.fr
 codeforces.com
+pubs.acs.org
 s.ee
 www.ventusky.com
 cdnjs.cloudflare.com
@@ -146,7 +148,6 @@ www.trumpstruth.org
 registry.yarnpkg.com
 cf.777791.xyz
 db-ip.com
-cdn.jwcmdr.top
 skk.moe
 dash.cloudflare.com
 upfile.live
@@ -161,11 +162,9 @@ cmcc.hw.090227.xyz
 newsroom.avalara.com
 cf.vvhan.com
 wsrv.nl
-mail.notion.com
 tarkov-market.com
 kinsta.com
 warframe.market
-tailwindcss.com
 icook.tw
 dogechain.info
 coreweave.com
@@ -181,6 +180,7 @@ www.people.inc
 www.transgenderdor.org
 gamebanana.com
 cal.com
+tailwindcss.com
 ip.sb
 bestcf.030101.xyz
 www.speedtest.net
@@ -193,8 +193,8 @@ pt.btschool.club
 uspto.gov
 yx.cf.090227.xyz
 linkvertise.com
-mrmacintosh.com
 my.vultr.com
 merlin.ns.cloudflare.com
 obsidian.md
 cfip.1323123.xyz
+i.111666.best
