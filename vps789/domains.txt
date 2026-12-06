@@ -107,11 +107,11 @@ singapore.com
 npmjs.com
 www.hdmoli.com
 kniu.cc
-cf.553314.xyz
 cdn.fiatnorm.us.kg
 cfyx.sjzhk.top
 delta68.cf.090227.xyz
 time.is
+v.recipes
 ping.pe
 www.whoer.net
 www.elysee.fr
@@ -120,10 +120,10 @@ cdn.cf.3666888.xyz
 yg2.ygkkk.dpdns.org
 ping.ctrl.li
 chinwa.cf.090227.xyz
+cf.553314.xyz
 cdn.ddeed.de
 cfip-ct.stoeaves.us.ci
 53.fs1.hubspotusercontent-na1.net
-v.recipes
 api.uniapi.io
 debot.ai
 www.hugedomains.com
@@ -176,7 +176,6 @@ oxylabs.io
 kick.com
 macked.app
 www.proxyrarbg.to
-www.people.inc
 www.transgenderdor.org
 gamebanana.com
 cal.com
@@ -193,8 +192,9 @@ pt.btschool.club
 uspto.gov
 yx.cf.090227.xyz
 linkvertise.com
+cdn.sketch.com
 my.vultr.com
+www.people.inc
 merlin.ns.cloudflare.com
 obsidian.md
 cfip.1323123.xyz
-i.111666.best
