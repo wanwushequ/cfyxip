@@ -166,6 +166,7 @@ gh-proxy.com
 www.postman.com
 dnew.cc
 mvnrepository.com
+leawo.org
 emos.best
 grass.io
 codexradar.com
@@ -190,7 +191,6 @@ kaspa.stream
 appstorrent.ru
 infinitemac.org
 registry.yarnpkg.com
-cf.yj250.bond
 nist.gov
 dogechain.info
 www.libvio.site
