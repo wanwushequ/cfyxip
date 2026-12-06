@@ -26,6 +26,7 @@ cf.qq.ms
 cf.cloudflare.182682.xyz
 harbor58.cf.123456.xyz
 cdns.doon.eu.org
+cf-cname.xingpingcn.top
 staticdelivery.nexusmods.com
 www.vmware.com
 m.iyf.tv
@@ -144,12 +145,10 @@ investor.apple.com
 www.carousell.sg
 www.trumpstruth.org
 registry.yarnpkg.com
-wsrv.nl
 cf.777791.xyz
 db-ip.com
 skk.moe
 dash.cloudflare.com
-cf-cname.xingpingcn.top
 dx.doi.org
 virtualcommtraining.verizon.com
 academy.7shifts.com
@@ -160,6 +159,7 @@ yg1.ygkkk.dpdns.org
 cmcc.hw.090227.xyz
 newsroom.avalara.com
 cf.vvhan.com
+wsrv.nl
 mail.notion.com
 tarkov-market.com
 kinsta.com
@@ -168,7 +168,6 @@ tailwindcss.com
 icook.tw
 dogechain.info
 coreweave.com
-tinyurl.com
 help.kolet.com
 dexari.com
 cf1.v8.longsays.com
@@ -185,6 +184,7 @@ ip.sb
 bestcf.030101.xyz
 www.speedtest.net
 nexusmods.com
+tinyurl.com
 www.crazygames.fr
 mogas.com
 www.revechat.com
