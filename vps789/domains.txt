@@ -45,8 +45,10 @@ www.xiaoshuofen.com
 www.mfyx.cn
 china-telecom.cname.cloudflare.468123.xyz
 cloudflare.468123.xyz
+www.carousell.sg
 www.akasantech.com
 prizepicks.com
+play.mc.js.cool
 www.deepl.com
 cloudflare-ip.mofashi.ltd
 ip.skk.moe
@@ -80,7 +82,6 @@ chinwa.cf.090227.xyz
 www.sloomb.com
 www.dg22.top
 www.giannidelprete.it
-play.mc.js.cool
 cf.xreak.top
 cdn1.jwcmdr.top
 cloudflare.seeck.cn
@@ -105,6 +106,7 @@ youxuan.cf.123456.xyz
 www.vmware.com
 ctlmt.info
 prompt.gzcrtw.com
+cf.vvhan.com
 131.youxuan.cf.090227.xyz
 1.cloudflare.19931110.xyz
 mail.notion.com
@@ -116,7 +118,6 @@ hk.cf.3666888.xyz
 avido.cf.3666888.xyz
 yg13.ygkkk.dpdns.org
 dongbanghong.com
-cf.vvhan.com
 neko.cloudflaree.eu.org
 scribblehub.com
 singapore.com
@@ -141,7 +142,6 @@ cdn.cf.3666888.xyz
 jp.cf.3666888.xyz
 iphey.com
 www.ntu.edu.sg
-www.carousell.sg
 worldvectorlogo.com
 cdnjs.loli.net
 cf.v8.longsays.com
@@ -164,7 +164,6 @@ yg5.ygkkk.dpdns.org
 store.rg-adguard.net
 a.pub.network
 app.rebase.tv
-gamebanana.com
 obsidian.md
 cf-cname.xingpingcn.top
 i.111666.best
@@ -198,3 +197,4 @@ www.ventusky.com
 www.dwk.com
 cdnjs.cloudflare.com
 3.cf.3666888.xyz
+pt.btschool.club
