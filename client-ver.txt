@@ -50,7 +50,7 @@ maxin0324/ClashHM|0.1.0|2026-07-17
 meow-rs/meow-android|1.0.11|2026-11-08
 meow-rs/meow-rs|0.30.0|2026-11-26
 mihomo-party-org/clash-party|2.0.5|2026-11-20
-pluralplay/FlClashX|0.5.10|2026-12-02
+pluralplay/FlClashX|0.5.11|2026-12-07
 popsiclelmlm/Hey|1.3.5|2026-09-22
 qr243vbi/nekobox|5.11.28.3|2026-08-27
 richerfu/Paws|1.2.0|2026-10-16
