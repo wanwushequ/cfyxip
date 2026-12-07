@@ -104,7 +104,6 @@ cdn.fiatnorm.us.kg
 youxuan.cf.123456.xyz
 www.vmware.com
 ctlmt.info
-cfplus.255520.xyz
 prompt.gzcrtw.com
 131.youxuan.cf.090227.xyz
 1.cloudflare.19931110.xyz
@@ -128,6 +127,7 @@ www.udacity.com
 japan.com
 www.jp.pima.gov
 www.government.is
+cfplus.255520.xyz
 yx.cf.090227.xyz
 cdnjs.com
 networksolutions.com
@@ -185,6 +185,7 @@ investor.apple.com
 codexradar.com
 noc.one
 tailwindcss.com
+cf.090227.xyz
 visa.com
 cmcc.090227.xyz
 www.whoer.net
@@ -197,4 +198,3 @@ www.ventusky.com
 www.dwk.com
 cdnjs.cloudflare.com
 3.cf.3666888.xyz
-pt.btschool.club
