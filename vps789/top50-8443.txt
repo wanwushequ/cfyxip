@@ -1,4 +1,4 @@
-162.159.198.1:8443#VPS789优选域名 TOP50 | 12-08 06:45 | BestCF.pages.dev
+162.159.198.1:8443#VPS789优选域名 TOP50 | 12-08 07:12 | BestCF.pages.dev
 cfsaas.080112.xyz:8443#VPS789优选 | cfsaas.080112.xyz
 cfyx.dnspod.20237737.xyz:8443#VPS789优选 | cfyx.dnspod.20237737.xyz
 img.css.sd:8443#VPS789优选 | img.css.sd
@@ -7,12 +7,12 @@ yg11.ygkkk.dpdns.org:8443#VPS789优选 | yg11.ygkkk.dpdns.org
 cfgo.timelate.com:8443#VPS789优选 | cfgo.timelate.com
 cf.cloudflare.182682.xyz:8443#VPS789优选 | cf.cloudflare.182682.xyz
 cf.777791.xyz:8443#VPS789优选 | cf.777791.xyz
+cdn.jwcmdr.top:8443#VPS789优选 | cdn.jwcmdr.top
 da.mfa.gov.ua:8443#VPS789优选 | da.mfa.gov.ua
 yg6.ygkkk.dpdns.org:8443#VPS789优选 | yg6.ygkkk.dpdns.org
 cf.468123.xyz:8443#VPS789优选 | cf.468123.xyz
 ctsg.cfyx.aliyun.20237737.xyz:8443#VPS789优选 | ctsg.cfyx.aliyun.20237737.xyz
 www.oopt.eu.cc:8443#VPS789优选 | www.oopt.eu.cc
-cdn.jwcmdr.top:8443#VPS789优选 | cdn.jwcmdr.top
 down.anycast.mom:8443#VPS789优选 | down.anycast.mom
 cf.legspcpd.top:8443#VPS789优选 | cf.legspcpd.top
 cd.cloudflare.19931110.xyz:8443#VPS789优选 | cd.cloudflare.19931110.xyz
