@@ -129,12 +129,12 @@ ping.pe
 www.udacity.com
 japan.com
 www.jp.pima.gov
+networksolutions.com
 www.government.is
 cfplus.255520.xyz
 yx.cf.090227.xyz
 icook.hk
 cdnjs.com
-networksolutions.com
 appstorrent.ru
 i.loli.net
 skk.moe
@@ -143,7 +143,6 @@ w3.org
 cdn.cf.3666888.xyz
 jp.cf.3666888.xyz
 iphey.com
-www.ntu.edu.sg
 sharray.net
 worldvectorlogo.com
 cdnjs.loli.net
@@ -160,6 +159,7 @@ rargb.to
 www.zendesk.com
 aimagazine.com
 blog.646474.xyz
+www.ntu.edu.sg
 www.hugedomains.com
 virtualcommtraining.verizon.com
 yg5.ygkkk.dpdns.org
@@ -176,13 +176,15 @@ cdn.2158.cc
 hzytjy.cn
 zen-browser.app
 cfip-avg.stoeaves.us.ci
-cm.edu.kg
 store.rg-adguard.net
+1.cf.636949.xyz
 web.yanling.pp.ua
 yx.ars.cc.cd
 moegirl.icu
+stonexbullion.com
 xx.knit.bid
 investor.apple.com
+cm.edu.kg
 codexradar.com
 noc.one
 tailwindcss.com
@@ -196,5 +198,3 @@ encryptedsni.com
 www.jimdo.com
 codeforces.com
 www.ventusky.com
-www.dwk.com
-cdnjs.cloudflare.com
