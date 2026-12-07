@@ -44,7 +44,6 @@ wppaunz.com
 www.xiaoshuofen.com
 www.mfyx.cn
 china-telecom.cname.cloudflare.468123.xyz
-cloudflare.468123.xyz
 www.carousell.sg
 www.akasantech.com
 prizepicks.com
@@ -61,6 +60,7 @@ ikankeji.com
 kniu.cc
 www.mlkj888.com
 china-unicom.cname.cloudflare.468123.xyz
+cloudflare.468123.xyz
 www.vastnovel.com
 cdn.ddeed.de
 cdn.jwcmdr.top
@@ -127,11 +127,11 @@ ping.pe
 www.udacity.com
 japan.com
 www.jp.pima.gov
+networksolutions.com
 www.government.is
 cfplus.255520.xyz
 yx.cf.090227.xyz
 cdnjs.com
-networksolutions.com
 appstorrent.ru
 i.loli.net
 skk.moe
@@ -175,7 +175,6 @@ ct.hw.090227.xyz
 zen-browser.app
 cfip-avg.stoeaves.us.ci
 cm.edu.kg
-1.cf.636949.xyz
 web.yanling.pp.ua
 yx.ars.cc.cd
 moegirl.icu
@@ -198,3 +197,4 @@ www.dwk.com
 cdnjs.cloudflare.com
 3.cf.3666888.xyz
 pt.btschool.club
+pttime.org
