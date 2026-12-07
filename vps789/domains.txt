@@ -39,7 +39,6 @@ dianomi.com
 m.iyf.tv
 cfyx.qdqqd.com
 test.509666.xyz
-www.nexusmods.com
 wppaunz.com
 www.xiaoshuofen.com
 www.mfyx.cn
@@ -56,9 +55,11 @@ cf.130519.xyz
 linear.app
 www.leics.police.uk
 cfvip.cf.3666888.xyz
+www.nexusmods.com
 ikankeji.com
 kniu.cc
 www.mlkj888.com
+ct.hw.090227.xyz
 china-unicom.cname.cloudflare.468123.xyz
 cloudflare.468123.xyz
 www.vastnovel.com
@@ -70,6 +71,7 @@ use.fontawesome.com
 cdns.doon.eu.org
 www.shopify.com
 mfa.gov.ua
+www.5199dy.com
 store.ubi.com
 cf.3666888.xyz
 spring.io
@@ -79,6 +81,7 @@ www.bis.gov
 youxuan.cf.090227.xyz
 101yaoye.com
 chinwa.cf.090227.xyz
+www.gov.il
 www.sloomb.com
 www.dg22.top
 www.giannidelprete.it
@@ -89,7 +92,6 @@ nova21.cf.090227.xyz
 cloudflare.182682.xyz
 ct.090227.xyz
 cf.877771.xyz
-www.5199dy.com
 serviceshub.samsclub.com
 www.5h.com
 jobsdb.com
@@ -109,6 +111,7 @@ prompt.gzcrtw.com
 cf.vvhan.com
 131.youxuan.cf.090227.xyz
 1.cloudflare.19931110.xyz
+mokeedev.com
 mail.notion.com
 comet57.cf.090227.xyz
 doordash.com
@@ -142,12 +145,12 @@ cdn.cf.3666888.xyz
 jp.cf.3666888.xyz
 iphey.com
 www.ntu.edu.sg
+sharray.net
 worldvectorlogo.com
 cdnjs.loli.net
 cf.v8.longsays.com
 icook.tw
 yong.880805.xyz
-sharray.net
 vip.cf.3666888.xyz
 uac.cf.3666888.xyz
 cmcc.hw.090227.xyz
@@ -161,7 +164,6 @@ blog.646474.xyz
 www.hugedomains.com
 virtualcommtraining.verizon.com
 yg5.ygkkk.dpdns.org
-store.rg-adguard.net
 a.pub.network
 app.rebase.tv
 obsidian.md
@@ -171,10 +173,11 @@ i.111666.best
 sg.cf.3666888.xyz
 7.cf.3666888.xyz
 cdn.2158.cc
-ct.hw.090227.xyz
+hzytjy.cn
 zen-browser.app
 cfip-avg.stoeaves.us.ci
 cm.edu.kg
+store.rg-adguard.net
 web.yanling.pp.ua
 yx.ars.cc.cd
 moegirl.icu
@@ -182,6 +185,8 @@ xx.knit.bid
 investor.apple.com
 codexradar.com
 noc.one
+wsrv.nl
+gamebanana.com
 tailwindcss.com
 cf.090227.xyz
 visa.com
@@ -193,8 +198,3 @@ encryptedsni.com
 www.jimdo.com
 codeforces.com
 www.ventusky.com
-www.dwk.com
-cdnjs.cloudflare.com
-3.cf.3666888.xyz
-pt.btschool.club
-pttime.org
