@@ -163,7 +163,6 @@ v.recipes
 mvnrepository.com
 buyshoes.shop
 builtbybuffalo.com
-helium.computer
 warframe.market
 obsidian.md
 yong.880805.xyz
@@ -177,11 +176,11 @@ rargb.to
 www.zendesk.com
 youxuan.cf.123456.xyz
 lose.edu.eu.org
-icook.hk
 singapore.com
 networksolutions.com
 www.doiting.com
 www.itedev.com
+helium.computer
 mrmacintosh.com
 worldvectorlogo.com
 tarkov-market.com
@@ -198,3 +197,4 @@ zen-browser.app
 mail.zrf.me
 wsrv.nl
 cm.cf.090902.xyz
+top-fast.cf.3666888.xyz
