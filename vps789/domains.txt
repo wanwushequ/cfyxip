@@ -159,7 +159,6 @@ rargb.to
 www.zendesk.com
 aimagazine.com
 blog.646474.xyz
-www.ntu.edu.sg
 www.hugedomains.com
 virtualcommtraining.verizon.com
 yg5.ygkkk.dpdns.org
@@ -167,6 +166,7 @@ a.pub.network
 app.rebase.tv
 obsidian.md
 cdn.tzpro.xyz
+www.ntu.edu.sg
 cf-cname.xingpingcn.top
 i.111666.best
 9mod.com
