@@ -2,7 +2,6 @@ cloudflare.182682.xyz
 ikankeji.com
 shanghai.mfa.gov.ua
 cfip-avg.stoeaves.us.ci
-nova21.cf.090227.xyz
 ip.skk.moe
 serviceshub.samsclub.com
 dianomi.com
@@ -12,6 +11,7 @@ china-mobile.cname.cloudflare.468123.xyz
 www.carousell.sg
 www.sloomb.com
 merlin.ns.cloudflare.com
+nova21.cf.090227.xyz
 cf-cname.xingpingcn.top
 fn.130519.xyz
 store.ubi.com
@@ -119,7 +119,6 @@ yxip.cdn.sjzhk.top
 www.wto.org
 www.mastervolt.com
 www.crazygames.fr
-m.iyf.tv
 keji.cf.3666888.xyz
 101yaoye.com
 ct.hw.090227.xyz
@@ -127,7 +126,7 @@ cloudflare.468123.xyz
 www.oopt.eu.cc
 harbor58.cf.123456.xyz
 cf.v8.longsays.com
-tajikistan.mfa.gov.ua
+m.iyf.tv
 cfvip.cf.3666888.xyz
 www.mlkj888.com
 prompt.gzcrtw.com
@@ -138,6 +137,7 @@ yx.ars.cc.cd
 help.kolet.com
 www.meteorelectrical.com
 www.canadatype.com
+tajikistan.mfa.gov.ua
 5.cf.3666888.xyz
 yg1.ygkkk.dpdns.org
 dongbanghong.com
@@ -155,11 +155,8 @@ youxuan.cf.3666888.xyz
 hk.cf.3666888.xyz
 www.gov.il
 yx.cf.090227.xyz
-mokeedev.com
 cf.legspcpd.top
-cfyx.sjzhk.top
 cf.mon3tr.top
-mvnrepository.com
 buyshoes.shop
 builtbybuffalo.com
 warframe.market
@@ -172,14 +169,14 @@ vip.cf.3666888.xyz
 carpt.net
 cmcc.hw.090227.xyz
 mrmacintosh.com
-mail.zrf.me
-rargb.to
 www.zendesk.com
 wsrv.nl
 example.com
+cfyx.sjzhk.top
 v.recipes
 singapore.com
 encryptedsni.com
+mvnrepository.com
 support.communilink.net
 www.itedev.com
 helium.computer
@@ -190,11 +187,14 @@ n8n.io
 ping.pe
 icook.hk
 www.whoer.net
+www.postman.com
 9.cf.3666888.xyz
-pt.btschool.club
 cnllm.com
 kniu.cc
 ping.ctrl.li
 zen-browser.app
+mail.zrf.me
+rargb.to
+mokeedev.com
 cm.cf.090902.xyz
 youxuan.cf.123456.xyz

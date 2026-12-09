@@ -1,9 +1,8 @@
-162.159.198.1:443#VPS789优选域名 TOP50 | 12-09 09:42 | BestCF.pages.dev
+162.159.198.1:443#VPS789优选域名 TOP50 | 12-09 10:12 | BestCF.pages.dev
 cloudflare.182682.xyz:443#VPS789优选 | cloudflare.182682.xyz
 ikankeji.com:443#VPS789优选 | ikankeji.com
 shanghai.mfa.gov.ua:443#VPS789优选 | shanghai.mfa.gov.ua
 cfip-avg.stoeaves.us.ci:443#VPS789优选 | cfip-avg.stoeaves.us.ci
-nova21.cf.090227.xyz:443#VPS789优选 | nova21.cf.090227.xyz
 ip.skk.moe:443#VPS789优选 | ip.skk.moe
 serviceshub.samsclub.com:443#VPS789优选 | serviceshub.samsclub.com
 dianomi.com:443#VPS789优选 | dianomi.com
@@ -13,6 +12,7 @@ china-mobile.cname.cloudflare.468123.xyz:443#VPS789优选 | china-mobile.cname.c
 www.carousell.sg:443#VPS789优选 | www.carousell.sg
 www.sloomb.com:443#VPS789优选 | www.sloomb.com
 merlin.ns.cloudflare.com:443#VPS789优选 | merlin.ns.cloudflare.com
+nova21.cf.090227.xyz:443#VPS789优选 | nova21.cf.090227.xyz
 cf-cname.xingpingcn.top:443#VPS789优选 | cf-cname.xingpingcn.top
 fn.130519.xyz:443#VPS789优选 | fn.130519.xyz
 store.ubi.com:443#VPS789优选 | store.ubi.com
