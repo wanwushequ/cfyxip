@@ -24,7 +24,7 @@ jobs:
       - name: Run version scraper
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          HUAWEI_PROXY_URL: ${{ secrets.HUAWEI_PROXY_URL }}
+          HUAWEI_API_URL: ${{ secrets.HUAWEI_API_URL }}
         run: |
           python << 'EOF'
           import re
@@ -76,19 +76,37 @@ jobs:
               return None, None
 
           def get_huawei_versions(session, pkgs):
-              # 通过透明代理批量查询华为应用市场版本，代理地址只从环境变量读，不写进代码
-              proxy_url = os.getenv('HUAWEI_PROXY_URL')
-              if not proxy_url:
-                  print("HUAWEI_PROXY_URL not set, skipping Huawei")
+              # Actions 里直连华为接口（服务端请求没有跨域问题），逐个包名查询
+              # 接口地址只从环境变量读（逗号分隔多个地址依次尝试），不写进代码
+              api_urls = [u.strip() for u in os.getenv('HUAWEI_API_URL', '').split(',') if u.strip()]
+              if not api_urls:
+                  print("HUAWEI_API_URL not set, skipping Huawei")
                   return {}
-              try:
-                  response = session.get(proxy_url, params={'pkgs': ','.join(pkgs)}, timeout=15)
-                  if response.status_code == 200:
-                      return response.json()
-                  print(f"Huawei proxy returned {response.status_code}")
-              except Exception as e:
-                  print(f"Error fetching Huawei versions: {e}")
-              return {}
+              headers = {
+                  'Content-Type': 'application/json',
+                  'Accept': 'application/json, text/plain, */*',
+                  'Origin': 'https://appgallery.huawei.com',
+                  'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
+              }
+              result = {}
+              for pkg in pkgs:
+                  for api_url in api_urls:
+                      try:
+                          h = dict(headers, Referer=f'https://appgallery.huawei.com/app/detail?id={pkg}')
+                          response = session.post(
+                              api_url, json={'pkgName': pkg}, headers=h, timeout=15)
+                          if response.status_code == 200:
+                              data = response.json()
+                              if data.get('version'):
+                                  result[pkg] = {
+                                      'version': data['version'],
+                                      'releaseDate': data.get('releaseDate'),
+                                  }
+                                  break
+                          print(f"Huawei {pkg}: HTTP {response.status_code}")
+                      except Exception as e:
+                          print(f"Huawei {pkg}: {type(e).__name__}")
+              return result
 
           def main():
               version_data = {}
