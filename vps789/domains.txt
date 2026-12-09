@@ -119,7 +119,6 @@ yg8.ygkkk.dpdns.org
 ping.ctrl.li
 www.gov.il
 yx.cf.090227.xyz
-cfip-avg.stoeaves.us.ci
 cdn.fiatnorm.us.kg
 xbjzcdn.sjzhk.top
 www.udacity.com
@@ -137,16 +136,17 @@ adnjv.cf.3666888.xyz
 10.cf.3666888.xyz
 greim.no
 chinwa.cf.090227.xyz
+cfip-avg.stoeaves.us.ci
 cf.877771.xyz
 store.ubi.com
 hzytjy.cn
 cf.neko.cloudflaree.eu.org
 cfyx.sjzhk.top
+mrmacintosh.com
 static.elfsight.com
 cmcc.090227.xyz
 ct.090227.xyz
 icook.hk
-mrmacintosh.com
 lt.1930812.xyz
 cdnjs.loli.net
 obsidian.md
@@ -181,7 +181,6 @@ eteaf.cf.3666888.xyz
 ct.hw.090227.xyz
 www.6i5.com
 dongbanghong.com
-wsrv.nl
 hlib.cc
 moegirl.icu
 singapore.com
@@ -192,6 +191,7 @@ uptimerobot.com
 help.kolet.com
 totoro.im
 zen-browser.app
+wsrv.nl
 tarkov-market.com
 skk.moe
 icook.tw
