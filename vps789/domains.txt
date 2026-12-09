@@ -102,7 +102,6 @@ delta68.cf.090227.xyz
 cmcc.vvvv.ee
 yg13.ygkkk.dpdns.org
 ctsg.cfyx.aliyun.20237737.xyz
-yx.oracle-img.eu.org
 cdn1.jwcmdr.top
 comet57.cf.090227.xyz
 cloudflare.seeck.cn
@@ -119,6 +118,7 @@ yg8.ygkkk.dpdns.org
 ping.ctrl.li
 www.gov.il
 yx.cf.090227.xyz
+yx.oracle-img.eu.org
 cdn.fiatnorm.us.kg
 xbjzcdn.sjzhk.top
 www.udacity.com
@@ -150,6 +150,7 @@ icook.hk
 cdnjs.loli.net
 obsidian.md
 cdn.tzpro.xyz
+www.5199dy.com
 hk.cf.3666888.xyz
 11.cf.3666888.xyz
 cfip-avg.stoeaves.us.ci
@@ -157,7 +158,6 @@ investor.apple.com
 store.rg-adguard.net
 cf.090227.xyz
 iili.io
-www.5199dy.com
 blog.raindew.576555.xyz
 www.dentoncounty.gov
 serviceshub.samsclub.com
@@ -175,7 +175,7 @@ a.pub.network
 warframe.market
 iphey.com
 www.whoer.net
-kwiat.com
+uptimerobot.com
 2.cf.3666888.xyz
 eteaf.cf.3666888.xyz
 ct.hw.090227.xyz
@@ -186,8 +186,8 @@ moegirl.icu
 singapore.com
 cn.vuejs.org
 dx.doi.org
+kwiat.com
 moodle.org
-uptimerobot.com
 help.kolet.com
 totoro.im
 zen-browser.app
