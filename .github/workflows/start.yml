@@ -36,7 +36,7 @@ jobs:
             # "yutian.yml|20"
             # "tiancheng3.yml|20"
             "cfyes.yml|40"
-            "github-client-ver.yml|40"
+            "update-client-versions.yml|50"
             "tiancheng1.yml|40"
             "tiancheng2.yml|40"
             "s5gy.yml|40"
