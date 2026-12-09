@@ -42,6 +42,10 @@ genyleap/GenyConnect|1.4.950|2026-09-14
 getsurfboard/surfboard|mobile-2.37.0|2026-12-09
 hiddify/hiddify-app|5.9.15|2026-11-19
 hiddify/hiddify-next|5.9.15|2026-11-19
+huawei=com.droi.tong|1.0.10.93|2026-10-21
+huawei=com.easy.hmos.abroad|1.02.60|2026-10-27
+huawei=com.ly.fluxway|0.0.4|2026-12-08
+huawei=com.tunbox.client|0.9.5|2026-12-02
 huawei=org.xbgroup.clashbox|2.1.0|2026-09-08
 ibigbug/clash-rs|0.11.0|2026-12-04
 ks-lm-kf/harmony-kslmkf-karing-hap|1.11.1|2026-11-26
