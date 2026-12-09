@@ -74,7 +74,6 @@ down.anycast.mom
 midjourney.com
 cloudflare-ip.mofashi.ltd
 www.udacity.com
-tajikistan.mfa.gov.ua
 cf.3666888.xyz
 nexusmods.com
 spring.io
@@ -94,6 +93,7 @@ www.shopify.com
 cf.877771.xyz
 mfa.gov.ua
 cfsaas.080112.xyz
+tajikistan.mfa.gov.ua
 www.vmware.com
 1.cf.3666888.xyz
 img.css.sd
@@ -144,9 +144,9 @@ japan.com
 dongbanghong.com
 cdn.ddeed.de
 lt.1930812.xyz
+www.owlgraphic.com
 comet57.cf.090227.xyz
 yg3.ygkkk.dpdns.org
-www.owlgraphic.com
 iphey.com
 ct.090227.xyz
 www.jimdo.com
@@ -160,11 +160,9 @@ example.com
 cf.legspcpd.top
 cfyx.sjzhk.top
 cf.mon3tr.top
-v.recipes
 mvnrepository.com
 buyshoes.shop
 builtbybuffalo.com
-www.doiting.com
 warframe.market
 obsidian.md
 yong.880805.xyz
@@ -177,6 +175,7 @@ mrmacintosh.com
 mail.zrf.me
 rargb.to
 www.zendesk.com
+v.recipes
 singapore.com
 encryptedsni.com
 networksolutions.com
@@ -191,6 +190,7 @@ n8n.io
 ping.pe
 icook.hk
 www.whoer.net
+hk.cf.3666888.xyz
 9.cf.3666888.xyz
 pt.btschool.club
 cnllm.com
