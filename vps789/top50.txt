@@ -1,4 +1,4 @@
-162.159.198.1:443#VPS789优选域名 TOP50 | 12-09 10:42 | BestCF.pages.dev
+162.159.198.1:443#VPS789优选域名 TOP50 | 12-09 11:12 | BestCF.pages.dev
 cloudflare.182682.xyz:443#VPS789优选 | cloudflare.182682.xyz
 ikankeji.com:443#VPS789优选 | ikankeji.com
 shanghai.mfa.gov.ua:443#VPS789优选 | shanghai.mfa.gov.ua
@@ -7,7 +7,6 @@ ip.skk.moe:443#VPS789优选 | ip.skk.moe
 serviceshub.samsclub.com:443#VPS789优选 | serviceshub.samsclub.com
 dianomi.com:443#VPS789优选 | dianomi.com
 www.5h.com:443#VPS789优选 | www.5h.com
-yg8.ygkkk.dpdns.org:443#VPS789优选 | yg8.ygkkk.dpdns.org
 china-mobile.cname.cloudflare.468123.xyz:443#VPS789优选 | china-mobile.cname.cloudflare.468123.xyz
 www.carousell.sg:443#VPS789优选 | www.carousell.sg
 www.sloomb.com:443#VPS789优选 | www.sloomb.com
@@ -31,6 +30,7 @@ fw8je9.cf.3666888.xyz:443#VPS789优选 | fw8je9.cf.3666888.xyz
 test.509666.xyz:443#VPS789优选 | test.509666.xyz
 china.mfa.gov.ua:443#VPS789优选 | china.mfa.gov.ua
 yg6.ygkkk.dpdns.org:443#VPS789优选 | yg6.ygkkk.dpdns.org
+yg8.ygkkk.dpdns.org:443#VPS789优选 | yg8.ygkkk.dpdns.org
 www.hdmoli.com:443#VPS789优选 | www.hdmoli.com
 www.xiaoshuofen.com:443#VPS789优选 | www.xiaoshuofen.com
 cfgo.timelate.com:443#VPS789优选 | cfgo.timelate.com
