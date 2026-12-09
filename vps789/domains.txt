@@ -136,7 +136,6 @@ adnjv.cf.3666888.xyz
 10.cf.3666888.xyz
 greim.no
 chinwa.cf.090227.xyz
-cfip-avg.stoeaves.us.ci
 cf.877771.xyz
 store.ubi.com
 hzytjy.cn
@@ -146,13 +145,14 @@ mrmacintosh.com
 static.elfsight.com
 cmcc.090227.xyz
 ct.090227.xyz
-icook.hk
 lt.1930812.xyz
+icook.hk
 cdnjs.loli.net
 obsidian.md
 cdn.tzpro.xyz
 hk.cf.3666888.xyz
 11.cf.3666888.xyz
+cfip-avg.stoeaves.us.ci
 investor.apple.com
 store.rg-adguard.net
 cf.090227.xyz
