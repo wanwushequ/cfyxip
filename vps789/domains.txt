@@ -4,6 +4,7 @@ cdns.doon.eu.org
 mfa.gov.ua
 staticdelivery.nexusmods.com
 linear.app
+cf.3666888.xyz
 cfyx.aliyun.20237737.xyz
 www.jp.pima.gov
 dianomi.com
@@ -14,11 +15,11 @@ shanghai.mfa.gov.ua
 www.carousell.sg
 cf.qq.ms
 cf.cloudflare.182682.xyz
+cf.xreak.top
 mail.notion.com
 cf.92555.xyz
 cfsaas.080112.xyz
 cf.130519.xyz
-cf.3666888.xyz
 da.mfa.gov.ua
 constitution.congress.gov
 www.mastervolt.com
@@ -34,7 +35,6 @@ www.hdmoli.com
 www.sloomb.com
 www.dg22.top
 www.giannidelprete.it
-cf.xreak.top
 cloudflare.19931110.xyz
 cdn.jwcmdr.top
 kinsta.com
@@ -175,6 +175,7 @@ a.pub.network
 warframe.market
 iphey.com
 www.whoer.net
+kwiat.com
 uptimerobot.com
 2.cf.3666888.xyz
 eteaf.cf.3666888.xyz
@@ -188,7 +189,6 @@ moegirl.icu
 singapore.com
 cn.vuejs.org
 dx.doi.org
-kwiat.com
 moodle.org
 help.kolet.com
 totoro.im
