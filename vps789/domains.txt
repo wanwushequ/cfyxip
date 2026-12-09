@@ -106,7 +106,6 @@ prizepicks.com
 cdn.fiatnorm.us.kg
 cf.yj250.bond
 cf.92555.xyz
-cf.v8.longsays.com
 guide.for.edu.sg
 cdn.cf.3666888.xyz
 greim.no
@@ -118,6 +117,7 @@ yfvsdf.cf.3666888.xyz
 cloudflare.seeck.cn
 cd.cloudflare.19931110.xyz
 yxip.cdn.sjzhk.top
+cf.v8.longsays.com
 www.wto.org
 www.mastervolt.com
 www.crazygames.fr
@@ -173,20 +173,19 @@ qoj.ac
 jp.cf.3666888.xyz
 vip.cf.3666888.xyz
 carpt.net
-kniu.cc
+mrmacintosh.com
 mail.zrf.me
 rargb.to
 www.zendesk.com
-lose.edu.eu.org
 singapore.com
 encryptedsni.com
 networksolutions.com
 www.itedev.com
 helium.computer
 zen-browser.app
-mrmacintosh.com
 worldvectorlogo.com
 wsrv.nl
+api2-ide.imgnxa.com
 tarkov-market.com
 n8n.io
 ping.pe
@@ -195,6 +194,7 @@ www.whoer.net
 9.cf.3666888.xyz
 pt.btschool.club
 cnllm.com
+kniu.cc
 ping.ctrl.li
 cm.cf.090902.xyz
 top-fast.cf.3666888.xyz
