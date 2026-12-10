@@ -135,7 +135,6 @@ adnjv.cf.3666888.xyz
 10.cf.3666888.xyz
 greim.no
 chinwa.cf.090227.xyz
-cf.877771.xyz
 store.ubi.com
 hzytjy.cn
 cf.neko.cloudflaree.eu.org
@@ -143,6 +142,7 @@ cfyx.sjzhk.top
 static.elfsight.com
 cmcc.090227.xyz
 ct.090227.xyz
+cf.877771.xyz
 mrmacintosh.com
 lt.1930812.xyz
 icook.hk
@@ -156,6 +156,7 @@ yx.oracle-img.eu.org
 cdn.tzpro.xyz
 investor.apple.com
 store.rg-adguard.net
+a.pub.network
 cf.090227.xyz
 iili.io
 blog.raindew.576555.xyz
@@ -171,7 +172,6 @@ mvnrepository.com
 networksolutions.com
 www.dwk.com
 cu.hw.090227.xyz
-a.pub.network
 warframe.market
 iphey.com
 www.whoer.net
@@ -187,14 +187,14 @@ hlib.cc
 moegirl.icu
 singapore.com
 cn.vuejs.org
-dx.doi.org
 moodle.org
-help.kolet.com
 totoro.im
 zen-browser.app
-tarkov-market.com
 skk.moe
 icook.tw
 www.postman.com
 mokeedev.com
 example.com
+gamebanana.com
+blog.646474.xyz
+images.weserv.nl
