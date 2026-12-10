@@ -152,9 +152,9 @@ s.bookcdn.com
 shields.io
 cmcc.090227.xyz
 cloudflare.net
+icook.hk
 www.whoer.net
 www.whatismyip.com
-fbi.gov
 dx.doi.org
 stonexbullion.com
 crinacle.com
@@ -171,7 +171,6 @@ pubs.acs.org
 131.youxuan.cf.090227.xyz
 yfvsdf.cf.3666888.xyz
 cf.v8.longsays.com
-icook.hk
 cn.vuejs.org
 debot.ai
 stlouiscountymo.gov
@@ -180,13 +179,14 @@ unpkg.com
 challenges.cloudflare.com
 totoro.im
 scalacube.com
-yd.zhuqq.qzz.io
 codexradar.com
+alternativeto.net
 worldvectorlogo.com
 s.ee
 dash.cloudflare.com
 bestcf.030101.xyz
 japan.com
+fbi.gov
 www.postman.com
 redis.io
 serviceshub.samsclub.com
