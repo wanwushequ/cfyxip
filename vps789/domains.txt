@@ -66,7 +66,6 @@ play.mc.js.cool
 1.cloudflare.19931110.xyz
 www.deepl.com
 cf.777791.xyz
-cdn.jwcmdr.top
 kinsta.com
 cd.cloudflare.19931110.xyz
 youxuan.cf.123456.xyz
@@ -106,6 +105,7 @@ cf.468123.xyz
 yx.cf.090227.xyz
 www.giannidelprete.it
 cdn.ddeed.de
+cdn.jwcmdr.top
 down.anycast.mom
 www.ntu.edu.sg
 sg.cf.3666888.xyz
@@ -181,7 +181,6 @@ totoro.im
 scalacube.com
 codexradar.com
 alternativeto.net
-worldvectorlogo.com
 s.ee
 dash.cloudflare.com
 bestcf.030101.xyz
@@ -191,10 +190,11 @@ www.postman.com
 redis.io
 serviceshub.samsclub.com
 www.npmjs.com
-ahrefs.com
 themeisle.com
 npmjs.com
 rocketreach.co
 qoj.ac
 cdnjs.cloudflare.com
 avido.cf.3666888.xyz
+hfqek.cf.3666888.xyz
+5.cf.3666888.xyz
