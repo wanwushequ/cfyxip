@@ -11,7 +11,6 @@ greim.no
 cfplus.255520.xyz
 www.akasantech.com
 mail.notion.com
-cdn.jwcmdr.top
 midjourney.com
 cf.legspcpd.top
 cdns.doon.eu.org
@@ -67,6 +66,7 @@ play.mc.js.cool
 1.cloudflare.19931110.xyz
 www.deepl.com
 cf.777791.xyz
+cdn.jwcmdr.top
 kinsta.com
 cd.cloudflare.19931110.xyz
 youxuan.cf.123456.xyz

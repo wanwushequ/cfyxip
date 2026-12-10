@@ -1,4 +1,4 @@
-162.159.198.1:443#VPS789优选域名 TOP50 | 12-11 04:42 | BestCF.pages.dev
+162.159.198.1:443#VPS789优选域名 TOP50 | 12-11 05:14 | BestCF.pages.dev
 cfsaas.080112.xyz:443#VPS789优选 | cfsaas.080112.xyz
 funko.com:443#VPS789优选 | funko.com
 cf.xreak.top:443#VPS789优选 | cf.xreak.top
@@ -12,7 +12,6 @@ greim.no:443#VPS789优选 | greim.no
 cfplus.255520.xyz:443#VPS789优选 | cfplus.255520.xyz
 www.akasantech.com:443#VPS789优选 | www.akasantech.com
 mail.notion.com:443#VPS789优选 | mail.notion.com
-cdn.jwcmdr.top:443#VPS789优选 | cdn.jwcmdr.top
 midjourney.com:443#VPS789优选 | midjourney.com
 cf.legspcpd.top:443#VPS789优选 | cf.legspcpd.top
 cdns.doon.eu.org:443#VPS789优选 | cdns.doon.eu.org
@@ -49,4 +48,5 @@ doordash.com:443#VPS789优选 | doordash.com
 harbor58.cf.123456.xyz:443#VPS789优选 | harbor58.cf.123456.xyz
 ip.skk.moe:443#VPS789优选 | ip.skk.moe
 mfa.gov.ua:443#VPS789优选 | mfa.gov.ua
+store.ubi.com:443#VPS789优选 | store.ubi.com
 162.159.197.1:443#VPS789优选域名 | 分享免费优选网 BestCF.pages.dev

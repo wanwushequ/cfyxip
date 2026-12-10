@@ -1,4 +1,4 @@
-162.159.198.1:443#VPS789优选域名 TOP100 | 12-11 04:42 | BestCF.pages.dev
+162.159.198.1:443#VPS789优选域名 TOP100 | 12-11 05:14 | BestCF.pages.dev
 cfsaas.080112.xyz:443#VPS789优选 | cfsaas.080112.xyz
 funko.com:443#VPS789优选 | funko.com
 cf.xreak.top:443#VPS789优选 | cf.xreak.top
@@ -12,7 +12,6 @@ greim.no:443#VPS789优选 | greim.no
 cfplus.255520.xyz:443#VPS789优选 | cfplus.255520.xyz
 www.akasantech.com:443#VPS789优选 | www.akasantech.com
 mail.notion.com:443#VPS789优选 | mail.notion.com
-cdn.jwcmdr.top:443#VPS789优选 | cdn.jwcmdr.top
 midjourney.com:443#VPS789优选 | midjourney.com
 cf.legspcpd.top:443#VPS789优选 | cf.legspcpd.top
 cdns.doon.eu.org:443#VPS789优选 | cdns.doon.eu.org
@@ -68,6 +67,7 @@ play.mc.js.cool:443#VPS789优选 | play.mc.js.cool
 1.cloudflare.19931110.xyz:443#VPS789优选 | 1.cloudflare.19931110.xyz
 www.deepl.com:443#VPS789优选 | www.deepl.com
 cf.777791.xyz:443#VPS789优选 | cf.777791.xyz
+cdn.jwcmdr.top:443#VPS789优选 | cdn.jwcmdr.top
 kinsta.com:443#VPS789优选 | kinsta.com
 cd.cloudflare.19931110.xyz:443#VPS789优选 | cd.cloudflare.19931110.xyz
 youxuan.cf.123456.xyz:443#VPS789优选 | youxuan.cf.123456.xyz
