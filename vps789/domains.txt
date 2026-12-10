@@ -104,7 +104,6 @@ yg13.ygkkk.dpdns.org
 ctsg.cfyx.aliyun.20237737.xyz
 cdn1.jwcmdr.top
 comet57.cf.090227.xyz
-cloudflare.seeck.cn
 yx.ars.cc.cd
 m.iyf.tv
 youxuan.cf.090227.xyz
@@ -120,6 +119,7 @@ www.gov.il
 yx.cf.090227.xyz
 cdn.fiatnorm.us.kg
 xbjzcdn.sjzhk.top
+cloudflare.seeck.cn
 www.udacity.com
 fn.130519.xyz
 cu.877774.xyz
@@ -143,17 +143,17 @@ cfyx.sjzhk.top
 static.elfsight.com
 cmcc.090227.xyz
 ct.090227.xyz
-yx.oracle-img.eu.org
 mrmacintosh.com
 lt.1930812.xyz
 icook.hk
 cdnjs.loli.net
 obsidian.md
-cdn.tzpro.xyz
 www.5199dy.com
 hk.cf.3666888.xyz
 11.cf.3666888.xyz
 cfip-avg.stoeaves.us.ci
+yx.oracle-img.eu.org
+cdn.tzpro.xyz
 investor.apple.com
 store.rg-adguard.net
 cf.090227.xyz
