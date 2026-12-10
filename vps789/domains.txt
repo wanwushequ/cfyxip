@@ -114,6 +114,7 @@ chinwa.cf.090227.xyz
 yg8.ygkkk.dpdns.org
 kniu.cc
 www.sloomb.com
+cfip-avg.stoeaves.us.ci
 cdn.jwcmdr.top
 merlin.ns.cloudflare.com
 www.azul.com
@@ -132,7 +133,6 @@ jp.cf.3666888.xyz
 cf1s.cf.3666888.xyz
 www.galgamex.net
 www.dg22.top
-cfip-avg.stoeaves.us.ci
 mokeedev.com
 yg3.ygkkk.dpdns.org
 warframe.market
