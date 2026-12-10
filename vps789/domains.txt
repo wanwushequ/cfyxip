@@ -17,6 +17,7 @@ cf.qq.ms
 cf.cloudflare.182682.xyz
 cf.xreak.top
 mail.notion.com
+youxuan.cf.123456.xyz
 cf.92555.xyz
 cfsaas.080112.xyz
 cf.130519.xyz
@@ -39,7 +40,6 @@ cloudflare.19931110.xyz
 cdn.jwcmdr.top
 kinsta.com
 use.fontawesome.com
-youxuan.cf.123456.xyz
 harbor58.cf.123456.xyz
 cloudflare-ip.mofashi.ltd
 cf-cname.xingpingcn.top
@@ -61,6 +61,7 @@ play.mc.js.cool
 www.zendesk.com
 53.fs1.hubspotusercontent-na1.net
 down.anycast.mom
+midjourney.com
 yxip.cdn.sjzhk.top
 nova21.cf.090227.xyz
 openai.com
@@ -75,6 +76,7 @@ yg9.ygkkk.dpdns.org
 yg11.ygkkk.dpdns.org
 wppaunz.com
 cnllm.com
+kniu.cc
 china-telecom.cname.cloudflare.468123.xyz
 china-mobile.cname.cloudflare.468123.xyz
 cloudflare.468123.xyz
@@ -82,14 +84,12 @@ cfplus.255520.xyz
 funko.com
 www.deepl.com
 merlin.ns.cloudflare.com
-midjourney.com
 cf.legspcpd.top
 cd.cloudflare.19931110.xyz
 ip.skk.moe
 www.leics.police.uk
 sanwang.cf.3666888.xyz
 www.nexusmods.com
-kniu.cc
 www.bangbenjiaju.com
 uspto.gov
 cfgo.timelate.com
@@ -196,5 +196,5 @@ tarkov-market.com
 skk.moe
 icook.tw
 www.postman.com
-codeforces.com
-www.ventusky.com
+mokeedev.com
+example.com
