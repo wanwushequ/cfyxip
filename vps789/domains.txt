@@ -169,15 +169,16 @@ www.chess.com
 cloudflare.com
 comet57.cf.090227.xyz
 www.azul.com
-cfip.1323123.xyz
 time.is
 ip.sb
 dx.doi.org
 emos.prlo.de
 www.nomios.com
 obsidian.md
+cfip.1323123.xyz
 kickstarter.com
 japan.com
+www.stayaka.com
 tinyurl.com
 moodle.org
 zoominfo.com
@@ -197,4 +198,3 @@ tailwindcss.com
 v.recipes
 api.uniapi.io
 debot.ai
-www.ox.ac.uk
