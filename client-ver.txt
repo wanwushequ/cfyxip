@@ -16,7 +16,7 @@ Juwan-Hwang/Zephyr|2.6.2|2026-12-09
 KaringX/clashmi|1.0.34.2003|2026-12-07
 KaringX/karing|1.2.26.2934|2026-11-19
 Kindness-Kismet/stelliberty|2.0.42|2026-12-11
-Leadaxe/sing-box-lx|1.14.8-lx.53|2026-12-11
+Leadaxe/sing-box-lx|1.14.9-lx.54|2026-12-12
 MatsuriDayo/NekoBoxForAndroid|1.4.2|2026-02-09
 MetaCubeX/ClashMetaForAndroid|2.11.37|2026-11-11
 MetaCubeX/ClashX.Meta|1.4.48|2026-11-13
