@@ -12,7 +12,7 @@ GtxFury/FlyClash-Android|0.2.1.9-Alpha|2026-09-07
 Happ-proxy/happ-desktop|4.8.17|2026-12-05
 Henry-Fox/OhosXray|1.2.3|2026-09-16
 JuckyLee668/v2rayH|0.3.6|2026-12-09
-Juwan-Hwang/Zephyr|2.6.3|2026-12-12
+Juwan-Hwang/Zephyr|2.6.2|2026-12-09
 KaringX/clashmi|1.0.34.2003|2026-12-07
 KaringX/karing|1.2.26.2934|2026-11-19
 Kindness-Kismet/stelliberty|2.0.42|2026-12-11
