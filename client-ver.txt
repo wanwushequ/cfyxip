@@ -26,7 +26,7 @@ Openwrt-Passwall/openwrt-passwall|26.12.1-1|2026-12-01
 Openwrt-Passwall/openwrt-passwall2|26.12.1-1|2026-12-01
 PhoenixNil/XrayUI-dev|2.0.0|2026-12-09
 RoperYoung/clash-mihomo-for-haymonyos|2.11.27-meta-harmony-r1|2026-05-25
-SagerNet/sing-box|1.14.8|2026-12-06
+SagerNet/sing-box|1.14.9|2026-12-11
 Sitoi/ClashBar|0.3.6|2026-09-30
 Siu-Leung/NekoPro|1.5.3|2026-12-10
 VOD-Studio/ArkClash|0.7.0|2026-12-09
