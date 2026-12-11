@@ -22,7 +22,6 @@ yg11.ygkkk.dpdns.org
 china-telecom.cname.cloudflare.468123.xyz
 china-unicom.cname.cloudflare.468123.xyz
 www.blibli.com
-ctsg.cfyx.aliyun.20237737.xyz
 cf.qq.ms
 funko.com
 down.anycast.mom
@@ -43,6 +42,7 @@ cnllm.com
 kniu.cc
 www.bangbenjiaju.com
 yx.cf.090227.xyz
+ctsg.cfyx.aliyun.20237737.xyz
 prizepicks.com
 cfip-avg.stoeaves.us.ci
 play.mc.js.cool
@@ -109,6 +109,7 @@ azul.com
 cf.877771.xyz
 cfvip.cf.3666888.xyz
 yg6.ygkkk.dpdns.org
+cdn.jwcmdr.top
 cloudflare.seeck.cn
 yxip.cdn.sjzhk.top
 cf.mon3tr.top
@@ -127,7 +128,6 @@ youxuan.cf.3666888.xyz
 101yaoye.com
 ct.hw.090227.xyz
 prompt.gzcrtw.com
-cdn.jwcmdr.top
 xbjzcdn.sjzhk.top
 shields.io
 www.hugedomains.com
@@ -168,13 +168,13 @@ www.chess.com
 cloudflare.com
 comet57.cf.090227.xyz
 www.azul.com
-cfip.1323123.xyz
 time.is
 ip.sb
 dx.doi.org
 emos.prlo.de
 www.nomios.com
 obsidian.md
+cfip.1323123.xyz
 kickstarter.com
 japan.com
 www.stayaka.com
