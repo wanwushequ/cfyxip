@@ -41,6 +41,7 @@ freephilx/FlClash-Lite|0.9.5|2026-11-27
 fw876/helloworld|198.6|2026-12-06
 genyleap/GenyConnect|1.4.950|2026-09-14
 getsurfboard/surfboard|mobile-2.37.0|2026-12-09
+hacrubin/HacBox|0.2.6.1|2026-12-09
 hiddify/hiddify-app|5.9.15|2026-11-19
 hiddify/hiddify-next|5.9.15|2026-11-19
 htoay/Bettbox|ohos-v1.19.8|2026-11-14
