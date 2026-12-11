@@ -1,17 +1,15 @@
-162.159.198.1:443#VPS789优选域名 TOP50 | 12-12 04:12 | BestCF.pages.dev
+162.159.198.1:443#VPS789优选域名 TOP50 | 12-12 04:42 | BestCF.pages.dev
 ip.skk.moe:443#VPS789优选 | ip.skk.moe
 ikankeji.com:443#VPS789优选 | ikankeji.com
 lt.1930812.xyz:443#VPS789优选 | lt.1930812.xyz
 cf.cloudflare.182682.xyz:443#VPS789优选 | cf.cloudflare.182682.xyz
 cf.777791.xyz:443#VPS789优选 | cf.777791.xyz
-cfyx.aliyun.20237737.xyz:443#VPS789优选 | cfyx.aliyun.20237737.xyz
 cfyx.dnspod.20237737.xyz:443#VPS789优选 | cfyx.dnspod.20237737.xyz
 www.hdmoli.com:443#VPS789优选 | www.hdmoli.com
 www.xiaoshuofen.com:443#VPS789优选 | www.xiaoshuofen.com
 cf.468123.xyz:443#VPS789优选 | cf.468123.xyz
 cfgo.timelate.com:443#VPS789优选 | cfgo.timelate.com
 cf.legspcpd.top:443#VPS789优选 | cf.legspcpd.top
-cd.cloudflare.19931110.xyz:443#VPS789优选 | cd.cloudflare.19931110.xyz
 youxuan.cf.123456.xyz:443#VPS789优选 | youxuan.cf.123456.xyz
 harbor58.cf.123456.xyz:443#VPS789优选 | harbor58.cf.123456.xyz
 cdns.doon.eu.org:443#VPS789优选 | cdns.doon.eu.org
@@ -19,6 +17,7 @@ www.shopify.com:443#VPS789优选 | www.shopify.com
 fn.130519.xyz:443#VPS789优选 | fn.130519.xyz
 cfsaas.080112.xyz:443#VPS789优选 | cfsaas.080112.xyz
 store.ubi.com:443#VPS789优选 | store.ubi.com
+cfyx.aliyun.20237737.xyz:443#VPS789优选 | cfyx.aliyun.20237737.xyz
 www.mc.js.cool:443#VPS789优选 | www.mc.js.cool
 www.5h.com:443#VPS789优选 | www.5h.com
 yg11.ygkkk.dpdns.org:443#VPS789优选 | yg11.ygkkk.dpdns.org
@@ -30,6 +29,7 @@ cf.qq.ms:443#VPS789优选 | cf.qq.ms
 funko.com:443#VPS789优选 | funko.com
 down.anycast.mom:443#VPS789优选 | down.anycast.mom
 midjourney.com:443#VPS789优选 | midjourney.com
+cd.cloudflare.19931110.xyz:443#VPS789优选 | cd.cloudflare.19931110.xyz
 delta68.cf.090227.xyz:443#VPS789优选 | delta68.cf.090227.xyz
 www.5199dy.com:443#VPS789优选 | www.5199dy.com
 linear.app:443#VPS789优选 | linear.app
