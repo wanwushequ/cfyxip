@@ -67,6 +67,7 @@ play.mc.js.cool
 www.deepl.com
 cf.777791.xyz
 kinsta.com
+cloudflare.seeck.cn
 cd.cloudflare.19931110.xyz
 youxuan.cf.123456.xyz
 w3.org
@@ -91,7 +92,6 @@ prizepicks.com
 cf.qq.ms
 cloudflare.19931110.xyz
 53.fs1.hubspotusercontent-na1.net
-cloudflare.seeck.cn
 nova21.cf.090227.xyz
 cf.92555.xyz
 ct.090227.xyz
@@ -135,7 +135,6 @@ www.galgamex.net
 www.dg22.top
 mokeedev.com
 yg3.ygkkk.dpdns.org
-warframe.market
 kickstarter.com
 mogas.com
 1.cf.3666888.xyz
@@ -151,6 +150,7 @@ cdn.555586.xyz
 pttime.org
 crypto.cloudflare.com
 s.bookcdn.com
+warframe.market
 shields.io
 cmcc.090227.xyz
 cf.v8.longsays.com
@@ -166,11 +166,11 @@ www.sofi.com
 101yaoye.com
 cmcc.hw.090227.xyz
 newsroom.avalara.com
-api.cloudflare.com
 www.oopt.eu.cc
 pubs.acs.org
 131.youxuan.cf.090227.xyz
 yfvsdf.cf.3666888.xyz
+delta68.cf.090227.xyz
 cn.vuejs.org
 debot.ai
 stlouiscountymo.gov
