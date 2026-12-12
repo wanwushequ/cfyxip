@@ -9,6 +9,7 @@ www.shopify.com
 openai.com
 cf.130519.xyz
 m.iyf.tv
+yg12.ygkkk.dpdns.org
 china-unicom.cname.cloudflare.468123.xyz
 play.mc.js.cool
 1.cloudflare.19931110.xyz
@@ -27,7 +28,6 @@ www.dentoncounty.gov
 coreweave.com
 www.vmware.com
 yg9.ygkkk.dpdns.org
-yg12.ygkkk.dpdns.org
 china-mobile.cname.cloudflare.468123.xyz
 cdn.2x.nz
 www.vastnovel.com
@@ -63,8 +63,8 @@ use.fontawesome.com
 china.mfa.gov.ua
 fn.130519.xyz
 store.ubi.com
-cf.3666888.xyz
 guide.for.edu.sg
+academy.7shifts.com
 jobsdb.com
 yg6.ygkkk.dpdns.org
 yg8.ygkkk.dpdns.org
@@ -80,10 +80,10 @@ cfplus.255520.xyz
 dongbanghong.com
 cfip-ct.stoeaves.us.ci
 da.mfa.gov.ua
-academy.7shifts.com
 cloudflare-ip.mofashi.ltd
 cf-cname.xingpingcn.top
 linear.app
+cf.3666888.xyz
 dianomi.com
 www.mlkj888.com
 chinwa.cf.090227.xyz
@@ -133,7 +133,6 @@ example.com
 s.bookcdn.com
 www.spaceship.com
 dash.cloudflare.com
-www.ntu.edu.sg
 singapore.com
 redis.io
 dx.doi.org
@@ -147,23 +146,22 @@ tajikistan.mfa.gov.ua
 hsl.upstate.edu
 www.trumpinternationalrealty.com
 codexradar.com
-cdnjs.loli.net
 i.loli.net
 opencode.ai
 nist.gov
 gitlab.com
 cmcc.vvvv.ee
-informahealthcare.com
 www.npmjs.com
 pure.coupert.com
 www.gov.il
 www.trump.com
 appstorrent.ru
-cf.cloudflare.182682.xyz
+cdnjs.loli.net
 yxip.cdn.sjzhk.top
 moegirl.icu
 kwiat.com
 vayyar.com
+informahealthcare.com
 codeforces.com
 clickhouse.com
 www.canadatype.com
@@ -198,3 +196,5 @@ cfyx.dnspod.20237737.xyz
 ddk.cfyx.20237737.xyz
 www.wuduanyun.com
 egov.uscis.gov
+stores.staples.com
+versantstore.pearson.com
