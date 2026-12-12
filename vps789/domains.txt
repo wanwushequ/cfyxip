@@ -7,7 +7,6 @@ www.hdmoli.com
 www.xiaoshuofen.com
 cf.468123.xyz
 cfgo.timelate.com
-cf.legspcpd.top
 youxuan.cf.123456.xyz
 harbor58.cf.123456.xyz
 cdns.doon.eu.org
@@ -18,12 +17,14 @@ store.ubi.com
 www.mc.js.cool
 www.5h.com
 yg11.ygkkk.dpdns.org
+kniu.cc
 china-telecom.cname.cloudflare.468123.xyz
 china-unicom.cname.cloudflare.468123.xyz
 cf.qq.ms
 funko.com
 down.anycast.mom
 midjourney.com
+cf.legspcpd.top
 cd.cloudflare.19931110.xyz
 delta68.cf.090227.xyz
 www.5199dy.com
@@ -36,7 +37,6 @@ www.crazygames.fr
 cfyx.qdqqd.com
 yg12.ygkkk.dpdns.org
 cnllm.com
-kniu.cc
 www.bangbenjiaju.com
 yx.cf.090227.xyz
 prizepicks.com
@@ -51,7 +51,6 @@ www.udacity.com
 staticdelivery.nexusmods.com
 cf.130519.xyz
 cf.3666888.xyz
-cfyx.dnspod.20237737.xyz
 constitution.congress.gov
 www.bis.gov
 youxuan.cf.090227.xyz
@@ -74,9 +73,11 @@ china.mfa.gov.ua
 cf-cname.xingpingcn.top
 openai.com
 cfyx.aliyun.20237737.xyz
+cfyx.dnspod.20237737.xyz
 nexusmods.com
 spring.io
 coreweave.com
+dianomi.com
 www.vmware.com
 m.iyf.tv
 www.leics.police.uk
@@ -90,7 +91,6 @@ www.giannidelprete.it
 131.youxuan.cf.090227.xyz
 cloudflare.19931110.xyz
 nova21.cf.090227.xyz
-dianomi.com
 w3.org
 cloudflare-ip.mofashi.ltd
 mfa.gov.ua
@@ -129,13 +129,13 @@ ct.hw.090227.xyz
 www.trumpinternationalrealty.com
 prompt.gzcrtw.com
 xbjzcdn.sjzhk.top
-shields.io
 ahrefs.com
 noc.one
 cf.090227.xyz
 cf.v8.longsays.com
 www.visa.com.hk
 cdnjs.cloudflare.com
+shields.io
 www.hugedomains.com
 www.itedev.com
 yd.hhhhh.eu.org
@@ -145,12 +145,12 @@ www.whoer.net
 www.whatismyip.com
 dynadot.com
 academy.7shifts.com
-www.elysee.fr
 duggal.com
 7.cf.3666888.xyz
 yg1.ygkkk.dpdns.org
 aimagazine.com
 cal.com
+www.elysee.fr
 www.redboxtools.com
 zen-browser.app
 cdnjs.loli.net
@@ -174,8 +174,6 @@ obsidian.md
 kickstarter.com
 japan.com
 dx.doi.org
-www.stayaka.com
-moodle.org
 zoominfo.com
 9mod.com
 sellerlogic.com
@@ -198,3 +196,5 @@ mvnrepository.com
 tinyurl.com
 yg4.ygkkk.dpdns.org
 yg5.ygkkk.dpdns.org
+www.trumpgolf.com
+dash.domain.digitalplat.org
