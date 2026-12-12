@@ -77,6 +77,7 @@ greim.no
 china-telecom.cname.cloudflare.468123.xyz
 cfgo.timelate.com
 cfplus.255520.xyz
+www.blibli.com
 dongbanghong.com
 cfip-ct.stoeaves.us.ci
 da.mfa.gov.ua
@@ -87,7 +88,6 @@ cf.3666888.xyz
 dianomi.com
 www.mlkj888.com
 chinwa.cf.090227.xyz
-www.blibli.com
 cf.v8.longsays.com
 www.5199dy.com
 gh-proxy.com
@@ -127,6 +127,7 @@ yx.cf.090227.xyz
 zen-browser.app
 yd.hhhhh.eu.org
 my.vultr.com
+redis.io
 alternativeto.net
 nodejs.org
 example.com
@@ -134,7 +135,6 @@ s.bookcdn.com
 www.spaceship.com
 dash.cloudflare.com
 singapore.com
-redis.io
 dx.doi.org
 7.cf.3666888.xyz
 blog.cloudflare.com
@@ -151,6 +151,7 @@ opencode.ai
 nist.gov
 gitlab.com
 cmcc.vvvv.ee
+informahealthcare.com
 www.npmjs.com
 pure.coupert.com
 www.gov.il
@@ -161,7 +162,6 @@ yxip.cdn.sjzhk.top
 moegirl.icu
 kwiat.com
 vayyar.com
-informahealthcare.com
 codeforces.com
 clickhouse.com
 www.canadatype.com
