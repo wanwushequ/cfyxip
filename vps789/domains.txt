@@ -41,7 +41,6 @@ mail.notion.com
 cdns.doon.eu.org
 cu.877774.xyz
 nexusmods.com
-academy.7shifts.com
 www.crazygames.fr
 www.leics.police.uk
 youxuan.cf.090227.xyz
@@ -65,6 +64,7 @@ fn.130519.xyz
 store.ubi.com
 cf.3666888.xyz
 guide.for.edu.sg
+academy.7shifts.com
 jobsdb.com
 yg6.ygkkk.dpdns.org
 yg8.ygkkk.dpdns.org
@@ -105,11 +105,12 @@ cloudflare.seeck.cn
 www.udacity.com
 www.5h.com
 cloudflare.468123.xyz
-cf.cloudflare.182682.xyz
 kinsta.com
 delta68.cf.090227.xyz
 cdn.fiatnorm.us.kg
+cf.cloudflare.182682.xyz
 comet57.cf.090227.xyz
+debot.ai
 wppaunz.com
 www.ntu.edu.sg
 japan.com
@@ -121,10 +122,9 @@ cloudflare.com
 merlin.ns.cloudflare.com
 www.azul.com
 digitalocean.com
-debot.ai
+help.kolet.com
 duckybot.xyz
 cloudflare.net
-help.kolet.com
 yx.cf.090227.xyz
 zen-browser.app
 yd.hhhhh.eu.org
@@ -151,6 +151,7 @@ codexradar.com
 cdnjs.loli.net
 i.loli.net
 opencode.ai
+nist.gov
 gitlab.com
 cmcc.vvvv.ee
 www.npmjs.com
@@ -164,9 +165,10 @@ kwiat.com
 vayyar.com
 informahealthcare.com
 codeforces.com
+clickhouse.com
 pt.btschool.club
+www.6i5.com
 macked.app
-gamebanana.com
 scribblehub.com
 cf.090227.xyz
 cloudflare.182682.xyz
@@ -178,7 +180,6 @@ bestcf.030101.xyz
 test.cloudflare.182682.xyz
 ali.nonull.pp.ua
 www.epicgames.com
-nist.gov
 kickstarter.com
 saas.sin.fan
 ct.877774.xyz
@@ -197,4 +198,3 @@ ddk.cfyx.20237737.xyz
 www.wuduanyun.com
 egov.uscis.gov
 stores.staples.com
-dnew.cc

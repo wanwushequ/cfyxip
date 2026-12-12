@@ -1,4 +1,4 @@
-162.159.198.1:443#VPS789优选域名 TOP100 | 12-13 03:42 | BestCF.pages.dev
+162.159.198.1:443#VPS789优选域名 TOP100 | 12-13 04:12 | BestCF.pages.dev
 www.mastervolt.com:443#VPS789优选 | www.mastervolt.com
 www.mfyx.cn:443#VPS789优选 | www.mfyx.cn
 www.sloomb.com:443#VPS789优选 | www.sloomb.com
@@ -42,7 +42,6 @@ mail.notion.com:443#VPS789优选 | mail.notion.com
 cdns.doon.eu.org:443#VPS789优选 | cdns.doon.eu.org
 cu.877774.xyz:443#VPS789优选 | cu.877774.xyz
 nexusmods.com:443#VPS789优选 | nexusmods.com
-academy.7shifts.com:443#VPS789优选 | academy.7shifts.com
 www.crazygames.fr:443#VPS789优选 | www.crazygames.fr
 www.leics.police.uk:443#VPS789优选 | www.leics.police.uk
 youxuan.cf.090227.xyz:443#VPS789优选 | youxuan.cf.090227.xyz
@@ -66,6 +65,7 @@ fn.130519.xyz:443#VPS789优选 | fn.130519.xyz
 store.ubi.com:443#VPS789优选 | store.ubi.com
 cf.3666888.xyz:443#VPS789优选 | cf.3666888.xyz
 guide.for.edu.sg:443#VPS789优选 | guide.for.edu.sg
+academy.7shifts.com:443#VPS789优选 | academy.7shifts.com
 jobsdb.com:443#VPS789优选 | jobsdb.com
 yg6.ygkkk.dpdns.org:443#VPS789优选 | yg6.ygkkk.dpdns.org
 yg8.ygkkk.dpdns.org:443#VPS789优选 | yg8.ygkkk.dpdns.org
