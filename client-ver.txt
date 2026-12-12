@@ -50,7 +50,7 @@ huawei=com.easy.hmos.abroad|1.02.60|2026-10-27
 huawei=com.ly.fluxway|0.0.4|2026-12-08
 huawei=com.tunbox.client|0.9.5|2026-12-02
 huawei=org.xbgroup.clashbox|2.1.0|2026-09-08
-ibigbug/clash-rs|0.12.0|2026-12-12
+ibigbug/clash-rs|0.12.1|2026-12-12
 ks-lm-kf/harmony-kslmkf-karing-hap|1.11.1|2026-11-26
 levinrinco/Clash-Mate-for-HarmonyOS|2.11.36.1|2026-10-23
 libnyanpasu/clash-nyanpasu|2.0.1|2026-10-31
@@ -88,4 +88,4 @@ yabi-zzh/HoKit|2.1.1|2026-12-11
 yanue/v2rayu|5.4.1|2026-11-08
 yaog6700-bit/Swell-Proxy|5.0.3|2026-12-01
 yichya/openwrt-xray|26.11.9|2026-11-09
-zn0wii/satelite-proxy|1.0.46|2026-10-03
+zn0wii/satelite-proxy|1.0.47|2026-12-12
