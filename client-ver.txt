@@ -18,9 +18,9 @@ KaringX/karing|1.2.27.3013|2026-12-12
 Kindness-Kismet/stelliberty|2.0.42|2026-12-11
 Leadaxe/sing-box-lx|1.14.9-lx.54|2026-12-12
 MatsuriDayo/NekoBoxForAndroid|1.4.2|2026-02-09
-MetaCubeX/ClashMetaForAndroid|2.11.37|2026-11-11
+MetaCubeX/ClashMetaForAndroid|2.11.38|2026-12-12
 MetaCubeX/ClashX.Meta|1.4.48|2026-11-13
-MetaCubeX/mihomo|1.19.34|2026-11-11
+MetaCubeX/mihomo|1.19.35|2026-12-12
 Nemu-x/SlothClash|0.11.0|2026-11-20
 Openwrt-Passwall/openwrt-passwall|26.12.1-1|2026-12-01
 Openwrt-Passwall/openwrt-passwall2|26.12.1-1|2026-12-01
@@ -73,7 +73,7 @@ songzhengpei/Slclash|2.2.7|2026-12-11
 starifly/NekoBoxForAndroid|1.4.2-rev-24|2026-08-22
 throneproj/Throne|1.4.6|2026-12-02
 throneproj/ThroneForAndroid|2.1.1|2026-12-02
-tljk/FlClash-ohos|0.8.99+2026112001|2026-11-20
+tljk/FlClash-ohos|0.8.99+2026121201|2026-12-12
 v2fly/v2ray-core|5.53.0|2026-08-03
 v2rayA/v2rayA|2.5.17|2026-12-03
 vernesong/OpenClash|0.48.002|2026-10-12
