@@ -15,7 +15,6 @@ www.shopify.com
 fn.130519.xyz
 cfsaas.080112.xyz
 store.ubi.com
-cfyx.dnspod.20237737.xyz
 www.mc.js.cool
 www.5h.com
 yg11.ygkkk.dpdns.org
@@ -31,6 +30,7 @@ www.5199dy.com
 linear.app
 da.mfa.gov.ua
 gh-proxy.com
+cfyx.dnspod.20237737.xyz
 www.wto.org
 www.mastervolt.com
 www.crazygames.fr
@@ -40,7 +40,6 @@ cnllm.com
 kniu.cc
 www.bangbenjiaju.com
 yx.cf.090227.xyz
-ctsg.cfyx.aliyun.20237737.xyz
 prizepicks.com
 cfip-avg.stoeaves.us.ci
 play.mc.js.cool
@@ -64,6 +63,7 @@ greim.no
 cfplus.255520.xyz
 www.carousell.sg
 www.blibli.com
+ctsg.cfyx.aliyun.20237737.xyz
 cdn.2x.nz
 cfip-ct.stoeaves.us.ci
 1.cloudflare.19931110.xyz
@@ -138,6 +138,7 @@ cf.v8.longsays.com
 www.visa.com.hk
 cdnjs.cloudflare.com
 www.itedev.com
+yd.hhhhh.eu.org
 a.pub.network
 ping.pe
 www.whoer.net
@@ -148,7 +149,6 @@ www.elysee.fr
 duggal.com
 7.cf.3666888.xyz
 yg1.ygkkk.dpdns.org
-yd.hhhhh.eu.org
 aimagazine.com
 cal.com
 www.redboxtools.com
@@ -169,11 +169,12 @@ cfyx.sjzhk.top
 www.azul.com
 cfip.1323123.xyz
 ip.sb
-dx.doi.org
+codeforces.com
 www.nomios.com
 obsidian.md
 kickstarter.com
 japan.com
+dx.doi.org
 www.stayaka.com
 moodle.org
 zoominfo.com
@@ -196,5 +197,4 @@ debot.ai
 www.ox.ac.uk
 mvnrepository.com
 tinyurl.com
-codeforces.com
 yg4.ygkkk.dpdns.org
