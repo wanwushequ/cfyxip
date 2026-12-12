@@ -1,12 +1,12 @@
-162.159.198.1:443#VPS789优选域名 TOP50 | 12-12 18:42 | BestCF.pages.dev
+162.159.198.1:443#VPS789优选域名 TOP50 | 12-12 19:12 | BestCF.pages.dev
 cfsaas.080112.xyz:443#VPS789优选 | cfsaas.080112.xyz
 staticdelivery.nexusmods.com:443#VPS789优选 | staticdelivery.nexusmods.com
 www.mastervolt.com:443#VPS789优选 | www.mastervolt.com
 ikankeji.com:443#VPS789优选 | ikankeji.com
-cf.777791.xyz:443#VPS789优选 | cf.777791.xyz
 midjourney.com:443#VPS789优选 | midjourney.com
 harbor58.cf.123456.xyz:443#VPS789优选 | harbor58.cf.123456.xyz
 www.shopify.com:443#VPS789优选 | www.shopify.com
+jobsdb.com:443#VPS789优选 | jobsdb.com
 yg12.ygkkk.dpdns.org:443#VPS789优选 | yg12.ygkkk.dpdns.org
 cfgo.timelate.com:443#VPS789优选 | cfgo.timelate.com
 www.carousell.sg:443#VPS789优选 | www.carousell.sg
@@ -14,6 +14,7 @@ prizepicks.com:443#VPS789优选 | prizepicks.com
 cf.qq.ms:443#VPS789优选 | cf.qq.ms
 www.deepl.com:443#VPS789优选 | www.deepl.com
 cf.cloudflare.182682.xyz:443#VPS789优选 | cf.cloudflare.182682.xyz
+cf.777791.xyz:443#VPS789优选 | cf.777791.xyz
 yg11.ygkkk.dpdns.org:443#VPS789优选 | yg11.ygkkk.dpdns.org
 cdns.doon.eu.org:443#VPS789优选 | cdns.doon.eu.org
 ip.skk.moe:443#VPS789优选 | ip.skk.moe
@@ -22,31 +23,30 @@ www.5199dy.com:443#VPS789优选 | www.5199dy.com
 www.wto.org:443#VPS789优选 | www.wto.org
 www.bis.gov:443#VPS789优选 | www.bis.gov
 www.vmware.com:443#VPS789优选 | www.vmware.com
-jobsdb.com:443#VPS789优选 | jobsdb.com
 www.mfyx.cn:443#VPS789优选 | www.mfyx.cn
 china-unicom.cname.cloudflare.468123.xyz:443#VPS789优选 | china-unicom.cname.cloudflare.468123.xyz
 cdn.2x.nz:443#VPS789优选 | cdn.2x.nz
 funko.com:443#VPS789优选 | funko.com
 lt.1930812.xyz:443#VPS789优选 | lt.1930812.xyz
 cf.legspcpd.top:443#VPS789优选 | cf.legspcpd.top
-cd.cloudflare.19931110.xyz:443#VPS789优选 | cd.cloudflare.19931110.xyz
 nova21.cf.090227.xyz:443#VPS789优选 | nova21.cf.090227.xyz
 www.jp.pima.gov:443#VPS789优选 | www.jp.pima.gov
-da.mfa.gov.ua:443#VPS789优选 | da.mfa.gov.ua
+mfa.gov.ua:443#VPS789优选 | mfa.gov.ua
+cf.130519.xyz:443#VPS789优选 | cf.130519.xyz
 constitution.congress.gov:443#VPS789优选 | constitution.congress.gov
 m.iyf.tv:443#VPS789优选 | m.iyf.tv
 www.5h.com:443#VPS789优选 | www.5h.com
 yg13.ygkkk.dpdns.org:443#VPS789优选 | yg13.ygkkk.dpdns.org
 www.xiaoshuofen.com:443#VPS789优选 | www.xiaoshuofen.com
-greim.no:443#VPS789优选 | greim.no
-www.giannidelprete.it:443#VPS789优选 | www.giannidelprete.it
+cdn.ddeed.de:443#VPS789优选 | cdn.ddeed.de
 cfip-avg.stoeaves.us.ci:443#VPS789优选 | cfip-avg.stoeaves.us.ci
+cfip-ct.stoeaves.us.ci:443#VPS789优选 | cfip-ct.stoeaves.us.ci
 play.mc.js.cool:443#VPS789优选 | play.mc.js.cool
 1.cloudflare.19931110.xyz:443#VPS789优选 | 1.cloudflare.19931110.xyz
 cf.xreak.top:443#VPS789优选 | cf.xreak.top
 down.anycast.mom:443#VPS789优选 | down.anycast.mom
+cd.cloudflare.19931110.xyz:443#VPS789优选 | cd.cloudflare.19931110.xyz
 use.fontawesome.com:443#VPS789优选 | use.fontawesome.com
 www.sofi.com:443#VPS789优选 | www.sofi.com
-www.ntu.edu.sg:443#VPS789优选 | www.ntu.edu.sg
-mfa.gov.ua:443#VPS789优选 | mfa.gov.ua
+store.ubi.com:443#VPS789优选 | store.ubi.com
 162.159.197.1:443#VPS789优选域名 | 分享免费优选网 BestCF.pages.dev
