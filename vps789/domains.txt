@@ -84,9 +84,11 @@ www.galgamex.net
 www.xiaoshuofen.com
 www.akasantech.com
 www.zendesk.com
+cf.cloudflare.182682.xyz
 cdn.jwcmdr.top
 nova21.cf.090227.xyz
 ct.hw.090227.xyz
+www.ntu.edu.sg
 www.shopify.com
 store.ubi.com
 nexusmods.com
@@ -102,7 +104,6 @@ www.carousell.sg
 cfip-ct.stoeaves.us.ci
 cf.qq.ms
 www.deepl.com
-cf.cloudflare.182682.xyz
 cdn1.jwcmdr.top
 www.bis.gov
 yg8.ygkkk.dpdns.org
@@ -115,7 +116,6 @@ delta68.cf.090227.xyz
 debot.ai
 support.communilink.net
 iphey.com
-www.ntu.edu.sg
 merlin.ns.cloudflare.com
 www.udacity.com
 www.speedtest.net
@@ -149,6 +149,7 @@ cloudflare.net
 www.whoer.net
 www.npmjs.com
 npmjs.com
+www.redboxtools.com
 cdnjs.cloudflare.com
 sanwang.cf.3666888.xyz
 cf.cf.3666888.xyz
@@ -169,8 +170,6 @@ ip.sb
 icook.tw
 fbi.gov
 aftership.com
-tinyurl.com
-www.redboxtools.com
 cf1s.cf.3666888.xyz
 nodejs.org
 mail.notion.com
@@ -178,6 +177,7 @@ cf.yj250.bond
 example.com
 cfyx.sjzhk.top
 singapore.com
+tinyurl.com
 www.acces-maroc.ma
 oxylabs.io
 fonts.cdnfonts.com
