@@ -23,7 +23,6 @@ www.bangbenjiaju.com
 greim.no
 cdn.ddeed.de
 play.mc.js.cool
-lt.1930812.xyz
 kinsta.com
 mfa.gov.ua
 cf.877771.xyz
@@ -42,6 +41,7 @@ china-unicom.cname.cloudflare.468123.xyz
 cf.468123.xyz
 www.sloomb.com
 www.giannidelprete.it
+lt.1930812.xyz
 cf.777791.xyz
 53.fs1.hubspotusercontent-na1.net
 down.anycast.mom
@@ -61,7 +61,6 @@ www.mfyx.cn
 101yaoye.com
 www.mlkj888.com
 cdn.7zz.cn
-china-telecom.cname.cloudflare.468123.xyz
 www.gov.il
 yx.cf.090227.xyz
 www.blibli.com
@@ -83,6 +82,7 @@ jobsdb.com
 img.css.sd
 www.galgamex.net
 www.xiaoshuofen.com
+china-telecom.cname.cloudflare.468123.xyz
 www.akasantech.com
 www.zendesk.com
 cdn.jwcmdr.top
@@ -184,9 +184,9 @@ fonts.cdnfonts.com
 images.weserv.nl
 videodelivery.net
 bestcf.030101.xyz
+cn.vuejs.org
 journeys.com
 hlevakha.gov.ua
-easylist.to
 hk.cf.3666888.xyz
 scalacube.com
 linkvertise.com
