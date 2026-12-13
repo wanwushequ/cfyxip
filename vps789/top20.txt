@@ -1,8 +1,7 @@
-162.159.198.1:443#VPS789优选域名 TOP20 | 12-14 04:12 | BestCF.pages.dev
+162.159.198.1:443#VPS789优选域名 TOP20 | 12-14 04:42 | BestCF.pages.dev
 cfsaas.080112.xyz:443#VPS789优选 | cfsaas.080112.xyz
 www.nexusmods.com:443#VPS789优选 | www.nexusmods.com
 china-mobile.cname.cloudflare.468123.xyz:443#VPS789优选 | china-mobile.cname.cloudflare.468123.xyz
-cdn.jwcmdr.top:443#VPS789优选 | cdn.jwcmdr.top
 harbor58.cf.123456.xyz:443#VPS789优选 | harbor58.cf.123456.xyz
 ip.skk.moe:443#VPS789优选 | ip.skk.moe
 coreweave.com:443#VPS789优选 | coreweave.com
@@ -12,6 +11,7 @@ yg13.ygkkk.dpdns.org:443#VPS789优选 | yg13.ygkkk.dpdns.org
 cfip-avg.stoeaves.us.ci:443#VPS789优选 | cfip-avg.stoeaves.us.ci
 cf.xreak.top:443#VPS789优选 | cf.xreak.top
 cloudflare.19931110.xyz:443#VPS789优选 | cloudflare.19931110.xyz
+cdn.jwcmdr.top:443#VPS789优选 | cdn.jwcmdr.top
 cd.cloudflare.19931110.xyz:443#VPS789优选 | cd.cloudflare.19931110.xyz
 cdns.doon.eu.org:443#VPS789优选 | cdns.doon.eu.org
 cf-cname.xingpingcn.top:443#VPS789优选 | cf-cname.xingpingcn.top
