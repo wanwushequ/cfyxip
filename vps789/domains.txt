@@ -44,7 +44,6 @@ www.sloomb.com
 www.giannidelprete.it
 cf.777791.xyz
 53.fs1.hubspotusercontent-na1.net
-cdn.jwcmdr.top
 down.anycast.mom
 cf.legspcpd.top
 use.fontawesome.com
@@ -85,6 +84,7 @@ www.galgamex.net
 www.xiaoshuofen.com
 www.akasantech.com
 www.zendesk.com
+cdn.jwcmdr.top
 nova21.cf.090227.xyz
 ct.hw.090227.xyz
 www.shopify.com
@@ -102,6 +102,7 @@ www.carousell.sg
 cfip-ct.stoeaves.us.ci
 cf.qq.ms
 www.deepl.com
+cf.cloudflare.182682.xyz
 cdn1.jwcmdr.top
 www.bis.gov
 yg8.ygkkk.dpdns.org
@@ -114,14 +115,13 @@ delta68.cf.090227.xyz
 debot.ai
 support.communilink.net
 iphey.com
+www.ntu.edu.sg
 merlin.ns.cloudflare.com
 www.udacity.com
 www.speedtest.net
 redis.io
 serviceshub.samsclub.com
 uspto.gov
-cf.cloudflare.182682.xyz
-www.ntu.edu.sg
 tajikistan.mfa.gov.ua
 cfvip.cf.3666888.xyz
 3.cf.3666888.xyz
@@ -169,6 +169,7 @@ ip.sb
 icook.tw
 fbi.gov
 aftership.com
+tinyurl.com
 www.redboxtools.com
 cf1s.cf.3666888.xyz
 nodejs.org
@@ -177,7 +178,6 @@ cf.yj250.bond
 example.com
 cfyx.sjzhk.top
 singapore.com
-tinyurl.com
 www.acces-maroc.ma
 oxylabs.io
 fonts.cdnfonts.com
@@ -186,6 +186,7 @@ videodelivery.net
 bestcf.030101.xyz
 journeys.com
 hlevakha.gov.ua
+qoj.ac
 easylist.to
 hk.cf.3666888.xyz
 scalacube.com
@@ -197,4 +198,3 @@ obsidian.md
 blog.646474.xyz
 yxip.cdn.sjzhk.top
 cf.0sm.com
-moegirl.icu
