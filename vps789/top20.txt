@@ -1,4 +1,4 @@
-162.159.198.1:443#VPS789优选域名 TOP20 | 12-13 21:12 | BestCF.pages.dev
+162.159.198.1:443#VPS789优选域名 TOP20 | 12-13 21:42 | BestCF.pages.dev
 ip.skk.moe:443#VPS789优选 | ip.skk.moe
 china-mobile.cname.cloudflare.468123.xyz:443#VPS789优选 | china-mobile.cname.cloudflare.468123.xyz
 cfip-avg.stoeaves.us.ci:443#VPS789优选 | cfip-avg.stoeaves.us.ci
@@ -9,13 +9,13 @@ youxuan.cf.090227.xyz:443#VPS789优选 | youxuan.cf.090227.xyz
 yg9.ygkkk.dpdns.org:443#VPS789优选 | yg9.ygkkk.dpdns.org
 play.mc.js.cool:443#VPS789优选 | play.mc.js.cool
 lt.1930812.xyz:443#VPS789优选 | lt.1930812.xyz
-cf.877771.xyz:443#VPS789优选 | cf.877771.xyz
+cfsaas.080112.xyz:443#VPS789优选 | cfsaas.080112.xyz
 store.ubi.com:443#VPS789优选 | store.ubi.com
 staticdelivery.nexusmods.com:443#VPS789优选 | staticdelivery.nexusmods.com
 cf.130519.xyz:443#VPS789优选 | cf.130519.xyz
+cf.3666888.xyz:443#VPS789优选 | cf.3666888.xyz
 coreweave.com:443#VPS789优选 | coreweave.com
-www.crazygames.fr:443#VPS789优选 | www.crazygames.fr
-www.mfyx.cn:443#VPS789优选 | www.mfyx.cn
+cf.468123.xyz:443#VPS789优选 | cf.468123.xyz
 www.sloomb.com:443#VPS789优选 | www.sloomb.com
 cf.xreak.top:443#VPS789优选 | cf.xreak.top
 cloudflare.19931110.xyz:443#VPS789优选 | cloudflare.19931110.xyz
