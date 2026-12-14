@@ -39,7 +39,7 @@ jobs:
             "update-client-versions.yml|50"
             "tiancheng1.yml|40"
             "tiancheng2.yml|40"
-            "s5gy.yml|40"
+            # "s5gy.yml|40"
             # "moistr.yml|40"
             "xinyitang3.yml|55"
             "random-region.yml|60"
