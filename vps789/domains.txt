@@ -138,8 +138,6 @@ cdn.fiatnorm.us.kg
 down.anycast.mom
 academy.7shifts.com
 jp.cf.3666888.xyz
-yd.zhuqq.qzz.io
-coke.cf.3666888.xyz
 cf.qq.ms
 131.youxuan.cf.090227.xyz
 funko.com
@@ -150,6 +148,7 @@ doordash.com
 web.yanling.pp.ua
 www.maricopa.edu
 www.azul.com
+yd.zhuqq.qzz.io
 codexradar.com
 cloudflare.com
 cdnjs.loli.net
@@ -158,6 +157,7 @@ guide.for.edu.sg
 www.5h.com
 sg.cf.3666888.xyz
 www.broadcom.com
+coke.cf.3666888.xyz
 my.vultr.com
 blog.cloudflare.com
 top-fast.cf.3666888.xyz
@@ -178,7 +178,6 @@ obsidian.md
 cf.090227.xyz
 cf.v8.longsays.com
 dash.cloudflare.com
-zabc.net
 jquery.com
 packtpub.com
 elegantthemes.com
@@ -198,3 +197,4 @@ rargb.to
 www.people.inc
 smapi.xystem138.com
 gomami.io
+www.visa.com.sg
