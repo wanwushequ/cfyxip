@@ -143,6 +143,7 @@ coke.cf.3666888.xyz
 cf.qq.ms
 131.youxuan.cf.090227.xyz
 funko.com
+cdn.jwcmdr.top
 comet57.cf.090227.xyz
 curseforge.com
 doordash.com
@@ -160,7 +161,6 @@ www.broadcom.com
 my.vultr.com
 blog.cloudflare.com
 top-fast.cf.3666888.xyz
-cdn.jwcmdr.top
 www.trumpinternationalrealty.com
 bestcf.030101.xyz
 www.whoer.net
@@ -171,6 +171,7 @@ qoj.ac
 worldvectorlogo.com
 yfvsdf.cf.3666888.xyz
 virtualcommtraining.verizon.com
+crinacle.com
 www.itedev.com
 www.spaceship.com
 obsidian.md
@@ -183,10 +184,10 @@ packtpub.com
 elegantthemes.com
 www.elysee.fr
 codeforces.com
-crinacle.com
 yg2.ygkkk.dpdns.org
 hzytjy.cn
 grass.io
+smapi.xystem138.com
 icook.hk
 www.postman.com
 debot.ai
@@ -197,4 +198,3 @@ www.scayle.com
 totoro.im
 www.trump.com
 rargb.to
-www.people.inc
