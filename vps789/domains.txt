@@ -187,7 +187,6 @@ yg2.ygkkk.dpdns.org
 hzytjy.cn
 grass.io
 cf.v8.longsays.com
-pages.cloudflare.com
 icook.hk
 www.postman.com
 debot.ai
@@ -198,3 +197,4 @@ www.scayle.com
 www.trump.com
 rargb.to
 www.people.inc
+smapi.xystem138.com
