@@ -25,6 +25,7 @@ cfvip.cf.3666888.xyz
 7.cf.3666888.xyz
 8.cf.3666888.xyz
 test.509666.xyz
+yg11.ygkkk.dpdns.org
 yg12.ygkkk.dpdns.org
 www.mfyx.cn
 www.sloomb.com
@@ -55,7 +56,6 @@ www.mc.js.cool
 m.iyf.tv
 jobsdb.com
 cf1s.cf.3666888.xyz
-yg11.ygkkk.dpdns.org
 www.galgamex.net
 www.xiaoshuofen.com
 ct.hw.090227.xyz
@@ -107,6 +107,7 @@ linear.app
 cf.3666888.xyz
 coreweave.com
 www.vmware.com
+cfyx.qdqqd.com
 adnjv.cf.3666888.xyz
 img.css.sd
 www.nexusmods.com
@@ -118,13 +119,13 @@ use.fontawesome.com
 azul.com
 cmcc.vvvv.ee
 vip.cf.3666888.xyz
-cfyx.qdqqd.com
 123.cf.3666888.xyz
 hfqek.cf.3666888.xyz
 1.cf.3666888.xyz
 3.cf.3666888.xyz
 yg6.ygkkk.dpdns.org
 yg8.ygkkk.dpdns.org
+www.hdmoli.com
 www.bangbenjiaju.com
 chinwa.cf.090227.xyz
 play.mc.js.cool
@@ -137,7 +138,6 @@ cdn.fiatnorm.us.kg
 down.anycast.mom
 academy.7shifts.com
 jp.cf.3666888.xyz
-www.hdmoli.com
 coke.cf.3666888.xyz
 cf.qq.ms
 131.youxuan.cf.090227.xyz
@@ -186,9 +186,7 @@ crinacle.com
 yg2.ygkkk.dpdns.org
 hzytjy.cn
 grass.io
-rargb.to
 cf.v8.longsays.com
-www.visa.com.sg
 pages.cloudflare.com
 icook.hk
 www.postman.com
@@ -198,3 +196,5 @@ npmjs.com
 9mod.com
 www.scayle.com
 www.trump.com
+rargb.to
+www.people.inc
