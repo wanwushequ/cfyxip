@@ -130,6 +130,7 @@ www.bangbenjiaju.com
 chinwa.cf.090227.xyz
 play.mc.js.cool
 merlin.ns.cloudflare.com
+www.5h.com
 youxuan.cf.3666888.xyz
 ikankeji.com
 uspto.gov
@@ -154,7 +155,6 @@ cloudflare.com
 cdnjs.loli.net
 nexusmods.com
 guide.for.edu.sg
-www.5h.com
 sg.cf.3666888.xyz
 www.broadcom.com
 my.vultr.com
@@ -177,6 +177,7 @@ obsidian.md
 cf.090227.xyz
 cf.v8.longsays.com
 dash.cloudflare.com
+cfyx.dnspod.20237737.xyz
 jquery.com
 packtpub.com
 elegantthemes.com
@@ -185,14 +186,13 @@ codeforces.com
 yg2.ygkkk.dpdns.org
 hzytjy.cn
 grass.io
-coke.cf.3666888.xyz
-www.postman.com
 debot.ai
 9mod.com
 www.scayle.com
 totoro.im
 www.trump.com
 rargb.to
+www.people.inc
 smapi.xystem138.com
 gomami.io
 www.visa.com.sg
