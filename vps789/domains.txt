@@ -35,7 +35,6 @@ nexusmods.com
 spring.io
 guide.for.edu.sg
 academy.7shifts.com
-cfyx.qdqqd.com
 123.cf.3666888.xyz
 1.cf.3666888.xyz
 7.cf.3666888.xyz
@@ -58,6 +57,7 @@ openai.com
 www.crazygames.fr
 hk.cf.3666888.xyz
 cf.cf.3666888.xyz
+cfyx.qdqqd.com
 uac.cf.3666888.xyz
 hfqek.cf.3666888.xyz
 test.509666.xyz
@@ -126,13 +126,13 @@ cdn.fiatnorm.us.kg
 www.deepl.com
 down.anycast.mom
 serviceshub.samsclub.com
+yg11.ygkkk.dpdns.org
 ct.hw.090227.xyz
 greim.no
 www.zendesk.com
 www.dentoncounty.gov
 cf1s.cf.3666888.xyz
 2.cf.3666888.xyz
-yg11.ygkkk.dpdns.org
 cfip-ct.stoeaves.us.ci
 yxip.cdn.sjzhk.top
 cdns.doon.eu.org
@@ -166,17 +166,16 @@ egov.uscis.gov
 cf.090227.xyz
 cloudflare.182682.xyz
 blog.raindew.576555.xyz
-cfyx.aliyun.20237737.xyz
 cdnjs.cloudflare.com
 uspto.gov
 chrono24.com
 video.ouo.chat
 dynadot.com
 www.udacity.com
+cfyx.aliyun.20237737.xyz
 11.cf.3666888.xyz
 ctsg.cfyx.aliyun.20237737.xyz
 www.oopt.eu.cc
-cf.cf.636949.xyz
 www.maricopa.edu
 cf.22233388.xyz
 aandd.co.jp
@@ -192,6 +191,7 @@ cf1.v8.longsays.com
 cfip-cu.stoeaves.us.ci
 trump.com
 a.pub.network
+cf.cf.636949.xyz
 yxip.jzyx.sjzhk.top
 singapore.com
 networksolutions.com
