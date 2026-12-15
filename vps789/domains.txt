@@ -54,6 +54,7 @@ www.sofi.com
 www.shopify.com
 ip.skk.moe
 openai.com
+cfsaas.080112.xyz
 www.crazygames.fr
 hk.cf.3666888.xyz
 cf.cf.3666888.xyz
@@ -74,7 +75,6 @@ cm.cf.090902.xyz
 53.fs1.hubspotusercontent-na1.net
 cloudflare.seeck.cn
 mfa.gov.ua
-cfsaas.080112.xyz
 www.jp.pima.gov
 coreweave.com
 cloudflare-ip.mofashi.ltd
@@ -157,15 +157,15 @@ w3.org
 cfdl.3666888.xyz
 shanghai.mfa.gov.ua
 fbi.gov
-cfyx.dnspod.20237737.xyz
+egov.uscis.gov
 keji.cf.3666888.xyz
 jp.cf.3666888.xyz
 cfip-avg.stoeaves.us.ci
 top-fast.cf.3666888.xyz
-egov.uscis.gov
 cf.090227.xyz
 cloudflare.182682.xyz
 blog.raindew.576555.xyz
+cfyx.dnspod.20237737.xyz
 cdnjs.cloudflare.com
 uspto.gov
 chrono24.com
@@ -175,7 +175,6 @@ www.udacity.com
 cfyx.aliyun.20237737.xyz
 11.cf.3666888.xyz
 ctsg.cfyx.aliyun.20237737.xyz
-www.oopt.eu.cc
 www.maricopa.edu
 cf.22233388.xyz
 aandd.co.jp
@@ -188,6 +187,7 @@ www.ox.ac.uk
 login.rockwellautomation.com
 adnjv.cf.3666888.xyz
 cf1.v8.longsays.com
+www.oopt.eu.cc
 cfip-cu.stoeaves.us.ci
 trump.com
 a.pub.network
