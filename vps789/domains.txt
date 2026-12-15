@@ -138,6 +138,7 @@ cdn.fiatnorm.us.kg
 down.anycast.mom
 academy.7shifts.com
 jp.cf.3666888.xyz
+yd.zhuqq.qzz.io
 cf.qq.ms
 131.youxuan.cf.090227.xyz
 funko.com
@@ -148,7 +149,6 @@ doordash.com
 web.yanling.pp.ua
 www.maricopa.edu
 www.azul.com
-yd.zhuqq.qzz.io
 codexradar.com
 cloudflare.com
 cdnjs.loli.net
@@ -157,7 +157,6 @@ guide.for.edu.sg
 www.5h.com
 sg.cf.3666888.xyz
 www.broadcom.com
-coke.cf.3666888.xyz
 my.vultr.com
 blog.cloudflare.com
 top-fast.cf.3666888.xyz
@@ -186,15 +185,16 @@ codeforces.com
 yg2.ygkkk.dpdns.org
 hzytjy.cn
 grass.io
+coke.cf.3666888.xyz
 www.postman.com
 debot.ai
-npmjs.com
 9mod.com
 www.scayle.com
 totoro.im
 www.trump.com
 rargb.to
-www.people.inc
 smapi.xystem138.com
 gomami.io
 www.visa.com.sg
+pages.cloudflare.com
+icook.hk
