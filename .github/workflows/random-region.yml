@@ -197,6 +197,18 @@ jobs:
                       continue
                   country_list_lines.append(f"{country_code}|{count}")
 
+          priority = ["US", "DE", "NL", "JP", "HK", "SG"]
+          def list_sort_key(line):
+              code, _, count = line.partition("|")
+              try:
+                  n = int(count)
+              except ValueError:
+                  n = 0
+              if code in priority:
+                  return (0, priority.index(code), 0)
+              return (1, 0, -n)
+          country_list_lines.sort(key=list_sort_key)
+
           if country_list_lines:
               with open(os.path.join(base_dir, "list.txt"), "w", encoding="utf-8") as f:
                   f.write("\n".join(country_list_lines) + "\n")
