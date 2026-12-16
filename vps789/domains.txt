@@ -150,6 +150,7 @@ s.ee
 www.ntu.edu.sg
 cloudflare.net
 9mod.com
+cfyx.qdqqd.com
 1.cf.3666888.xyz
 ct.hw.090227.xyz
 chinwa.cf.090227.xyz
@@ -164,7 +165,6 @@ www.npmjs.com
 aimagazine.com
 fbi.gov
 elegantthemes.com
-cfyx.qdqqd.com
 pt.btschool.club
 yg3.ygkkk.dpdns.org
 companion.home-assistant.io
@@ -192,9 +192,9 @@ pure.coupert.com
 cf.cf.3666888.xyz
 www.broadcom.com
 linkvertise.com
-yd.zhuqq.qzz.io
 4gxb7l7p40.cloudflare-gateway.com
 noc.one
 liz.us.ci
 yxip.cdn.sjzhk.top
 time.is
+ip.sb
