@@ -32,6 +32,7 @@ spring.io
 guide.for.edu.sg
 academy.7shifts.com
 m.iyf.tv
+cfyx.qdqqd.com
 123.cf.3666888.xyz
 1.cf.3666888.xyz
 7.cf.3666888.xyz
@@ -57,7 +58,6 @@ cfsaas.080112.xyz
 www.crazygames.fr
 hk.cf.3666888.xyz
 cf.cf.3666888.xyz
-cfyx.qdqqd.com
 uac.cf.3666888.xyz
 hfqek.cf.3666888.xyz
 test.509666.xyz
@@ -83,10 +83,10 @@ cf.3666888.xyz
 constitution.congress.gov
 www.sage.com
 www.leics.police.uk
+cf1s.cf.3666888.xyz
 qocu.cf.3666888.xyz
 eteaf.cf.3666888.xyz
-4.cf.3666888.xyz
-10.cf.3666888.xyz
+6.cf.3666888.xyz
 www.hdmoli.com
 101yaoye.com
 chinwa.cf.090227.xyz
@@ -95,9 +95,7 @@ www.vastnovel.com
 www.dg22.top
 www.giannidelprete.it
 cdn.ddeed.de
-neko.cloudflaree.eu.org
 lt.1930812.xyz
-mail.notion.com
 cdn1.jwcmdr.top
 comet57.cf.090227.xyz
 kinsta.com
@@ -108,6 +106,7 @@ da.mfa.gov.ua
 jobsdb.com
 yg6.ygkkk.dpdns.org
 yg11.ygkkk.dpdns.org
+mail.notion.com
 merlin.ns.cloudflare.com
 ct.090227.xyz
 cu.877774.xyz
@@ -115,8 +114,7 @@ staticdelivery.nexusmods.com
 www.mastervolt.com
 www.mc.js.cool
 cdn.cf.3666888.xyz
-cf1s.cf.3666888.xyz
-6.cf.3666888.xyz
+10.cf.3666888.xyz
 yg12.ygkkk.dpdns.org
 yg13.ygkkk.dpdns.org
 www.nexusmods.com
@@ -128,6 +126,7 @@ cloudflare.468123.xyz
 yx.cf.090227.xyz
 www.akasantech.com
 cdn.fiatnorm.us.kg
+neko.cloudflaree.eu.org
 www.deepl.com
 down.anycast.mom
 serviceshub.samsclub.com
@@ -135,12 +134,12 @@ greim.no
 www.zendesk.com
 www.dentoncounty.gov
 2.cf.3666888.xyz
+4.cf.3666888.xyz
 cfip-ct.stoeaves.us.ci
 yxip.cdn.sjzhk.top
 cdns.doon.eu.org
 cf.v8.longsays.com
 www.ntu.edu.sg
-cf.877771.xyz
 www.5199dy.com
 www.vmware.com
 youxuan.cf.090227.xyz
@@ -154,6 +153,7 @@ www.azul.com
 www.wto.org
 cfdl.3666888.xyz
 shanghai.mfa.gov.ua
+cf.877771.xyz
 fbi.gov
 egov.uscis.gov
 cdnjs.cloudflare.com
@@ -170,19 +170,18 @@ dynadot.com
 uspto.gov
 chrono24.com
 www.udacity.com
+www.ox.ac.uk
 11.cf.3666888.xyz
 cfip-cu.stoeaves.us.ci
 coke.cf.3666888.xyz
 my.vultr.com
 cf.cf.636949.xyz
-www.maricopa.edu
 cf.22233388.xyz
 www.whatismyip.com
 carpt.net
 dash.cloudflare.com
 www.visa.com.sg
 www.speedtest.net
-www.ox.ac.uk
 login.rockwellautomation.com
 adnjv.cf.3666888.xyz
 cf1.v8.longsays.com
@@ -191,6 +190,7 @@ kali.download
 a.pub.network
 curseforge.com
 yxip.jzyx.sjzhk.top
+www.maricopa.edu
 singapore.com
 networksolutions.com
 yg3.ygkkk.dpdns.org
