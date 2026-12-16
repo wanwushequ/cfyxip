@@ -37,7 +37,7 @@ chen08209/FlClash|0.9.6|2026-12-15
 clash-verge-rev/clash-verge-rev|2.6.0|2026-12-15
 dododook/FlowZ|4.3.3|2026-08-26
 flowvy-proxy/desktop|0.3.6|2026-11-13
-freephilx/FlClash-Lite|0.9.5|2026-11-27
+freephilx/FlClash-Lite|0.9.6|2026-12-16
 fw876/helloworld|198.7|2026-12-13
 genyleap/GenyConnect|1.4.950|2026-09-14
 getsurfboard/surfboard|mobile-2.37.0|2026-12-09
