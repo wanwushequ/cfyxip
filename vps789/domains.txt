@@ -166,12 +166,13 @@ cloudflare.182682.xyz
 blog.raindew.576555.xyz
 dynadot.com
 cdnjs.cloudflare.com
-cf.998866.top
 uspto.gov
 chrono24.com
 www.udacity.com
 cfyx.dnspod.20237737.xyz
+cf.998866.top
 11.cf.3666888.xyz
+my.vultr.com
 cf.cf.636949.xyz
 v4.gh-proxy.org
 www.maricopa.edu
@@ -179,7 +180,6 @@ cf.22233388.xyz
 aandd.co.jp
 www.whatismyip.com
 carpt.net
-my.vultr.com
 dash.cloudflare.com
 www.speedtest.net
 cfyx.aliyun.20237737.xyz
