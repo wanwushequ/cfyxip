@@ -163,7 +163,6 @@ www.hugedomains.com
 www.npmjs.com
 aimagazine.com
 elegantthemes.com
-jp.cf.3666888.xyz
 cfyx.qdqqd.com
 pt.btschool.club
 yg3.ygkkk.dpdns.org
@@ -174,6 +173,7 @@ zen-browser.app
 icook.tw
 fbi.gov
 www.dwk.com
+jp.cf.3666888.xyz
 9.cf.3666888.xyz
 tarkov-market.com
 www.azul.com
@@ -185,6 +185,7 @@ s.bookcdn.com
 gamebanana.com
 modrinth.com
 www.whoer.net
+www.speedtest.net
 dx.doi.org
 serviceshub.samsclub.com
 clickhouse.com
@@ -197,4 +198,3 @@ yd.zhuqq.qzz.io
 noc.one
 liz.us.ci
 yxip.cdn.sjzhk.top
-time.is
