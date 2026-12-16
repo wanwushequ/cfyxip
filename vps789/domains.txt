@@ -160,10 +160,10 @@ top-fast.cf.3666888.xyz
 cloudflare.seeck.cn
 www.visa.com.hk
 dynadot.com
-www.hugedomains.com
-www.npmjs.com
 aimagazine.com
 fbi.gov
+www.hugedomains.com
+www.npmjs.com
 elegantthemes.com
 pt.btschool.club
 yg3.ygkkk.dpdns.org
