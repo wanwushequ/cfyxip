@@ -20,6 +20,7 @@ www.vmware.com
 vip.cf.3666888.xyz
 cfvip.cf.3666888.xyz
 test.509666.xyz
+china.mfa.gov.ua
 yg8.ygkkk.dpdns.org
 yg9.ygkkk.dpdns.org
 www.mfyx.cn
@@ -39,7 +40,6 @@ cf.xreak.top
 cloudflare.19931110.xyz
 harbor58.cf.123456.xyz
 w3.org
-china.mfa.gov.ua
 kickstarter.com
 fn.130519.xyz
 cu.877774.xyz
@@ -142,7 +142,6 @@ guide.for.edu.sg
 cdn.555586.xyz
 123.cf.3666888.xyz
 5.cf.3666888.xyz
-www.galgamex.net
 uspto.gov
 sellerlogic.com
 www.ntu.edu.sg
@@ -150,6 +149,7 @@ cloudflare.net
 9mod.com
 cfyx.qdqqd.com
 1.cf.3666888.xyz
+www.galgamex.net
 www.hdmoli.com
 ct.hw.090227.xyz
 chinwa.cf.090227.xyz
@@ -165,7 +165,6 @@ fbi.gov
 www.npmjs.com
 elegantthemes.com
 yg3.ygkkk.dpdns.org
-lt.1930812.xyz
 companion.home-assistant.io
 debot.ai
 virtualcommtraining.verizon.com
@@ -176,6 +175,7 @@ zen-browser.app
 tarkov-market.com
 www.azul.com
 www.epicgames.com
+npmjs.com
 rocketreach.co
 www.dwk.com
 example.com
@@ -184,9 +184,7 @@ gamebanana.com
 modrinth.com
 www.whoer.net
 www.speedtest.net
-dx.doi.org
 serviceshub.samsclub.com
-npmjs.com
 clickhouse.com
 pure.coupert.com
 cf.cf.3666888.xyz
@@ -198,3 +196,5 @@ linkvertise.com
 noc.one
 liz.us.ci
 yxip.cdn.sjzhk.top
+time.is
+ip.sb
