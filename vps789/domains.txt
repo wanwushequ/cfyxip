@@ -1,3 +1,4 @@
+china-mobile.cname.cloudflare.468123.xyz
 www.gov.il
 cloudflare.19931110.xyz
 cd.cloudflare.19931110.xyz
@@ -7,7 +8,6 @@ sg.cf.3666888.xyz
 test.509666.xyz
 yg6.ygkkk.dpdns.org
 china-unicom.cname.cloudflare.468123.xyz
-china-mobile.cname.cloudflare.468123.xyz
 cfgo.timelate.com
 www.deepl.com
 cf.xreak.top
@@ -51,7 +51,6 @@ kniu.cc
 cdn.7zz.cn
 cdn.2x.nz
 www.akasantech.com
-prompt.gzcrtw.com
 prizepicks.com
 funko.com
 1.cloudflare.19931110.xyz
@@ -95,6 +94,7 @@ cnllm.com
 www.mlkj888.com
 www.sloomb.com
 www.vastnovel.com
+prompt.gzcrtw.com
 cfip-ct.stoeaves.us.ci
 play.mc.js.cool
 cf.qq.ms
@@ -106,6 +106,7 @@ neko.cloudflaree.eu.org
 cloudflare-ip.mofashi.ltd
 www.jp.pima.gov
 www.vmware.com
+cfyx.qdqqd.com
 8.cf.3666888.xyz
 www.xiaoshuofen.com
 101yaoye.com
@@ -116,8 +117,8 @@ down.anycast.mom
 harbor58.cf.123456.xyz
 cf.v8.longsays.com
 hk.cf.3666888.xyz
+jp.cf.3666888.xyz
 vip.cf.3666888.xyz
-cfyx.qdqqd.com
 yg8.ygkkk.dpdns.org
 yg13.ygkkk.dpdns.org
 yx.cf.090227.xyz
@@ -128,7 +129,6 @@ qocu.cf.3666888.xyz
 5.cf.3666888.xyz
 cdn.555586.xyz
 ct.090227.xyz
-jp.cf.3666888.xyz
 uac.cf.3666888.xyz
 www.dg22.top
 cdn.ddeed.de
@@ -142,13 +142,12 @@ keji.cf.3666888.xyz
 avido.cf.3666888.xyz
 3.cf.3666888.xyz
 6.cf.3666888.xyz
+shanghai.mfa.gov.ua
 yfvsdf.cf.3666888.xyz
 www.azul.com
-shanghai.mfa.gov.ua
 s.ee
 www.nomios.com
 i.loli.net
-www.udacity.com
 cf.877771.xyz
 www.mc.js.cool
 zoominfo.com
@@ -161,11 +160,13 @@ digitalocean.com
 debot.ai
 vayyar.com
 help.kolet.com
+www.dwk.com
 ct.hw.090227.xyz
 www.people.inc
 www.spaceship.com
 n8n.io
 cf.090227.xyz
+www.udacity.com
 www.whoer.net
 www.speedtest.net
 tajikistan.mfa.gov.ua
@@ -188,7 +189,6 @@ tinyurl.com
 sellerlogic.com
 www.meteorelectrical.com
 resources.biginterview.com
-www.dwk.com
 www.itedev.com
 duckybot.xyz
 store.rg-adguard.net
