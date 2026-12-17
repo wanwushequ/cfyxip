@@ -94,7 +94,6 @@ cnllm.com
 www.mlkj888.com
 www.sloomb.com
 www.vastnovel.com
-prompt.gzcrtw.com
 cfip-ct.stoeaves.us.ci
 play.mc.js.cool
 cf.qq.ms
@@ -122,6 +121,7 @@ vip.cf.3666888.xyz
 yg8.ygkkk.dpdns.org
 yg13.ygkkk.dpdns.org
 yx.cf.090227.xyz
+prompt.gzcrtw.com
 4gxb7l7p40.cloudflare-gateway.com
 nova21.cf.090227.xyz
 store.ubi.com
@@ -145,10 +145,10 @@ avido.cf.3666888.xyz
 shanghai.mfa.gov.ua
 yfvsdf.cf.3666888.xyz
 www.azul.com
+cf.877771.xyz
 s.ee
 www.nomios.com
 i.loli.net
-cf.877771.xyz
 www.mc.js.cool
 zoominfo.com
 1.cf.3666888.xyz
@@ -166,7 +166,6 @@ www.people.inc
 www.spaceship.com
 n8n.io
 cf.090227.xyz
-www.udacity.com
 www.whoer.net
 www.speedtest.net
 tajikistan.mfa.gov.ua
@@ -198,3 +197,4 @@ visa.com
 ping.pe
 cloudflare.net
 videodelivery.net
+www.udacity.com
