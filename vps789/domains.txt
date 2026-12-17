@@ -130,6 +130,7 @@ qocu.cf.3666888.xyz
 cdn.555586.xyz
 ct.090227.xyz
 uac.cf.3666888.xyz
+www.hdmoli.com
 www.dg22.top
 cdn.ddeed.de
 cfip-avg.stoeaves.us.ci
@@ -142,7 +143,6 @@ keji.cf.3666888.xyz
 avido.cf.3666888.xyz
 3.cf.3666888.xyz
 6.cf.3666888.xyz
-www.hdmoli.com
 shanghai.mfa.gov.ua
 yfvsdf.cf.3666888.xyz
 www.azul.com
@@ -185,6 +185,7 @@ www.ox.ac.uk
 kwiat.com
 mvnrepository.com
 tinyurl.com
+npmjs.com
 sellerlogic.com
 www.meteorelectrical.com
 resources.biginterview.com
@@ -197,4 +198,3 @@ visa.com
 ping.pe
 cloudflare.net
 videodelivery.net
-www.udacity.com
