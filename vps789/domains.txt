@@ -36,6 +36,7 @@ fn.130519.xyz
 www.5199dy.com
 cf.130519.xyz
 cf.3666888.xyz
+da.mfa.gov.ua
 www.wto.org
 academy.7shifts.com
 www.crazygames.fr
@@ -61,7 +62,6 @@ ip.skk.moe
 kickstarter.com
 cu.877774.xyz
 linear.app
-da.mfa.gov.ua
 www.dentoncounty.gov
 www.mastervolt.com
 coreweave.com
@@ -69,7 +69,6 @@ youxuan.cf.3666888.xyz
 sanwang.cf.3666888.xyz
 7.cf.3666888.xyz
 yg9.ygkkk.dpdns.org
-www.mlkj888.com
 china-telecom.cname.cloudflare.468123.xyz
 cfplus.255520.xyz
 www.blibli.com
@@ -94,6 +93,7 @@ www.nexusmods.com
 www.mfyx.cn
 cnllm.com
 101yaoye.com
+www.mlkj888.com
 www.sloomb.com
 www.vastnovel.com
 cfip-ct.stoeaves.us.ci
@@ -148,7 +148,6 @@ www.azul.com
 cf.877771.xyz
 shanghai.mfa.gov.ua
 i.loli.net
-cf.090227.xyz
 zoominfo.com
 1.cf.3666888.xyz
 cf1.v8.longsays.com
@@ -164,6 +163,7 @@ s.ee
 www.people.inc
 www.spaceship.com
 n8n.io
+cf.090227.xyz
 www.whoer.net
 www.speedtest.net
 tajikistan.mfa.gov.ua
@@ -175,11 +175,11 @@ yg1.ygkkk.dpdns.org
 yg3.ygkkk.dpdns.org
 www.hdmoli.com
 ct.hw.090227.xyz
+www.6i5.com
 chinwa.cf.090227.xyz
 newsroom.avalara.com
 cdn.fiatnorm.us.kg
 lt.1930812.xyz
-comet57.cf.090227.xyz
 v.recipes
 mvnrepository.com
 tinyurl.com
@@ -190,6 +190,7 @@ www.dwk.com
 www.itedev.com
 duckybot.xyz
 store.rg-adguard.net
+iphey.com
 visa.com
 ping.pe
 cloudflare.net
@@ -197,4 +198,3 @@ videodelivery.net
 nist.gov
 singapore.com
 fbi.gov
-www.postman.com
