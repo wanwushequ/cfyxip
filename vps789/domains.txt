@@ -67,6 +67,7 @@ linear.app
 cf.3666888.xyz
 da.mfa.gov.ua
 nexusmods.com
+www.jp.pima.gov
 constitution.congress.gov
 coreweave.com
 sg.cf.3666888.xyz
@@ -92,7 +93,6 @@ cd.cloudflare.19931110.xyz
 use.fontawesome.com
 nova21.cf.090227.xyz
 tajikistan.mfa.gov.ua
-www.jp.pima.gov
 yg6.ygkkk.dpdns.org
 cf-cname.xingpingcn.top
 openai.com
@@ -168,15 +168,15 @@ yg3.ygkkk.dpdns.org
 companion.home-assistant.io
 debot.ai
 virtualcommtraining.verizon.com
-icook.tw
 9.cf.3666888.xyz
 pt.btschool.club
+hzytjy.cn
 zen-browser.app
 tarkov-market.com
 www.azul.com
 www.epicgames.com
+icook.tw
 npmjs.com
-rocketreach.co
 www.dwk.com
 example.com
 s.bookcdn.com
@@ -189,7 +189,6 @@ clickhouse.com
 pure.coupert.com
 cf.cf.3666888.xyz
 www.broadcom.com
-hzytjy.cn
 investor.apple.com
 linkvertise.com
 4gxb7l7p40.cloudflare-gateway.com
@@ -198,3 +197,4 @@ liz.us.ci
 yxip.cdn.sjzhk.top
 time.is
 ip.sb
+cloudflare.tv
