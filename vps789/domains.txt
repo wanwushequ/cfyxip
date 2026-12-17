@@ -79,7 +79,6 @@ www.nexusmods.com
 www.xiaoshuofen.com
 www.bangbenjiaju.com
 greim.no
-cloudflare.468123.xyz
 cfgo.timelate.com
 yx.cf.090227.xyz
 www.vastnovel.com
@@ -104,6 +103,7 @@ fw8je9.cf.3666888.xyz
 6.cf.3666888.xyz
 7.cf.3666888.xyz
 yg11.ygkkk.dpdns.org
+cloudflare.468123.xyz
 www.akasantech.com
 funko.com
 www.zendesk.com
@@ -167,6 +167,7 @@ yg3.ygkkk.dpdns.org
 companion.home-assistant.io
 debot.ai
 virtualcommtraining.verizon.com
+icook.tw
 fbi.gov
 9.cf.3666888.xyz
 pt.btschool.club
@@ -174,8 +175,6 @@ hzytjy.cn
 zen-browser.app
 tarkov-market.com
 www.azul.com
-www.epicgames.com
-icook.tw
 npmjs.com
 www.dwk.com
 www.people.inc
@@ -197,4 +196,5 @@ liz.us.ci
 yxip.cdn.sjzhk.top
 time.is
 ip.sb
+www.epicgames.com
 cloudflare.tv
