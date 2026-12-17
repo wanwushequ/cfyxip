@@ -133,8 +133,8 @@ uac.cf.3666888.xyz
 www.dg22.top
 cdn.ddeed.de
 cfip-avg.stoeaves.us.ci
-api2-ide.imgnxa.com
 cloudflare.seeck.cn
+api2-ide.imgnxa.com
 warframe.market
 icook.tw
 crinacle.com
@@ -172,6 +172,7 @@ dynadot.com
 hlevakha.gov.ua
 www.mc.js.cool
 rocketreach.co
+jp.cf.3666888.xyz
 yg1.ygkkk.dpdns.org
 yg3.ygkkk.dpdns.org
 www.hdmoli.com
@@ -191,10 +192,9 @@ www.dwk.com
 www.itedev.com
 duckybot.xyz
 store.rg-adguard.net
+noc.one
 iphey.com
 visa.com
 ping.pe
 cloudflare.net
 videodelivery.net
-nist.gov
-singapore.com
