@@ -110,7 +110,6 @@ www.zendesk.com
 cdn1.jwcmdr.top
 midjourney.com
 cf.107211.xyz
-cf.877771.xyz
 cloudflare-ip.mofashi.ltd
 ct.090227.xyz
 www.mc.js.cool
@@ -120,6 +119,7 @@ eteaf.cf.3666888.xyz
 wppaunz.com
 www.gov.il
 prizepicks.com
+cf.877771.xyz
 www.udacity.com
 www.dentoncounty.gov
 academy.7shifts.com
@@ -132,7 +132,6 @@ down.anycast.mom
 cf.v8.longsays.com
 sanwang.cf.3666888.xyz
 adnjv.cf.3666888.xyz
-www.galgamex.net
 www.sloomb.com
 cloudflare.com
 yfvsdf.cf.3666888.xyz
@@ -143,6 +142,7 @@ guide.for.edu.sg
 cdn.555586.xyz
 123.cf.3666888.xyz
 5.cf.3666888.xyz
+www.galgamex.net
 uspto.gov
 sellerlogic.com
 www.ntu.edu.sg
@@ -154,7 +154,6 @@ www.hdmoli.com
 ct.hw.090227.xyz
 chinwa.cf.090227.xyz
 neko.cloudflaree.eu.org
-lt.1930812.xyz
 top-fast.cf.3666888.xyz
 cloudflare.seeck.cn
 www.visa.com.hk
@@ -166,6 +165,7 @@ fbi.gov
 www.npmjs.com
 elegantthemes.com
 yg3.ygkkk.dpdns.org
+lt.1930812.xyz
 companion.home-assistant.io
 debot.ai
 virtualcommtraining.verizon.com
@@ -177,6 +177,7 @@ tarkov-market.com
 www.azul.com
 www.epicgames.com
 rocketreach.co
+www.dwk.com
 example.com
 s.bookcdn.com
 gamebanana.com
@@ -187,7 +188,6 @@ dx.doi.org
 serviceshub.samsclub.com
 npmjs.com
 clickhouse.com
-www.dwk.com
 pure.coupert.com
 cf.cf.3666888.xyz
 www.broadcom.com
