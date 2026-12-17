@@ -77,7 +77,7 @@ throneproj/Throne|1.4.7|2026-12-17
 throneproj/ThroneForAndroid|2.1.2|2026-12-17
 tljk/FlClash-ohos|0.8.99+2026121201|2026-12-12
 v2fly/v2ray-core|5.53.0|2026-08-03
-v2rayA/v2rayA|2.5.17|2026-12-03
+v2rayA/v2rayA|2.5.18|2026-12-17
 vernesong/OpenClash|0.48.002|2026-10-12
 vernesong/mihomo|Pre-release
 xchacha20-poly1305/husi|2.4.9|2026-12-12
