@@ -1,4 +1,4 @@
-162.159.198.1:443#VPS789优选域名 TOP100 | 12-19 06:40 | BestCF.pages.dev
+162.159.198.1:443#VPS789优选域名 TOP100 | 12-19 07:10 | BestCF.pages.dev
 youxuan.cf.123456.xyz:443#VPS789优选 | youxuan.cf.123456.xyz
 ip.skk.moe:443#VPS789优选 | ip.skk.moe
 china.mfa.gov.ua:443#VPS789优选 | china.mfa.gov.ua
@@ -50,7 +50,6 @@ www.gov.il:443#VPS789优选 | www.gov.il
 www.sloomb.com:443#VPS789优选 | www.sloomb.com
 prizepicks.com:443#VPS789优选 | prizepicks.com
 play.mc.js.cool:443#VPS789优选 | play.mc.js.cool
-cf.itv888.cn:443#VPS789优选 | cf.itv888.cn
 cm.cf.090902.xyz:443#VPS789优选 | cm.cf.090902.xyz
 delta68.cf.090227.xyz:443#VPS789优选 | delta68.cf.090227.xyz
 w3.org:443#VPS789优选 | w3.org
@@ -74,6 +73,7 @@ cfplus.255520.xyz:443#VPS789优选 | cfplus.255520.xyz
 www.blibli.com:443#VPS789优选 | www.blibli.com
 cdn.2x.nz:443#VPS789优选 | cdn.2x.nz
 prompt.gzcrtw.com:443#VPS789优选 | prompt.gzcrtw.com
+cf.itv888.cn:443#VPS789优选 | cf.itv888.cn
 www.zendesk.com:443#VPS789优选 | www.zendesk.com
 cf.xreak.top:443#VPS789优选 | cf.xreak.top
 53.fs1.hubspotusercontent-na1.net:443#VPS789优选 | 53.fs1.hubspotusercontent-na1.net
