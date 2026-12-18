@@ -163,7 +163,6 @@ tinyurl.com
 codeforces.com
 www.redboxtools.com
 api.producthunt.com
-cloudflare.net
 cdn.nodeimage.com
 avido.cf.3666888.xyz
 investor.apple.com
@@ -173,6 +172,7 @@ worldvectorlogo.com
 video.ouo.chat
 cloudflare.seeck.cn
 nova21.cf.090227.xyz
+cloudflare.net
 zabc.net
 mogas.com
 kick.com
@@ -186,7 +186,7 @@ bestcf.030101.xyz
 i.pages.dev
 www.speedtest.net
 dx.doi.org
-npmjs.com
+cf.neko.cloudflaree.eu.org
 images.chesscomfiles.com
 ip.sb
 api.uniapi.io
