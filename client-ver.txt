@@ -23,7 +23,7 @@ MatsuriDayo/NekoBoxForAndroid|1.4.2|2026-02-09
 MetaCubeX/ClashMetaForAndroid|2.11.38|2026-12-12
 MetaCubeX/ClashX.Meta|1.4.48|2026-11-13
 MetaCubeX/mihomo|1.19.35|2026-12-12
-Nemu-x/SlothClash|0.12.0|2026-12-14
+Nemu-x/SlothClash|1.0.0|2026-12-19
 Openwrt-Passwall/openwrt-passwall|26.12.13-1|2026-12-13
 Openwrt-Passwall/openwrt-passwall2|26.12.1-1|2026-12-01
 PhoenixNil/XrayUI-dev|2.0.0|2026-12-09
