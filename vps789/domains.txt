@@ -72,6 +72,7 @@ cloudflare.468123.xyz
 cfplus.255520.xyz
 www.blibli.com
 cdn.2x.nz
+prompt.gzcrtw.com
 www.zendesk.com
 cf.xreak.top
 53.fs1.hubspotusercontent-na1.net
@@ -93,7 +94,6 @@ www.mfyx.cn
 www.bangbenjiaju.com
 chinwa.cf.090227.xyz
 www.akasantech.com
-prompt.gzcrtw.com
 cdn.ddeed.de
 funko.com
 cloudflare.19931110.xyz
@@ -167,7 +167,6 @@ api.producthunt.com
 cdn.nodeimage.com
 encryptedsni.com
 avido.cf.3666888.xyz
-investor.apple.com
 uspto.gov
 newsroom.avalara.com
 worldvectorlogo.com
@@ -176,6 +175,7 @@ nova21.cf.090227.xyz
 cloudflare.net
 zabc.net
 mogas.com
+investor.apple.com
 kick.com
 www.people.inc
 example.com
