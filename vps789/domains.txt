@@ -193,8 +193,8 @@ www.itedev.com
 duckybot.xyz
 store.rg-adguard.net
 noc.one
+api.producthunt.com
 iphey.com
 visa.com
 ping.pe
 cloudflare.net
-videodelivery.net
