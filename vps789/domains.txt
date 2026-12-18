@@ -126,6 +126,7 @@ serviceshub.samsclub.com
 jp.cf.3666888.xyz
 ikankeji.com
 china-telecom.cname.cloudflare.468123.xyz
+prompt.gzcrtw.com
 neko.cloudd.eu.org
 lt.1930812.xyz
 kinsta.com
@@ -141,7 +142,6 @@ hfqek.cf.3666888.xyz
 www.hdmoli.com
 dongbanghong.com
 www.vastnovel.com
-prompt.gzcrtw.com
 neko.cloudflaree.eu.org
 help.kolet.com
 jquery.com
@@ -182,11 +182,10 @@ www.nomios.com
 n8n.io
 cf.090227.xyz
 ping.pe
-bestcf.030101.xyz
 i.pages.dev
+www.udacity.com
 www.speedtest.net
 dx.doi.org
-cf.neko.cloudflaree.eu.org
 images.chesscomfiles.com
 ip.sb
 api.uniapi.io
@@ -198,3 +197,4 @@ my.vultr.com
 js.org
 blog.646474.xyz
 i.loli.net
+modrinth.com
