@@ -1,3 +1,3 @@
-162.159.198.1:443#Gslege优选 Speed | 12-19 12:00 | BestCF.pages.dev
-172.64.229.30:443#Gslege优选 | 【测速 Nodes】31.98MB/s | 172.64.229.30
+162.159.198.1:443#Gslege优选 Speed | 12-20 03:31 | BestCF.pages.dev
+172.64.229.198:443#Gslege优选 | 【测速 Nodes】71.02MB/s | 172.64.229.198
 162.159.197.1:443#Gslege优选 | 分享免费优选网 BestCF.pages.dev
