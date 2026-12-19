@@ -10,6 +10,7 @@ www.gov.il
 www.dg22.top
 www.deepl.com
 cf.xreak.top
+cloudflare.seeck.cn
 mfa.gov.ua
 staticdelivery.nexusmods.com
 cf.130519.xyz
@@ -27,7 +28,6 @@ cdn.2x.nz
 cm.cf.090902.xyz
 53.fs1.hubspotusercontent-na1.net
 comet57.cf.090227.xyz
-cloudflare.seeck.cn
 nova21.cf.090227.xyz
 w3.org
 yg11.ygkkk.dpdns.org
