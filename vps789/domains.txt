@@ -128,12 +128,12 @@ www.ntu.edu.sg
 icook.hk
 cf.877771.xyz
 sanwang.cf.3666888.xyz
-ct.hw.090227.xyz
 www.6i5.com
 mail.notion.com
 www.epicgames.com
 debot.ai
 journeys.com
+ct.hw.090227.xyz
 www.whatismyip.com
 fbi.gov
 redis.io
@@ -148,6 +148,7 @@ blog.cloudflare.com
 www.people.inc
 ping.pe
 v.recipes
+japan.com
 api.cloudflare.com
 esm.run
 api.producthunt.com
@@ -161,7 +162,6 @@ ikankeji.com
 my.vultr.com
 warframe.market
 cloudflare.net
-japan.com
 mvnrepository.com
 hostinger.com
 tinyurl.com
@@ -182,6 +182,7 @@ cdnjs.com
 racerseseries.sky.com
 sellerlogic.com
 grass.io
+registry.yarnpkg.com
 cdnjs.loli.net
 kali.download
 a.pub.network
@@ -197,4 +198,3 @@ www.dentoncounty.gov
 sg.cf.3666888.xyz
 uac.cf.3666888.xyz
 cnllm.com
-scalacube.com
