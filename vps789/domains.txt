@@ -143,7 +143,6 @@ cf.cf.3666888.xyz
 1.cf.3666888.xyz
 5.cf.3666888.xyz
 11.cf.3666888.xyz
-yx.oracle-img.eu.org
 blog.cloudflare.com
 www.people.inc
 ping.pe
@@ -156,7 +155,6 @@ i.loli.net
 cf.v8.longsays.com
 gateway.ipfsscan.io
 singapore.com
-unpkg.com
 keji.cf.3666888.xyz
 ikankeji.com
 my.vultr.com
@@ -164,6 +162,7 @@ warframe.market
 cloudflare.net
 mvnrepository.com
 hostinger.com
+unpkg.com
 tinyurl.com
 linkvertise.com
 www.spaceship.com
@@ -174,6 +173,7 @@ yg7.ygkkk.dpdns.org
 hzytjy.cn
 investor.apple.com
 dongbanghong.com
+yx.oracle-img.eu.org
 appstorrent.ru
 noc.one
 cf.witcorn.eu.org
