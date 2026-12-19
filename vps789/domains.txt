@@ -16,7 +16,6 @@ cf.130519.xyz
 tajikistan.mfa.gov.ua
 cfvip.cf.3666888.xyz
 yg6.ygkkk.dpdns.org
-yg11.ygkkk.dpdns.org
 www.mlkj888.com
 china-unicom.cname.cloudflare.468123.xyz
 china-mobile.cname.cloudflare.468123.xyz
@@ -28,8 +27,10 @@ cdn.2x.nz
 cm.cf.090902.xyz
 53.fs1.hubspotusercontent-na1.net
 comet57.cf.090227.xyz
+cloudflare.seeck.cn
 nova21.cf.090227.xyz
 w3.org
+yg11.ygkkk.dpdns.org
 fn.130519.xyz
 cf.3666888.xyz
 cfyx.aliyun.20237737.xyz
@@ -47,7 +48,6 @@ cloudflare.468123.xyz
 www.carousell.sg
 cf.qq.ms
 4gxb7l7p40.cloudflare-gateway.com
-cloudflare.seeck.cn
 cd.cloudflare.19931110.xyz
 use.fontawesome.com
 youxuan.cf.123456.xyz
@@ -176,6 +176,7 @@ investor.apple.com
 dongbanghong.com
 appstorrent.ru
 noc.one
+cf.witcorn.eu.org
 tarkov-market.com
 moegirl.icu
 cdnjs.com
@@ -197,4 +198,3 @@ www.postman.com
 www.dentoncounty.gov
 sg.cf.3666888.xyz
 uac.cf.3666888.xyz
-cnllm.com
