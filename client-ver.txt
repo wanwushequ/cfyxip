@@ -30,7 +30,7 @@ PhoenixNil/XrayUI-dev|2.0.0|2026-12-09
 RoperYoung/clash-mihomo-for-haymonyos|2.11.27-meta-harmony-r1|2026-05-25
 SagerNet/sing-box|1.14.10|2026-12-18
 Sitoi/ClashBar|0.3.6|2026-09-30
-Siu-Leung/NekoPro|1.5.8|2026-12-14
+Siu-Leung/NekoPro|1.5.9|2026-12-19
 VOD-Studio/ArkClash|0.7.3|2026-12-17
 XTLS/Xray-core|26.11.9|2026-11-09
 Zzz-IT/GoclashZ|2.0.1|2026-12-01
