@@ -72,7 +72,7 @@ shadowsocks/shadowsocks-windows|4.4.1.0|2022-02-08
 shixiaoheia/Nekobox-Next|1.6.5|2026-11-26
 shtorm-7/sing-box-extended|1.14.10-extended-2.7.6|2026-12-19
 snakem982/Pandora-Box|1.0.27|2026-12-19
-songzhengpei/Slclash|2.2.7|2026-12-11
+songzhengpei/Slclash|2.2.8|2026-12-20
 starifly/NekoBoxForAndroid|1.4.2-rev-24|2026-08-22
 throneproj/Throne|1.4.7|2026-12-17
 throneproj/ThroneForAndroid|2.1.2|2026-12-17
@@ -87,7 +87,7 @@ xiaoli8571/NekoBox4Harmony|2.7.0|2026-11-01
 xiaoli8571/TunBox|0.9.9.4|2026-12-09
 xinggaoya/sing-box-windows|2.5.0|2026-12-11
 xishang0128/sparkle|1.26.11|2026-12-01
-yabi-zzh/HoKit|2.1.1|2026-12-11
+yabi-zzh/HoKit|2.2.0|2026-12-20
 yanue/v2rayu|5.4.1|2026-11-08
 yaog6700-bit/Swell-Proxy|5.0.3|2026-12-01
 yichya/openwrt-xray|26.11.9|2026-11-09
