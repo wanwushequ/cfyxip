@@ -59,7 +59,6 @@ cmcc.vvvv.ee
 linear.app
 da.mfa.gov.ua
 jobsdb.com
-hk.cf.3666888.xyz
 fw8je9.cf.3666888.xyz
 www.mfyx.cn
 china-telecom.cname.cloudflare.468123.xyz
@@ -82,6 +81,7 @@ www.mastervolt.com
 academy.7shifts.com
 www.5h.com
 cdn.cf.3666888.xyz
+hk.cf.3666888.xyz
 8.cf.3666888.xyz
 test.509666.xyz
 101yaoye.com
@@ -100,24 +100,24 @@ china.mfa.gov.ua
 yg12.ygkkk.dpdns.org
 www.nexusmods.com
 cdn.7zz.cn
+uspto.gov
 prizepicks.com
 131.youxuan.cf.090227.xyz
-cloudflare.com
 www.zendesk.com
 down.anycast.mom
+cloudflare.com
 ct.090227.xyz
 m.iyf.tv
 youxuan.cf.090227.xyz
+vip.cf.3666888.xyz
 5.cf.3666888.xyz
 www.bangbenjiaju.com
-uspto.gov
 chinwa.cf.090227.xyz
 www.sloomb.com
 merlin.ns.cloudflare.com
 kinsta.com
 kickstarter.com
 jp.cf.3666888.xyz
-vip.cf.3666888.xyz
 4.cf.3666888.xyz
 cnllm.com
 kniu.cc
@@ -130,7 +130,6 @@ icook.hk
 www.ntu.edu.sg
 sanwang.cf.3666888.xyz
 www.6i5.com
-mail.notion.com
 www.epicgames.com
 cf.877771.xyz
 debot.ai
@@ -141,8 +140,10 @@ redis.io
 www.crazygames.fr
 cf.cf.3666888.xyz
 2.cf.3666888.xyz
+6.cf.3666888.xyz
 11.cf.3666888.xyz
 blog.cloudflare.com
+mail.notion.com
 www.people.inc
 ping.pe
 v.recipes
@@ -157,7 +158,6 @@ cloudflare.net
 gateway.ipfsscan.io
 singapore.com
 keji.cf.3666888.xyz
-6.cf.3666888.xyz
 yg7.ygkkk.dpdns.org
 ikankeji.com
 my.vultr.com
@@ -169,6 +169,7 @@ tinyurl.com
 linkvertise.com
 www.speedtest.net
 www.ventusky.com
+www.applevis.com
 hzytjy.cn
 investor.apple.com
 dongbanghong.com
@@ -191,7 +192,6 @@ blog.raindew.576555.xyz
 cfyx.dnspod.20237737.xyz
 www.postman.com
 www.dentoncounty.gov
-journeys.com
 npmjs.com
 sg.cf.3666888.xyz
 uac.cf.3666888.xyz
