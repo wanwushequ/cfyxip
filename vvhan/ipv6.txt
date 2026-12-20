@@ -1,12 +1,12 @@
-162.159.198.1:443#vvHan优选IPv6 | 12-20 11:30 | BestCF.pages.dev
-[2a06:98c1:310c:e7f:dc71:c62a:a085:cdd8]:443#vvHan优选IPv6 | 42.11ms/0.24MB/s | 2a06:98c1:310c:e7f:dc71:c62a:a085:cdd8
-[2a06:98c1:3106:2ab6:257d:ef2:f50b:e283]:443#vvHan优选IPv6 | 42.25ms/0.39MB/s | 2a06:98c1:3106:2ab6:257d:ef2:f50b:e283
-[2a06:98c1:3100:9ee9:667b:4309:e880:a12e]:443#vvHan优选IPv6 | 42.43ms/0.4MB/s | 2a06:98c1:3100:9ee9:667b:4309:e880:a12e
-[2a06:98c1:3108:0:92:56d2:40f4:5467]:443#vvHan优选IPv6 | 42.58ms/0.1MB/s | 2a06:98c1:3108:0:92:56d2:40f4:5467
-[2a06:98c1:310f:7ba4:bcee:aabf:8351:4904]:443#vvHan优选IPv6 | 42.59ms/0.54MB/s | 2a06:98c1:310f:7ba4:bcee:aabf:8351:4904
-[2a06:98c1:310f:7ba4:bcee:aabf:8351:4904]:443#vvHan优选IPv6 | 42.59ms/0.54MB/s | 2a06:98c1:310f:7ba4:bcee:aabf:8351:4904
-[2a06:98c1:3103:de:1a48:2d06:e992:4edd]:443#vvHan优选IPv6 | 42.68ms/0.29MB/s | 2a06:98c1:3103:de:1a48:2d06:e992:4edd
-[2a06:98c1:3101:e5ca:43b3:dee3:31a3:56fa]:443#vvHan优选IPv6 | 42.74ms/0.13MB/s | 2a06:98c1:3101:e5ca:43b3:dee3:31a3:56fa
-[2a06:98c1:3102:8b21:9b26:17f5:9ed4:7354]:443#vvHan优选IPv6 | 42.75ms/0.3MB/s | 2a06:98c1:3102:8b21:9b26:17f5:9ed4:7354
-[2a06:98c1:310f:cf:9ffa:711d:d9aa:aa1d]:443#vvHan优选IPv6 | 42.77ms/0.16MB/s | 2a06:98c1:310f:cf:9ffa:711d:d9aa:aa1d
+162.159.198.1:443#vvHan优选IPv6 | 12-20 12:00 | BestCF.pages.dev
+[2a06:98c1:310f:f503:9ff2:5eb:186e:2d79]:443#vvHan优选IPv6 | 42.2ms/0.11MB/s | 2a06:98c1:310f:f503:9ff2:5eb:186e:2d79
+[2a06:98c1:3106:d771:2b0b:20df:b641:2fcc]:443#vvHan优选IPv6 | 42.64ms/0.11MB/s | 2a06:98c1:3106:d771:2b0b:20df:b641:2fcc
+[2a06:98c1:3103:0:6b1d:8aab:880:82bd]:443#vvHan优选IPv6 | 42.66ms/0.26MB/s | 2a06:98c1:3103:0:6b1d:8aab:880:82bd
+[2a06:98c1:3108:dca1:ef1:8562:a31b:70ce]:443#vvHan优选IPv6 | 42.7ms/0.17MB/s | 2a06:98c1:3108:dca1:ef1:8562:a31b:70ce
+[2a06:98c1:3108:dc9a:3382:46b8:5f60:49c3]:443#vvHan优选IPv6 | 42.72ms/0.21MB/s | 2a06:98c1:3108:dc9a:3382:46b8:5f60:49c3
+[2a06:98c1:3101:ee:88c4:61a3:dd51:f2e2]:443#vvHan优选IPv6 | 42.8ms/0.12MB/s | 2a06:98c1:3101:ee:88c4:61a3:dd51:f2e2
+[2a06:98c1:310c:5c04:c942:555b:54a4:f1c8]:443#vvHan优选IPv6 | 42.89ms/0.49MB/s | 2a06:98c1:310c:5c04:c942:555b:54a4:f1c8
+[2a06:98c1:3103:fe:f3ff:c2be:9713:50e8]:443#vvHan优选IPv6 | 42.96ms/0.19MB/s | 2a06:98c1:3103:fe:f3ff:c2be:9713:50e8
+[2a06:98c1:3108:48df:9be7:341d:627b:1236]:443#vvHan优选IPv6 | 43.01ms/0.11MB/s | 2a06:98c1:3108:48df:9be7:341d:627b:1236
+[2a06:98c1:3105:641c:bd9b:eeba:ffb1:c394]:443#vvHan优选IPv6 | 43.08ms/0.19MB/s | 2a06:98c1:3105:641c:bd9b:eeba:ffb1:c394
 162.159.197.1:443#vvHan优选IPv6 | 分享免费优选网 BestCF.pages.dev
