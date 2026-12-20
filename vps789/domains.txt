@@ -80,7 +80,6 @@ www.hdmoli.com
 greim.no
 cdn.7zz.cn
 chinwa.cf.090227.xyz
-www.gov.il
 www.blibli.com
 play.mc.js.cool
 cf.vvhan.com
@@ -172,7 +171,6 @@ obsidian.md
 cloudflare-ip.mofashi.ltd
 ct.090227.xyz
 www.visa.com.sg
-www.whatismyip.com
 aftership.com
 codeforces.com
 mogas.com
@@ -187,6 +185,7 @@ example.com
 modrinth.com
 visa.com
 img.dexbug.com
+www.whatismyip.com
 moodle.org
 9mod.com
 easylist.to
@@ -198,3 +197,4 @@ cf.neko.cloudd.eu.org
 neko.cloudflaree.eu.org
 www.chess.com
 noc.one
+iphey.com
