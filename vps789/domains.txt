@@ -173,7 +173,6 @@ www.visa.com.sg
 aftership.com
 codeforces.com
 mogas.com
-cnllm.com
 cmcc.090227.xyz
 v.recipes
 www.epicgames.com
@@ -184,7 +183,6 @@ support.communilink.net
 example.com
 modrinth.com
 visa.com
-img.dexbug.com
 www.whatismyip.com
 moodle.org
 9mod.com
@@ -192,9 +190,11 @@ easylist.to
 cdn.cf.3666888.xyz
 pttime.org
 yg4.ygkkk.dpdns.org
+cnllm.com
 cf.neko.cloudd.eu.org
 neko.cloudflaree.eu.org
 www.chess.com
 noc.one
 iphey.com
 www.visa.com.hk
+moegirl.icu
