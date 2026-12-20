@@ -1,4 +1,4 @@
-162.159.198.1:443#VPS789优选域名 TOP100 | 12-21 04:11 | BestCF.pages.dev
+162.159.198.1:443#VPS789优选域名 TOP100 | 12-21 04:41 | BestCF.pages.dev
 cfyx.aliyun.20237737.xyz:443#VPS789优选 | cfyx.aliyun.20237737.xyz
 img.css.sd:443#VPS789优选 | img.css.sd
 www.carousell.sg:443#VPS789优选 | www.carousell.sg
@@ -24,6 +24,7 @@ gh-proxy.com:443#VPS789优选 | gh-proxy.com
 www.bis.gov:443#VPS789优选 | www.bis.gov
 www.vmware.com:443#VPS789优选 | www.vmware.com
 www.5h.com:443#VPS789优选 | www.5h.com
+jp.cf.3666888.xyz:443#VPS789优选 | jp.cf.3666888.xyz
 china.mfa.gov.ua:443#VPS789优选 | china.mfa.gov.ua
 yg9.ygkkk.dpdns.org:443#VPS789优选 | yg9.ygkkk.dpdns.org
 ikankeji.com:443#VPS789优选 | ikankeji.com
@@ -52,7 +53,6 @@ coreweave.com:443#VPS789优选 | coreweave.com
 dianomi.com:443#VPS789优选 | dianomi.com
 www.leics.police.uk:443#VPS789优选 | www.leics.police.uk
 sanwang.cf.3666888.xyz:443#VPS789优选 | sanwang.cf.3666888.xyz
-jp.cf.3666888.xyz:443#VPS789优选 | jp.cf.3666888.xyz
 fw8je9.cf.3666888.xyz:443#VPS789优选 | fw8je9.cf.3666888.xyz
 3.cf.3666888.xyz:443#VPS789优选 | 3.cf.3666888.xyz
 5.cf.3666888.xyz:443#VPS789优选 | 5.cf.3666888.xyz
