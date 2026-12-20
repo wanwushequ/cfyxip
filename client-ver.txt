@@ -60,7 +60,7 @@ likuai2010/auto-installer|3.1.0|2026-03-25
 maxin0324/ClashHM|0.1.0|2026-07-17
 meow-rs/meow-android|1.0.11|2026-11-08
 meow-rs/meow-rs|0.32.0|2026-12-17
-mihomo-party-org/clash-party|2.0.5|2026-11-20
+mihomo-party-org/clash-party|2.0.6|2026-12-20
 peryixing-lab/LexiClash|1.3.1|2026-12-18
 pluralplay/FlClashX|0.5.12|2026-12-12
 popsiclelmlm/Hey|1.3.5|2026-09-22
@@ -81,7 +81,7 @@ v2fly/v2ray-core|5.53.0|2026-08-03
 v2rayA/v2rayA|2.5.18|2026-12-17
 vernesong/OpenClash|0.48.002|2026-10-12
 vernesong/mihomo|Pre-release
-xchacha20-poly1305/husi|2.4.10|2026-12-18
+xchacha20-poly1305/husi|2.4.12|2026-12-20
 xiaobaigroup/ClashBox|1.7.4|2026-04-02
 xiaoli8571/NekoBox4Harmony|2.7.0|2026-11-01
 xiaoli8571/TunBox|0.9.9.4|2026-12-09
