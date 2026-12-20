@@ -124,8 +124,8 @@ vip.cf.3666888.xyz
 yg8.ygkkk.dpdns.org
 doordash.com
 harbor58.cf.123456.xyz
-www.ntu.edu.sg
 icook.hk
+www.ntu.edu.sg
 sanwang.cf.3666888.xyz
 www.6i5.com
 mail.notion.com
@@ -173,7 +173,6 @@ yg7.ygkkk.dpdns.org
 hzytjy.cn
 investor.apple.com
 dongbanghong.com
-yx.oracle-img.eu.org
 appstorrent.ru
 noc.one
 cf.witcorn.eu.org
@@ -198,3 +197,4 @@ www.postman.com
 www.dentoncounty.gov
 sg.cf.3666888.xyz
 uac.cf.3666888.xyz
+cnllm.com
