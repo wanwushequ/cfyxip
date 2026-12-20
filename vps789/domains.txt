@@ -128,12 +128,11 @@ coke.cf.3666888.xyz
 4gxb7l7p40.cloudflare-gateway.com
 zabc.net
 cf1s.cf.3666888.xyz
-cnllm.com
 yx.cf.090227.xyz
-cf1.v8.longsays.com
 prompt.gzcrtw.com
 prizepicks.com
 kinsta.com
+cf1.v8.longsays.com
 tailwindcss.com
 gateway.ipfsscan.io
 www.speedtest.net
@@ -174,6 +173,7 @@ www.visa.com.sg
 aftership.com
 codeforces.com
 mogas.com
+cnllm.com
 cmcc.090227.xyz
 v.recipes
 www.epicgames.com
@@ -192,9 +192,9 @@ easylist.to
 cdn.cf.3666888.xyz
 pttime.org
 yg4.ygkkk.dpdns.org
-oxylabs.io
-worldvectorlogo.com
 cf.neko.cloudd.eu.org
 neko.cloudflaree.eu.org
 www.chess.com
 noc.one
+iphey.com
+www.visa.com.hk
