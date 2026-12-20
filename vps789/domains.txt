@@ -133,7 +133,6 @@ prompt.gzcrtw.com
 prizepicks.com
 kinsta.com
 cf1.v8.longsays.com
-tailwindcss.com
 gateway.ipfsscan.io
 www.speedtest.net
 www.postman.com
@@ -144,10 +143,10 @@ adnjv.cf.3666888.xyz
 cdn.ddeed.de
 yfvsdf.cf.3666888.xyz
 cloudflare.seeck.cn
+tailwindcss.com
 azul.com
 bestcf.030101.xyz
 www.udacity.com
-cf.877771.xyz
 dynadot.com
 dnew.cc
 virtualcommtraining.verizon.com
@@ -159,6 +158,7 @@ kniu.cc
 kick.com
 cu.zxy88.eu.org
 cf.92555.xyz
+cf.877771.xyz
 kwiat.com
 yg2.ygkkk.dpdns.org
 cmcc.hw.090227.xyz
@@ -183,14 +183,13 @@ support.communilink.net
 example.com
 modrinth.com
 visa.com
+img.dexbug.com
 www.whatismyip.com
 moodle.org
 9mod.com
 easylist.to
 cdn.cf.3666888.xyz
 pttime.org
-yg4.ygkkk.dpdns.org
-cnllm.com
 cf.neko.cloudd.eu.org
 neko.cloudflaree.eu.org
 www.chess.com
@@ -198,3 +197,4 @@ noc.one
 iphey.com
 www.visa.com.hk
 moegirl.icu
+aqua-aria.company
