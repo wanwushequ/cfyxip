@@ -119,6 +119,7 @@ dnew.cc
 tinyurl.com
 www.crazygames.fr
 jobsdb.com
+img.css.sd
 yg11.ygkkk.dpdns.org
 cf.vvhan.com
 www.deepl.com
@@ -157,7 +158,6 @@ debot.ai
 kwiat.com
 vayyar.com
 yd.hhhhh.eu.org
-cdn.jwcmdr.top
 i.loli.net
 videodelivery.net
 autz.org
@@ -176,6 +176,7 @@ api.uniapi.io
 www.acces-maroc.ma
 www.vastnovel.com
 cdnjs.loli.net
+cdn.jwcmdr.top
 www.spaceship.com
 japan.com
 fbi.gov
@@ -197,4 +198,3 @@ cloudflare.tv
 www.ventusky.com
 crinacle.com
 yg5.ygkkk.dpdns.org
-www.6i5.com
