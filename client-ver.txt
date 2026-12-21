@@ -43,7 +43,7 @@ flowvy-proxy/desktop|0.3.6|2026-11-13
 freephilx/FlClash-Lite|0.9.7|2026-12-21
 fw876/helloworld|198.7|2026-12-13
 genyleap/GenyConnect|1.4.950|2026-09-14
-getsurfboard/surfboard|mobile-2.37.0|2026-12-09
+getsurfboard/surfboard|mobile-2.38.0|2026-12-21
 hacrubin/HacBox|0.2.9.1|2026-12-19
 hiddify/hiddify-app|5.9.15|2026-11-19
 hiddify/hiddify-next|5.9.15|2026-11-19
