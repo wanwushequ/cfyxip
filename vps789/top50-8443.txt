@@ -1,4 +1,4 @@
-162.159.198.1:8443#VPS789优选域名 TOP50 | 12-22 03:11 | BestCF.pages.dev
+162.159.198.1:8443#VPS789优选域名 TOP50 | 12-22 03:41 | BestCF.pages.dev
 ip.skk.moe:8443#VPS789优选 | ip.skk.moe
 101yaoye.com:8443#VPS789优选 | 101yaoye.com
 cf.468123.xyz:8443#VPS789优选 | cf.468123.xyz
@@ -18,6 +18,7 @@ cloudflare.19931110.xyz:8443#VPS789优选 | cloudflare.19931110.xyz
 cf.legspcpd.top:8443#VPS789优选 | cf.legspcpd.top
 w3.org:8443#VPS789优选 | w3.org
 www.ntu.edu.sg:8443#VPS789优选 | www.ntu.edu.sg
+openai.com:8443#VPS789优选 | openai.com
 mfa.gov.ua:8443#VPS789优选 | mfa.gov.ua
 www.5199dy.com:8443#VPS789优选 | www.5199dy.com
 spring.io:8443#VPS789优选 | spring.io
@@ -48,5 +49,4 @@ hfqek.cf.3666888.xyz:8443#VPS789优选 | hfqek.cf.3666888.xyz
 yg6.ygkkk.dpdns.org:8443#VPS789优选 | yg6.ygkkk.dpdns.org
 yg12.ygkkk.dpdns.org:8443#VPS789优选 | yg12.ygkkk.dpdns.org
 wppaunz.com:8443#VPS789优选 | wppaunz.com
-www.xiaoshuofen.com:8443#VPS789优选 | www.xiaoshuofen.com
 162.159.197.1:8443#VPS789优选域名 | 分享免费优选网 BestCF.pages.dev
