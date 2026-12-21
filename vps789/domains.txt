@@ -121,7 +121,6 @@ cdn.jwcmdr.top
 constitution.congress.gov
 academy.7shifts.com
 cfvip.cf.3666888.xyz
-eteaf.cf.3666888.xyz
 yg12.ygkkk.dpdns.org
 www.xiaoshuofen.com
 coke.cf.3666888.xyz
@@ -131,8 +130,8 @@ cf1s.cf.3666888.xyz
 yx.cf.090227.xyz
 prompt.gzcrtw.com
 prizepicks.com
+yx.oracle-img.eu.org
 kinsta.com
-cf1.v8.longsays.com
 gateway.ipfsscan.io
 www.speedtest.net
 www.postman.com
@@ -140,12 +139,12 @@ www.crazygames.fr
 m.iyf.tv
 vip.cf.3666888.xyz
 adnjv.cf.3666888.xyz
+eteaf.cf.3666888.xyz
 cdn.ddeed.de
-yx.oracle-img.eu.org
 yfvsdf.cf.3666888.xyz
-cloudflare.seeck.cn
 tailwindcss.com
 azul.com
+cf1.v8.longsays.com
 bestcf.030101.xyz
 www.udacity.com
 dynadot.com
@@ -158,6 +157,7 @@ yg7.ygkkk.dpdns.org
 kniu.cc
 kick.com
 cu.zxy88.eu.org
+cloudflare.seeck.cn
 cf.92555.xyz
 cf.877771.xyz
 kwiat.com
@@ -191,10 +191,10 @@ www.whatismyip.com
 easylist.to
 cdn.cf.3666888.xyz
 cf.neko.cloudd.eu.org
-neko.cloudflaree.eu.org
 www.chess.com
 iphey.com
 www.visa.com.hk
 moegirl.icu
 aqua-aria.company
 buyshoes.shop
+www.scayle.com
