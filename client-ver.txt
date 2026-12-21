@@ -85,7 +85,7 @@ vernesong/mihomo|Pre-release
 xchacha20-poly1305/husi|2.4.12|2026-12-20
 xiaobaigroup/ClashBox|1.7.4|2026-04-02
 xiaoli8571/NekoBox4Harmony|2.7.0|2026-11-01
-xiaoli8571/TunBox|0.9.9.4|2026-12-09
+xiaoli8571/TunBox|0.9.9.7|2026-12-21
 xinggaoya/sing-box-windows|2.5.0|2026-12-11
 xishang0128/sparkle|1.26.11|2026-12-01
 yabi-zzh/HoKit|2.2.0|2026-12-20
