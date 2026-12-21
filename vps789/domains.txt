@@ -141,6 +141,7 @@ m.iyf.tv
 vip.cf.3666888.xyz
 adnjv.cf.3666888.xyz
 cdn.ddeed.de
+yx.oracle-img.eu.org
 yfvsdf.cf.3666888.xyz
 cloudflare.seeck.cn
 tailwindcss.com
@@ -173,6 +174,7 @@ www.visa.com.sg
 aftership.com
 codeforces.com
 mogas.com
+pttime.org
 cmcc.090227.xyz
 v.recipes
 www.epicgames.com
@@ -185,16 +187,14 @@ modrinth.com
 visa.com
 img.dexbug.com
 www.whatismyip.com
-moodle.org
 9mod.com
 easylist.to
 cdn.cf.3666888.xyz
-pttime.org
-yx.oracle-img.eu.org
 cf.neko.cloudd.eu.org
 neko.cloudflaree.eu.org
 www.chess.com
-noc.one
 iphey.com
 www.visa.com.hk
 moegirl.icu
+aqua-aria.company
+buyshoes.shop
