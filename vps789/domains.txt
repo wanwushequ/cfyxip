@@ -134,6 +134,7 @@ www.mlkj888.com
 cdn.ddeed.de
 my.vultr.com
 v.recipes
+www.epicgames.com
 www.dentoncounty.gov
 www.canadatype.com
 cdn.555586.xyz
@@ -141,9 +142,7 @@ obsidian.md
 youxuan.cf.123456.xyz
 bestcf.030101.xyz
 www.udacity.com
-www.epicgames.com
 www.speedtest.net
-redis.io
 vip.cf.3666888.xyz
 7.cf.3666888.xyz
 china.mfa.gov.ua
@@ -160,6 +159,7 @@ vayyar.com
 yd.hhhhh.eu.org
 i.loli.net
 videodelivery.net
+redis.io
 autz.org
 virtualcommtraining.verizon.com
 academy.7shifts.com
@@ -171,16 +171,16 @@ cf.neko.cloudflaree.eu.org
 merlin.ns.cloudflare.com
 comet57.cf.090227.xyz
 www.azul.com
-visa.com
 api.uniapi.io
+cnllm.com
 www.acces-maroc.ma
 www.vastnovel.com
 cdnjs.loli.net
-cdn.jwcmdr.top
 www.spaceship.com
 japan.com
 fbi.gov
 www.postman.com
+npmjs.com
 youxuan.cf.3666888.xyz
 yg13.ygkkk.dpdns.org
 ct.hw.090227.xyz
@@ -191,8 +191,8 @@ cloudflare.com
 wsrv.nl
 lt.1930812.xyz
 cloudflare.seeck.cn
+visa.com
 skk.moe
-dynadot.com
 dx.doi.org
 cloudflare.tv
 www.ventusky.com
