@@ -72,6 +72,7 @@ ct.090227.xyz
 cf-cname.xingpingcn.top
 fn.130519.xyz
 store.ubi.com
+staticdelivery.nexusmods.com
 da.mfa.gov.ua
 nexusmods.com
 guide.for.edu.sg
@@ -116,14 +117,15 @@ dnew.cc
 tinyurl.com
 www.crazygames.fr
 jobsdb.com
+yg11.ygkkk.dpdns.org
 www.hdmoli.com
 cf.vvhan.com
 www.deepl.com
 sg.cf.3666888.xyz
-yg11.ygkkk.dpdns.org
 prizepicks.com
 cdn.jwcmdr.top
 cf.877771.xyz
+avido.cf.3666888.xyz
 5.cf.3666888.xyz
 test.509666.xyz
 yg8.ygkkk.dpdns.org
@@ -196,5 +198,3 @@ dns.163189.xyz
 nodejs.org
 example.com
 s.bookcdn.com
-skk.moe
-cloudflare.net
