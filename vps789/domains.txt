@@ -190,6 +190,7 @@ moodle.org
 easylist.to
 cdn.cf.3666888.xyz
 pttime.org
+yx.oracle-img.eu.org
 cf.neko.cloudd.eu.org
 neko.cloudflaree.eu.org
 www.chess.com
@@ -197,4 +198,3 @@ noc.one
 iphey.com
 www.visa.com.hk
 moegirl.icu
-aqua-aria.company
