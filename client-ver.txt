@@ -33,7 +33,7 @@ SagerNet/sing-box|1.14.10|2026-12-18
 Sitoi/ClashBar|0.3.6|2026-09-30
 Siu-Leung/NekoPro|1.5.9|2026-12-19
 VOD-Studio/ArkClash|0.7.4|2026-12-20
-XTLS/Xray-core|26.11.9|2026-11-09
+XTLS/Xray-core|26.12.22|2026-12-22
 Zzz-IT/GoclashZ|2.0.1|2026-12-01
 appshubcc/Bettbox|1.20.5|2026-12-18
 chen08209/FlClash|0.9.7|2026-12-21
