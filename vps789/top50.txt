@@ -1,17 +1,17 @@
-162.159.198.1:443#VPS789优选域名 TOP50 | 12-22 21:41 | BestCF.pages.dev
+162.159.198.1:443#VPS789优选域名 TOP50 | 12-22 22:11 | BestCF.pages.dev
 cfsaas.080112.xyz:443#VPS789优选 | cfsaas.080112.xyz
 www.mfyx.cn:443#VPS789优选 | www.mfyx.cn
+cfip-ct.stoeaves.us.ci:443#VPS789优选 | cfip-ct.stoeaves.us.ci
 cd.cloudflare.19931110.xyz:443#VPS789优选 | cd.cloudflare.19931110.xyz
-cf-cname.xingpingcn.top:443#VPS789优选 | cf-cname.xingpingcn.top
 cmcc.vvvv.ee:443#VPS789优选 | cmcc.vvvv.ee
 constitution.congress.gov:443#VPS789优选 | constitution.congress.gov
 www.nexusmods.com:443#VPS789优选 | www.nexusmods.com
 ikankeji.com:443#VPS789优选 | ikankeji.com
 cdn.7zz.cn:443#VPS789优选 | cdn.7zz.cn
 china-mobile.cname.cloudflare.468123.xyz:443#VPS789优选 | china-mobile.cname.cloudflare.468123.xyz
-cfip-ct.stoeaves.us.ci:443#VPS789优选 | cfip-ct.stoeaves.us.ci
 cf.qq.ms:443#VPS789优选 | cf.qq.ms
 w3.org:443#VPS789优选 | w3.org
+cf-cname.xingpingcn.top:443#VPS789优选 | cf-cname.xingpingcn.top
 ip.skk.moe:443#VPS789优选 | ip.skk.moe
 openai.com:443#VPS789优选 | openai.com
 cu.877774.xyz:443#VPS789优选 | cu.877774.xyz
@@ -24,12 +24,13 @@ yg6.ygkkk.dpdns.org:443#VPS789优选 | yg6.ygkkk.dpdns.org
 101yaoye.com:443#VPS789优选 | 101yaoye.com
 cf.468123.xyz:443#VPS789优选 | cf.468123.xyz
 cfgo.timelate.com:443#VPS789优选 | cfgo.timelate.com
+cf.xreak.top:443#VPS789优选 | cf.xreak.top
 top-fast.cf.3666888.xyz:443#VPS789优选 | top-fast.cf.3666888.xyz
 www.shopify.com:443#VPS789优选 | www.shopify.com
 cf.130519.xyz:443#VPS789优选 | cf.130519.xyz
-spring.io:443#VPS789优选 | spring.io
 coreweave.com:443#VPS789优选 | coreweave.com
 www.vmware.com:443#VPS789优选 | www.vmware.com
+www.crazygames.fr:443#VPS789优选 | www.crazygames.fr
 cdn.cf.3666888.xyz:443#VPS789优选 | cdn.cf.3666888.xyz
 hk.cf.3666888.xyz:443#VPS789优选 | hk.cf.3666888.xyz
 cfvip.cf.3666888.xyz:443#VPS789优选 | cfvip.cf.3666888.xyz
@@ -37,16 +38,15 @@ cfvip.cf.3666888.xyz:443#VPS789优选 | cfvip.cf.3666888.xyz
 qocu.cf.3666888.xyz:443#VPS789优选 | qocu.cf.3666888.xyz
 8.cf.3666888.xyz:443#VPS789优选 | 8.cf.3666888.xyz
 www.bangbenjiaju.com:443#VPS789优选 | www.bangbenjiaju.com
-chinwa.cf.090227.xyz:443#VPS789优选 | chinwa.cf.090227.xyz
 ctsg.cfyx.aliyun.20237737.xyz:443#VPS789优选 | ctsg.cfyx.aliyun.20237737.xyz
 www.giannidelprete.it:443#VPS789优选 | www.giannidelprete.it
-cf.neko.cloudflaree.eu.org:443#VPS789优选 | cf.neko.cloudflaree.eu.org
-cf.xreak.top:443#VPS789优选 | cf.xreak.top
-use.fontawesome.com:443#VPS789优选 | use.fontawesome.com
+kinsta.com:443#VPS789优选 | kinsta.com
 delta68.cf.090227.xyz:443#VPS789优选 | delta68.cf.090227.xyz
 cf.Columbia.ccwu.cc:443#VPS789优选 | cf.Columbia.ccwu.cc
 cdns.doon.eu.org:443#VPS789优选 | cdns.doon.eu.org
 www.ntu.edu.sg:443#VPS789优选 | www.ntu.edu.sg
 kickstarter.com:443#VPS789优选 | kickstarter.com
 mfa.gov.ua:443#VPS789优选 | mfa.gov.ua
+www.5199dy.com:443#VPS789优选 | www.5199dy.com
+store.ubi.com:443#VPS789优选 | store.ubi.com
 162.159.197.1:443#VPS789优选域名 | 分享免费优选网 BestCF.pages.dev
