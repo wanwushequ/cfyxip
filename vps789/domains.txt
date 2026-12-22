@@ -180,7 +180,6 @@ newsroom.avalara.com
 mail.zrf.me
 my.vultr.com
 curseforge.com
-www.npmjs.com
 dango.co
 cf1s.cf.3666888.xyz
 cf1.v8.longsays.com
@@ -188,7 +187,7 @@ s.ee
 blog.cloudflare.com
 midjourney.com
 www.whoer.net
-packtpub.com
+www.npmjs.com
 sg.cf.3666888.xyz
 yg1.ygkkk.dpdns.org
 ping.ctrl.li
@@ -197,4 +196,5 @@ mokeedev.com
 app.rebase.tv
 upfile.live
 v.recipes
-zabc.net
+singapore.com
+cmcc.vvvv.ee
