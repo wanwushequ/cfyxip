@@ -51,6 +51,7 @@ cfgo.timelate.com
 www.sloomb.com
 www.vastnovel.com
 www.akasantech.com
+prizepicks.com
 coke.cf.3666888.xyz
 cf.qq.ms
 cf.neko.cloudd.eu.org
@@ -128,7 +129,6 @@ dongbanghong.com
 www.deepl.com
 cm.cf.090902.xyz
 cdn.cf.3666888.xyz
-prizepicks.com
 cloudflare-ip.mofashi.ltd
 guide.for.edu.sg
 academy.7shifts.com
@@ -184,7 +184,6 @@ mail.zrf.me
 my.vultr.com
 curseforge.com
 dango.co
-cf1s.cf.3666888.xyz
 cf1.v8.longsays.com
 s.ee
 blog.cloudflare.com
@@ -194,7 +193,8 @@ www.whoer.net
 www.npmjs.com
 sg.cf.3666888.xyz
 yg1.ygkkk.dpdns.org
-ping.ctrl.li
 registry.npmjs.org
 mokeedev.com
 upfile.live
+v.recipes
+zabc.net
