@@ -1,4 +1,4 @@
-162.159.198.1:8443#VPS789优选域名 TOP50 | 12-23 02:41 | BestCF.pages.dev
+162.159.198.1:8443#VPS789优选域名 TOP50 | 12-23 03:14 | BestCF.pages.dev
 cfsaas.080112.xyz:8443#VPS789优选 | cfsaas.080112.xyz
 cf.468123.xyz:8443#VPS789优选 | cf.468123.xyz
 cf.legspcpd.top:8443#VPS789优选 | cf.legspcpd.top
@@ -22,6 +22,7 @@ china-mobile.cname.cloudflare.468123.xyz:8443#VPS789优选 | china-mobile.cname.
 lt.1930812.xyz:8443#VPS789优选 | lt.1930812.xyz
 cf.xreak.top:8443#VPS789优选 | cf.xreak.top
 cf.777791.xyz:8443#VPS789优选 | cf.777791.xyz
+cf.yj250.bond:8443#VPS789优选 | cf.yj250.bond
 merlin.ns.cloudflare.com:8443#VPS789优选 | merlin.ns.cloudflare.com
 doordash.com:8443#VPS789优选 | doordash.com
 use.fontawesome.com:8443#VPS789优选 | use.fontawesome.com
@@ -48,5 +49,4 @@ cf.qq.ms:8443#VPS789优选 | cf.qq.ms
 cf.neko.cloudd.eu.org:8443#VPS789优选 | cf.neko.cloudd.eu.org
 mail.notion.com:8443#VPS789优选 | mail.notion.com
 top-fast.cf.3666888.xyz:8443#VPS789优选 | top-fast.cf.3666888.xyz
-down.anycast.mom:8443#VPS789优选 | down.anycast.mom
 162.159.197.1:8443#VPS789优选域名 | 分享免费优选网 BestCF.pages.dev
