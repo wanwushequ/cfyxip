@@ -32,8 +32,8 @@ cf.xreak.top
 cloudflare.19931110.xyz
 midjourney.com
 nova21.cf.090227.xyz
-www.ntu.edu.sg
 cdns.doon.eu.org
+www.ntu.edu.sg
 kickstarter.com
 store.ubi.com
 www.mastervolt.com
@@ -69,6 +69,7 @@ ikankeji.com
 www.mfyx.cn
 china-unicom.cname.cloudflare.468123.xyz
 chinwa.cf.090227.xyz
+play.mc.js.cool
 coke.cf.3666888.xyz
 mail.notion.com
 down.anycast.mom
@@ -133,7 +134,6 @@ cdn.ddeed.de
 redis.io
 www.vmware.com
 www.elysee.fr
-play.mc.js.cool
 blog.cloudflare.com
 www.spaceship.com
 zabc.net
@@ -152,6 +152,7 @@ mail.murata.com
 yfvsdf.cf.3666888.xyz
 www.nomios.com
 www.azul.com
+www.epicgames.com
 www.speedtest.net
 tajikistan.mfa.gov.ua
 sci-hub.al
@@ -162,6 +163,7 @@ www.donaldjtrump.com
 prompt.gzcrtw.com
 cloudflare.com
 sanctuarywealth.com
+cdn1.jwcmdr.top
 cloudflare.seeck.cn
 iphey.com
 harbor58.cf.123456.xyz
@@ -185,7 +187,6 @@ yg7.ygkkk.dpdns.org
 yx.cf.090227.xyz
 my.vultr.com
 a.pub.network
-cdn1.jwcmdr.top
 i.loli.net
 cdn.tzpro.xyz
 visa.com
@@ -197,4 +198,3 @@ help.kolet.com
 support.communilink.net
 uac.cf.3666888.xyz
 investor.apple.com
-www.government.is
