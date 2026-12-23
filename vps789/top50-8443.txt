@@ -1,4 +1,4 @@
-162.159.198.1:8443#VPS789优选域名 TOP50 | 12-24 07:11 | BestCF.pages.dev
+162.159.198.1:8443#VPS789优选域名 TOP50 | 12-24 07:40 | BestCF.pages.dev
 mfa.gov.ua:8443#VPS789优选 | mfa.gov.ua
 cfyx.dnspod.20237737.xyz:8443#VPS789优选 | cfyx.dnspod.20237737.xyz
 www.jp.pima.gov:8443#VPS789优选 | www.jp.pima.gov
@@ -20,6 +20,7 @@ cmcc.vvvv.ee:8443#VPS789优选 | cmcc.vvvv.ee
 cfyx.aliyun.20237737.xyz:8443#VPS789优选 | cfyx.aliyun.20237737.xyz
 www.wto.org:8443#VPS789优选 | www.wto.org
 guide.for.edu.sg:8443#VPS789优选 | guide.for.edu.sg
+academy.7shifts.com:8443#VPS789优选 | academy.7shifts.com
 coreweave.com:8443#VPS789优选 | coreweave.com
 www.bis.gov:8443#VPS789优选 | www.bis.gov
 hfqek.cf.3666888.xyz:8443#VPS789优选 | hfqek.cf.3666888.xyz
@@ -27,10 +28,10 @@ hfqek.cf.3666888.xyz:8443#VPS789优选 | hfqek.cf.3666888.xyz
 img.css.sd:8443#VPS789优选 | img.css.sd
 china-mobile.cname.cloudflare.468123.xyz:8443#VPS789优选 | china-mobile.cname.cloudflare.468123.xyz
 cf.468123.xyz:8443#VPS789优选 | cf.468123.xyz
+ctsg.cfyx.aliyun.20237737.xyz:8443#VPS789优选 | ctsg.cfyx.aliyun.20237737.xyz
 funko.com:8443#VPS789优选 | funko.com
 cf.neko.cloudd.eu.org:8443#VPS789优选 | cf.neko.cloudd.eu.org
 cf.xreak.top:8443#VPS789优选 | cf.xreak.top
-midjourney.com:8443#VPS789优选 | midjourney.com
 nova21.cf.090227.xyz:8443#VPS789优选 | nova21.cf.090227.xyz
 cdns.doon.eu.org:8443#VPS789优选 | cdns.doon.eu.org
 www.ntu.edu.sg:8443#VPS789优选 | www.ntu.edu.sg
@@ -42,7 +43,6 @@ m.iyf.tv:8443#VPS789优选 | m.iyf.tv
 jobsdb.com:8443#VPS789优选 | jobsdb.com
 china.mfa.gov.ua:8443#VPS789优选 | china.mfa.gov.ua
 yg6.ygkkk.dpdns.org:8443#VPS789优选 | yg6.ygkkk.dpdns.org
-www.bangbenjiaju.com:8443#VPS789优选 | www.bangbenjiaju.com
 cfgo.timelate.com:8443#VPS789优选 | cfgo.timelate.com
 cfplus.255520.xyz:8443#VPS789优选 | cfplus.255520.xyz
 www.carousell.sg:8443#VPS789优选 | www.carousell.sg
