@@ -38,6 +38,7 @@ kickstarter.com
 store.ubi.com
 www.mastervolt.com
 dianomi.com
+m.iyf.tv
 jobsdb.com
 china.mfa.gov.ua
 yg6.ygkkk.dpdns.org
@@ -63,6 +64,8 @@ www.mc.js.cool
 www.leics.police.uk
 sg.cf.3666888.xyz
 2.cf.3666888.xyz
+uac.cf.3666888.xyz
+adnjv.cf.3666888.xyz
 11.cf.3666888.xyz
 yg9.ygkkk.dpdns.org
 ikankeji.com
@@ -73,7 +76,6 @@ play.mc.js.cool
 coke.cf.3666888.xyz
 mail.notion.com
 down.anycast.mom
-use.fontawesome.com
 cf.92555.xyz
 www.shopify.com
 openai.com
@@ -81,7 +83,6 @@ cf.130519.xyz
 gh-proxy.com
 spring.io
 www.jimdo.com
-m.iyf.tv
 www.5h.com
 cdn.cf.3666888.xyz
 jp.cf.3666888.xyz
@@ -98,6 +99,7 @@ prizepicks.com
 neko.cloudflaree.eu.org
 cf.777791.xyz
 comet57.cf.090227.xyz
+use.fontawesome.com
 cf.v8.longsays.com
 fn.130519.xyz
 cu.877774.xyz
@@ -110,10 +112,12 @@ qocu.cf.3666888.xyz
 9.cf.3666888.xyz
 yg8.ygkkk.dpdns.org
 yg13.ygkkk.dpdns.org
+kniu.cc
 uspto.gov
 cfip-avg.stoeaves.us.ci
 cf.qq.ms
 131.youxuan.cf.090227.xyz
+cdn1.jwcmdr.top
 kinsta.com
 azul.com
 cf.Columbia.ccwu.cc
@@ -137,7 +141,6 @@ www.elysee.fr
 blog.cloudflare.com
 www.spaceship.com
 zabc.net
-japan.com
 academy.7shifts.com
 mogas.com
 cfyx.qdqqd.com
@@ -152,6 +155,7 @@ mail.murata.com
 yfvsdf.cf.3666888.xyz
 www.nomios.com
 www.azul.com
+japan.com
 www.epicgames.com
 www.speedtest.net
 tajikistan.mfa.gov.ua
@@ -163,7 +167,6 @@ www.donaldjtrump.com
 prompt.gzcrtw.com
 cloudflare.com
 sanctuarywealth.com
-cdn1.jwcmdr.top
 cloudflare.seeck.cn
 iphey.com
 harbor58.cf.123456.xyz
@@ -176,13 +179,13 @@ kwiat.com
 ctsg.cfyx.aliyun.20237737.xyz
 ip.sb
 singapore.com
-dx.doi.org
 hostinger.com
 npmjs.com
 qoj.ac
 uptimerobot.com
 builtbybuffalo.com
 cf.cf.3666888.xyz
+4.cf.3666888.xyz
 yg7.ygkkk.dpdns.org
 yx.cf.090227.xyz
 my.vultr.com
@@ -192,9 +195,6 @@ cdn.tzpro.xyz
 visa.com
 api.uniapi.io
 cn.vuejs.org
+dx.doi.org
 dnew.cc
 cloudflare.tv
-help.kolet.com
-support.communilink.net
-uac.cf.3666888.xyz
-investor.apple.com
