@@ -189,7 +189,6 @@ cf.cf.3666888.xyz
 yg7.ygkkk.dpdns.org
 yx.cf.090227.xyz
 my.vultr.com
-a.pub.network
 i.loli.net
 cdn.tzpro.xyz
 visa.com
@@ -198,3 +197,4 @@ cn.vuejs.org
 dx.doi.org
 dnew.cc
 cloudflare.tv
+help.kolet.com
