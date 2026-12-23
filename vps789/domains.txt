@@ -62,8 +62,8 @@ mail.notion.com
 top-fast.cf.3666888.xyz
 down.anycast.mom
 azul.com
-ct.090227.xyz
 www.ntu.edu.sg
+ct.090227.xyz
 mfa.gov.ua
 nexusmods.com
 www.mastervolt.com
@@ -190,8 +190,8 @@ s.ee
 blog.cloudflare.com
 midjourney.com
 shields.io
+cloudflare.net
 www.whoer.net
-www.npmjs.com
 uptimerobot.com
 yg1.ygkkk.dpdns.org
 registry.npmjs.org
