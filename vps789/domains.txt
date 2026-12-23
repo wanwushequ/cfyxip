@@ -93,7 +93,6 @@ cfvip.cf.3666888.xyz
 yg12.ygkkk.dpdns.org
 www.xiaoshuofen.com
 cloudflare.468123.xyz
-www.giannidelprete.it
 prizepicks.com
 1.cloudflare.19931110.xyz
 neko.cloudflaree.eu.org
@@ -114,6 +113,7 @@ yg8.ygkkk.dpdns.org
 yg13.ygkkk.dpdns.org
 kniu.cc
 uspto.gov
+www.giannidelprete.it
 cfip-avg.stoeaves.us.ci
 cf.qq.ms
 131.youxuan.cf.090227.xyz
