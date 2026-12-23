@@ -29,7 +29,6 @@ cf.468123.xyz
 funko.com
 cf.neko.cloudd.eu.org
 cf.xreak.top
-cloudflare.19931110.xyz
 midjourney.com
 nova21.cf.090227.xyz
 cdns.doon.eu.org
@@ -51,6 +50,7 @@ www.dg22.top
 www.akasantech.com
 cdn.fiatnorm.us.kg
 www.deepl.com
+cloudflare.19931110.xyz
 53.fs1.hubspotusercontent-na1.net
 merlin.ns.cloudflare.com
 cf.legspcpd.top
