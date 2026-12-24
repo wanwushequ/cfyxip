@@ -6,7 +6,6 @@ cdn.jwcmdr.top
 ip.skk.moe
 da.mfa.gov.ua
 w3.org
-10.cf.3666888.xyz
 wppaunz.com
 101yaoye.com
 greim.no
@@ -24,6 +23,7 @@ coreweave.com
 www.bis.gov
 hfqek.cf.3666888.xyz
 7.cf.3666888.xyz
+10.cf.3666888.xyz
 img.css.sd
 china-mobile.cname.cloudflare.468123.xyz
 cf.468123.xyz
@@ -32,8 +32,8 @@ funko.com
 cf.neko.cloudd.eu.org
 cf.xreak.top
 nova21.cf.090227.xyz
-cdns.doon.eu.org
 www.ntu.edu.sg
+cdns.doon.eu.org
 kickstarter.com
 store.ubi.com
 www.mastervolt.com
@@ -44,9 +44,7 @@ china.mfa.gov.ua
 yg6.ygkkk.dpdns.org
 cfgo.timelate.com
 cfplus.255520.xyz
-www.carousell.sg
 www.sloomb.com
-www.dg22.top
 www.akasantech.com
 cdn.fiatnorm.us.kg
 www.deepl.com
@@ -73,6 +71,8 @@ www.mfyx.cn
 www.bangbenjiaju.com
 china-unicom.cname.cloudflare.468123.xyz
 chinwa.cf.090227.xyz
+www.carousell.sg
+www.dg22.top
 play.mc.js.cool
 coke.cf.3666888.xyz
 mail.notion.com
@@ -94,7 +94,6 @@ yg12.ygkkk.dpdns.org
 www.xiaoshuofen.com
 cloudflare.468123.xyz
 prizepicks.com
-1.cloudflare.19931110.xyz
 neko.cloudflaree.eu.org
 cf.777791.xyz
 comet57.cf.090227.xyz
@@ -117,6 +116,7 @@ www.giannidelprete.it
 cfip-avg.stoeaves.us.ci
 cf.qq.ms
 131.youxuan.cf.090227.xyz
+1.cloudflare.19931110.xyz
 cdn1.jwcmdr.top
 kinsta.com
 azul.com
@@ -130,7 +130,6 @@ www.meteorelectrical.com
 hk.cf.3666888.xyz
 cdn.555586.xyz
 fw8je9.cf.3666888.xyz
-6.cf.3666888.xyz
 yg11.ygkkk.dpdns.org
 www.nexusmods.com
 kniu.cc
@@ -143,10 +142,9 @@ www.vmware.com
 blog.cloudflare.com
 www.spaceship.com
 zabc.net
-japan.com
 mogas.com
-cfyx.qdqqd.com
 eteaf.cf.3666888.xyz
+6.cf.3666888.xyz
 yg1.ygkkk.dpdns.org
 www.hdmoli.com
 ct.hw.090227.xyz
@@ -154,23 +152,24 @@ cdn.2x.nz
 www.vastnovel.com
 mail.murata.com
 yfvsdf.cf.3666888.xyz
-www.nomios.com
-www.azul.com
+japan.com
 www.epicgames.com
 www.speedtest.net
 tajikistan.mfa.gov.ua
 sci-hub.al
 youxuan.cf.3666888.xyz
+cfyx.qdqqd.com
 www.acces-maroc.ma
 www.trump.com
 www.donaldjtrump.com
 dongbanghong.com
-prompt.gzcrtw.com
 cloudflare.com
 sanctuarywealth.com
+www.nomios.com
 cloudflare.seeck.cn
 iphey.com
 harbor58.cf.123456.xyz
+www.azul.com
 modrinth.com
 zero-trust-client.cloudflareclient.com
 www.visa.com.hk
@@ -178,7 +177,6 @@ virtualcommtraining.verizon.com
 99.co
 47bt.com
 ip.sb
-singapore.com
 hostinger.com
 npmjs.com
 qoj.ac
@@ -188,7 +186,9 @@ cf.cf.3666888.xyz
 4.cf.3666888.xyz
 yg7.ygkkk.dpdns.org
 yx.cf.090227.xyz
+prompt.gzcrtw.com
 my.vultr.com
+a.pub.network
 i.loli.net
 cdn.tzpro.xyz
 visa.com
