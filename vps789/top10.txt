@@ -1,7 +1,7 @@
-162.159.198.1:443#VPS789优选域名 TOP10 | 12-24 13:11 | BestCF.pages.dev
+162.159.198.1:443#VPS789优选域名 TOP10 | 12-24 13:59 | BestCF.pages.dev
+cdn.jwcmdr.top:443#VPS789优选 | cdn.jwcmdr.top
 cfyx.dnspod.20237737.xyz:443#VPS789优选 | cfyx.dnspod.20237737.xyz
 cm.cf.090902.xyz:443#VPS789优选 | cm.cf.090902.xyz
-cdn.jwcmdr.top:443#VPS789优选 | cdn.jwcmdr.top
 ip.skk.moe:443#VPS789优选 | ip.skk.moe
 mfa.gov.ua:443#VPS789优选 | mfa.gov.ua
 da.mfa.gov.ua:443#VPS789优选 | da.mfa.gov.ua
