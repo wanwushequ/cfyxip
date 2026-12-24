@@ -15,7 +15,7 @@ Henry-Fox/OhosXray|1.2.3|2026-09-16
 HlONGlin/IceFlow|0.2.1.0|2026-12-22
 Jacky-Bruse/CMFA|3.1.37|2026-12-13
 JuckyLee668/v2rayH|0.3.7|2026-12-22
-Juwan-Hwang/Zephyr|2.6.4|2026-12-22
+Juwan-Hwang/Zephyr|2.6.5|2026-12-25
 KaringX/clashmi|1.0.35.3002|2026-12-23
 KaringX/karing|1.2.29.3212|2026-12-24
 Kindness-Kismet/stelliberty|2.0.42|2026-12-11
