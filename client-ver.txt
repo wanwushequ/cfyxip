@@ -75,7 +75,7 @@ shadowsocks/shadowsocks-windows|4.4.1.0|2022-02-08
 shixiaoheia/Nekobox-Next|1.6.5|2026-11-26
 shtorm-7/sing-box-extended|1.14.10-extended-2.7.6|2026-12-19
 snakem982/Pandora-Box|1.0.27|2026-12-19
-songzhengpei/Slclash|2.2.9|2026-12-24
+songzhengpei/Slclash|2.3.0|2026-12-24
 starifly/NekoBoxForAndroid|1.4.2-rev-24|2026-08-22
 throneproj/Throne|1.4.7|2026-12-17
 throneproj/ThroneForAndroid|2.1.2|2026-12-17
