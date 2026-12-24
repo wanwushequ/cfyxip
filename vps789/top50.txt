@@ -1,10 +1,9 @@
-162.159.198.1:443#VPS789优选域名 TOP50 | 12-24 17:41 | BestCF.pages.dev
+162.159.198.1:443#VPS789优选域名 TOP50 | 12-24 18:11 | BestCF.pages.dev
 101yaoye.com:443#VPS789优选 | 101yaoye.com
 cdn.jwcmdr.top:443#VPS789优选 | cdn.jwcmdr.top
 ip.skk.moe:443#VPS789优选 | ip.skk.moe
 mfa.gov.ua:443#VPS789优选 | mfa.gov.ua
 da.mfa.gov.ua:443#VPS789优选 | da.mfa.gov.ua
-cfyx.dnspod.20237737.xyz:443#VPS789优选 | cfyx.dnspod.20237737.xyz
 www.jp.pima.gov:443#VPS789优选 | www.jp.pima.gov
 academy.7shifts.com:443#VPS789优选 | academy.7shifts.com
 coreweave.com:443#VPS789优选 | coreweave.com
@@ -13,6 +12,7 @@ wppaunz.com:443#VPS789优选 | wppaunz.com
 cloudflare.182682.xyz:443#VPS789优选 | cloudflare.182682.xyz
 www.ntu.edu.sg:443#VPS789优选 | www.ntu.edu.sg
 cf-cname.xingpingcn.top:443#VPS789优选 | cf-cname.xingpingcn.top
+cfyx.dnspod.20237737.xyz:443#VPS789优选 | cfyx.dnspod.20237737.xyz
 www.wto.org:443#VPS789优选 | www.wto.org
 www.mastervolt.com:443#VPS789优选 | www.mastervolt.com
 w3.org:443#VPS789优选 | w3.org
@@ -31,7 +31,6 @@ serviceshub.samsclub.com:443#VPS789优选 | serviceshub.samsclub.com
 dianomi.com:443#VPS789优选 | dianomi.com
 2.cf.3666888.xyz:443#VPS789优选 | 2.cf.3666888.xyz
 7.cf.3666888.xyz:443#VPS789优选 | 7.cf.3666888.xyz
-10.cf.3666888.xyz:443#VPS789优选 | 10.cf.3666888.xyz
 yg9.ygkkk.dpdns.org:443#VPS789优选 | yg9.ygkkk.dpdns.org
 cf.468123.xyz:443#VPS789优选 | cf.468123.xyz
 cfgo.timelate.com:443#VPS789优选 | cfgo.timelate.com
@@ -49,4 +48,5 @@ cdns.doon.eu.org:443#VPS789优选 | cdns.doon.eu.org
 kickstarter.com:443#VPS789优选 | kickstarter.com
 cf.877771.xyz:443#VPS789优选 | cf.877771.xyz
 cu.877774.xyz:443#VPS789优选 | cu.877774.xyz
+cfsaas.080112.xyz:443#VPS789优选 | cfsaas.080112.xyz
 162.159.197.1:443#VPS789优选域名 | 分享免费优选网 BestCF.pages.dev
