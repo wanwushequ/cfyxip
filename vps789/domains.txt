@@ -1,12 +1,14 @@
 cfsaas.080112.xyz
 www.jp.pima.gov
 academy.7shifts.com
+m.iyf.tv
 yg9.ygkkk.dpdns.org
 china-mobile.cname.cloudflare.468123.xyz
 cf.legspcpd.top
 cf-cname.xingpingcn.top
 ip.skk.moe
 cf.877771.xyz
+tajikistan.mfa.gov.ua
 www.mastervolt.com
 dianomi.com
 yg12.ygkkk.dpdns.org
@@ -21,7 +23,6 @@ www.wto.org
 coreweave.com
 www.vmware.com
 www.crazygames.fr
-m.iyf.tv
 www.5h.com
 jobsdb.com
 sg.cf.3666888.xyz
@@ -36,10 +37,11 @@ cfgo.timelate.com
 cfplus.255520.xyz
 ctsg.cfyx.aliyun.20237737.xyz
 funko.com
+www.zendesk.com
 cm.cf.090902.xyz
 cf.777791.xyz
+comet57.cf.090227.xyz
 cf.92555.xyz
-tajikistan.mfa.gov.ua
 i.loli.net
 www.ntu.edu.sg
 www.shopify.com
@@ -54,7 +56,6 @@ www.akasantech.com
 cfip-avg.stoeaves.us.ci
 cfip-ct.stoeaves.us.ci
 cloudflare.19931110.xyz
-comet57.cf.090227.xyz
 use.fontawesome.com
 cloudflare.182682.xyz
 mfa.gov.ua
@@ -82,6 +83,7 @@ hk.cf.3666888.xyz
 cfvip.cf.3666888.xyz
 fw8je9.cf.3666888.xyz
 yg8.ygkkk.dpdns.org
+www.mlkj888.com
 cdn.fiatnorm.us.kg
 kinsta.com
 sanwang.cf.3666888.xyz
@@ -100,6 +102,7 @@ cloudflare.seeck.cn
 nova21.cf.090227.xyz
 delta68.cf.090227.xyz
 cfyx.dnspod.20237737.xyz
+npmjs.com
 cfyx.aliyun.20237737.xyz
 www.jimdo.com
 www.apnic.net
@@ -112,13 +115,12 @@ www.deepl.com
 mail.notion.com
 cdn.jwcmdr.top
 obsidian.md
+api.uniapi.io
 www.bis.gov
 www.scayle.com
-www.mlkj888.com
 www.trumpgolf.com
 noc.one
 cdn.nodeimage.com
-api.uniapi.io
 www.whoer.net
 store.ubi.com
 cmcc.vvvv.ee
@@ -129,6 +131,7 @@ pt.btschool.club
 ikankeji.com
 www.xiaoshuofen.com
 www.blibli.com
+cdn.2x.nz
 www.dg22.top
 kick.com
 nodejs.org
@@ -137,7 +140,6 @@ opencode.ai
 time.is
 cu.877774.xyz
 investor.apple.com
-www.zendesk.com
 digitalocean.com
 cf.090227.xyz
 cdn.tzpro.xyz
@@ -173,7 +175,6 @@ worldvectorlogo.com
 midjourney.com
 modrinth.com
 kwiat.com
-npmjs.com
 codeforces.com
 hitcon.org
 youxuan.cf.090227.xyz
@@ -197,4 +198,3 @@ newsroom.avalara.com
 grass.io
 linkvertise.com
 yong.m123.org
-registry.npmjs.org
