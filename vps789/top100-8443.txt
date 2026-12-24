@@ -1,4 +1,4 @@
-162.159.198.1:8443#VPS789优选域名 TOP100 | 12-25 05:41 | BestCF.pages.dev
+162.159.198.1:8443#VPS789优选域名 TOP100 | 12-25 06:11 | BestCF.pages.dev
 cfsaas.080112.xyz:8443#VPS789优选 | cfsaas.080112.xyz
 www.jp.pima.gov:8443#VPS789优选 | www.jp.pima.gov
 academy.7shifts.com:8443#VPS789优选 | academy.7shifts.com
@@ -42,6 +42,7 @@ www.zendesk.com:8443#VPS789优选 | www.zendesk.com
 cm.cf.090902.xyz:8443#VPS789优选 | cm.cf.090902.xyz
 cf.777791.xyz:8443#VPS789优选 | cf.777791.xyz
 comet57.cf.090227.xyz:8443#VPS789优选 | comet57.cf.090227.xyz
+use.fontawesome.com:8443#VPS789优选 | use.fontawesome.com
 cf.92555.xyz:8443#VPS789优选 | cf.92555.xyz
 i.loli.net:8443#VPS789优选 | i.loli.net
 www.ntu.edu.sg:8443#VPS789优选 | www.ntu.edu.sg
@@ -57,7 +58,6 @@ www.akasantech.com:8443#VPS789优选 | www.akasantech.com
 cfip-avg.stoeaves.us.ci:8443#VPS789优选 | cfip-avg.stoeaves.us.ci
 cfip-ct.stoeaves.us.ci:8443#VPS789优选 | cfip-ct.stoeaves.us.ci
 cloudflare.19931110.xyz:8443#VPS789优选 | cloudflare.19931110.xyz
-use.fontawesome.com:8443#VPS789优选 | use.fontawesome.com
 cloudflare.182682.xyz:8443#VPS789优选 | cloudflare.182682.xyz
 mfa.gov.ua:8443#VPS789优选 | mfa.gov.ua
 www.5199dy.com:8443#VPS789优选 | www.5199dy.com

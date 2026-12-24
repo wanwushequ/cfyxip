@@ -41,6 +41,7 @@ www.zendesk.com
 cm.cf.090902.xyz
 cf.777791.xyz
 comet57.cf.090227.xyz
+use.fontawesome.com
 cf.92555.xyz
 i.loli.net
 www.ntu.edu.sg
@@ -56,7 +57,6 @@ www.akasantech.com
 cfip-avg.stoeaves.us.ci
 cfip-ct.stoeaves.us.ci
 cloudflare.19931110.xyz
-use.fontawesome.com
 cloudflare.182682.xyz
 mfa.gov.ua
 www.5199dy.com
@@ -173,6 +173,7 @@ yg1.ygkkk.dpdns.org
 ct.hw.090227.xyz
 worldvectorlogo.com
 midjourney.com
+youxuan.cf.123456.xyz
 modrinth.com
 kwiat.com
 codeforces.com
@@ -181,6 +182,7 @@ youxuan.cf.090227.xyz
 pttime.org
 zen-browser.app
 cdn.ddeed.de
+hentaiverse.org
 cdnjs.loli.net
 www.spaceship.com
 dash.cloudflare.com
@@ -196,5 +198,3 @@ keji.cf.3666888.xyz
 yg6.ygkkk.dpdns.org
 newsroom.avalara.com
 grass.io
-linkvertise.com
-yong.m123.org
