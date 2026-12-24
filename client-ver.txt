@@ -21,9 +21,9 @@ KaringX/karing|1.2.29.3212|2026-12-24
 Kindness-Kismet/stelliberty|2.0.42|2026-12-11
 Leadaxe/sing-box-lx|1.14.10-lx.60|2026-12-22
 MatsuriDayo/NekoBoxForAndroid|1.4.2|2026-02-09
-MetaCubeX/ClashMetaForAndroid|2.11.38|2026-12-12
+MetaCubeX/ClashMetaForAndroid|2.11.39|2026-12-24
 MetaCubeX/ClashX.Meta|1.4.48|2026-11-13
-MetaCubeX/mihomo|1.19.35|2026-12-12
+MetaCubeX/mihomo|1.19.36|2026-12-24
 Nemu-x/SlothClash|1.0.0|2026-12-19
 Openwrt-Passwall/openwrt-passwall|26.12.13-1|2026-12-13
 Openwrt-Passwall/openwrt-passwall2|26.12.1-1|2026-12-01
