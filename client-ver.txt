@@ -22,7 +22,7 @@ Kindness-Kismet/stelliberty|2.0.42|2026-12-11
 Leadaxe/sing-box-lx|1.14.11-lx.61|2026-12-25
 MatsuriDayo/NekoBoxForAndroid|1.4.2|2026-02-09
 MetaCubeX/ClashMetaForAndroid|2.11.39|2026-12-24
-MetaCubeX/ClashX.Meta|1.4.48|2026-11-13
+MetaCubeX/ClashX.Meta|1.4.50|2026-12-25
 MetaCubeX/mihomo|1.19.36|2026-12-24
 Nemu-x/SlothClash|1.0.0|2026-12-19
 Openwrt-Passwall/openwrt-passwall|26.12.13-1|2026-12-13
