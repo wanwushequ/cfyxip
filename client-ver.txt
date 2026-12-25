@@ -6,8 +6,8 @@ Asterisk4Magisk/AsteriskMETA|1.3.6|2026-12-25
 Asterisk4Magisk/AsteriskNG|1.5.7|2026-12-25
 CluvexStudio/ZedSecure|3.3.0|2026-12-14
 ExclaveNetwork/Exclave|0.17.86|2026-12-24
-GUI-for-Cores/GUI.for.Clash|1.29.0|2026-11-10
-GUI-for-Cores/GUI.for.SingBox|1.29.0|2026-11-10
+GUI-for-Cores/GUI.for.Clash|1.30.0|2026-12-25
+GUI-for-Cores/GUI.for.SingBox|1.30.0|2026-12-25
 GtxFury/FlyClash|0.2.9|2026-05-17
 GtxFury/FlyClash-Android|0.2.1.9-Alpha|2026-09-07
 Happ-proxy/happ-desktop|4.8.17|2026-12-05
