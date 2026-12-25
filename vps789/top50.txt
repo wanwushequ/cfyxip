@@ -1,4 +1,4 @@
-162.159.198.1:443#VPS789优选域名 TOP50 | 12-26 07:10 | BestCF.pages.dev
+162.159.198.1:443#VPS789优选域名 TOP50 | 12-26 07:40 | BestCF.pages.dev
 jobsdb.com:443#VPS789优选 | jobsdb.com
 www.wto.org:443#VPS789优选 | www.wto.org
 wppaunz.com:443#VPS789优选 | wppaunz.com
@@ -38,9 +38,9 @@ coreweave.com:443#VPS789优选 | coreweave.com
 china-unicom.cname.cloudflare.468123.xyz:443#VPS789优选 | china-unicom.cname.cloudflare.468123.xyz
 www.akasantech.com:443#VPS789优选 | www.akasantech.com
 www.deepl.com:443#VPS789优选 | www.deepl.com
+cdn.jwcmdr.top:443#VPS789优选 | cdn.jwcmdr.top
 down.anycast.mom:443#VPS789优选 | down.anycast.mom
 cf.legspcpd.top:443#VPS789优选 | cf.legspcpd.top
-cf.92555.xyz:443#VPS789优选 | cf.92555.xyz
 openai.com:443#VPS789优选 | openai.com
 cf-cname.xingpingcn.top:443#VPS789优选 | cf-cname.xingpingcn.top
 fn.130519.xyz:443#VPS789优选 | fn.130519.xyz

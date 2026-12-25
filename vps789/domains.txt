@@ -37,9 +37,9 @@ coreweave.com
 china-unicom.cname.cloudflare.468123.xyz
 www.akasantech.com
 www.deepl.com
+cdn.jwcmdr.top
 down.anycast.mom
 cf.legspcpd.top
-cf.92555.xyz
 openai.com
 cf-cname.xingpingcn.top
 fn.130519.xyz
@@ -64,6 +64,7 @@ cm.cf.090902.xyz
 cf.xreak.top
 mail.notion.com
 kinsta.com
+cf.92555.xyz
 www.mc.js.cool
 cdn.cf.3666888.xyz
 hk.cf.3666888.xyz
@@ -78,7 +79,6 @@ cf.qq.ms
 1.cloudflare.19931110.xyz
 www.zendesk.com
 cloudflare.19931110.xyz
-cdn.jwcmdr.top
 53.fs1.hubspotusercontent-na1.net
 ct.090227.xyz
 www.udacity.com
@@ -90,7 +90,6 @@ cfyx.qdqqd.com
 www.hdmoli.com
 cnllm.com
 www.mlkj888.com
-ctsg.cfyx.aliyun.20237737.xyz
 cfip-avg.stoeaves.us.ci
 play.mc.js.cool
 comet57.cf.090227.xyz
@@ -98,15 +97,17 @@ dianomi.com
 china-telecom.cname.cloudflare.468123.xyz
 cloudflare.182682.xyz
 cu.877774.xyz
-cfyx.aliyun.20237737.xyz
 www.vmware.com
 sanwang.cf.3666888.xyz
 10.cf.3666888.xyz
 china-mobile.cname.cloudflare.468123.xyz
+ctsg.cfyx.aliyun.20237737.xyz
+cdn.2x.nz
 modrinth.com
 clickhouse.com
 www.bangbenjiaju.com
 www.speedtest.net
+cfyx.aliyun.20237737.xyz
 redis.io
 store.epicgames.com
 www.xiaoshuofen.com
@@ -121,7 +122,7 @@ bestcf.030101.xyz
 www.5h.com
 cfgo.timelate.com
 cloudflare.seeck.cn
-cdn.2x.nz
+my.vultr.com
 test.509666.xyz
 pttime.org
 ikankeji.com
@@ -153,7 +154,7 @@ gamebanana.com
 obsidian.md
 cf.090227.xyz
 singapore.com
-dynadot.com
+dx.doi.org
 www.mastervolt.com
 www.redboxtools.com
 stonexbullion.com
@@ -164,13 +165,14 @@ cdn.555586.xyz
 yg1.ygkkk.dpdns.org
 newsroom.avalara.com
 images.chesscomfiles.com
+cdn1.jwcmdr.top
 merlin.ns.cloudflare.com
 icook.hk
-dogechain.info
+dynadot.com
 debot.ai
-dx.doi.org
 leawo.org
 appstorrent.ru
+example.com
 zero-trust-client.cloudflareclient.com
 www.visa.com.hk
 cfyx.dnspod.20237737.xyz
@@ -185,8 +187,6 @@ yd.hhhhh.eu.org
 cf.vvhan.com
 store.rg-adguard.net
 i.pixiv.re
-example.com
-cdn1.jwcmdr.top
 images.weserv.nl
 i.111666.best
 journeys.com
@@ -196,5 +196,5 @@ kali.download
 lmt.mom
 japan.com
 fbi.gov
+www.crazygames.fr
 mogas.com
-jp.cf.3666888.xyz
