@@ -54,7 +54,7 @@ huawei=com.ly.fluxway|0.0.5|2026-12-25
 huawei=com.tunbox.client|0.9.9.8|2026-12-24
 huawei=org.xbgroup.clashbox|2.1.1|2026-12-16
 huixiao666/HarmonyOS-sing-box|1.1.4|2026-12-24
-ibigbug/clash-rs|0.14.0|2026-12-25
+ibigbug/clash-rs|0.14.1|2026-12-25
 ks-lm-kf/harmony-kslmkf-karing-hap|1.12.1|2026-12-14
 levinrinco/Clash-Mate-for-HarmonyOS|2.11.36.1|2026-10-23
 libnyanpasu/clash-nyanpasu|2.0.1|2026-10-31
