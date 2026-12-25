@@ -81,6 +81,7 @@ cloudflare.19931110.xyz
 cdn.jwcmdr.top
 53.fs1.hubspotusercontent-na1.net
 ct.090227.xyz
+www.udacity.com
 cf.3666888.xyz
 spring.io
 www.leics.police.uk
@@ -105,7 +106,6 @@ china-mobile.cname.cloudflare.468123.xyz
 modrinth.com
 clickhouse.com
 www.bangbenjiaju.com
-www.udacity.com
 www.speedtest.net
 redis.io
 store.epicgames.com
@@ -147,7 +147,6 @@ static.elfsight.com
 midjourney.com
 cdn.tzpro.xyz
 visa.com
-dogechain.info
 investor.apple.com
 cloudflare.com
 gamebanana.com
@@ -167,6 +166,7 @@ newsroom.avalara.com
 images.chesscomfiles.com
 merlin.ns.cloudflare.com
 icook.hk
+dogechain.info
 debot.ai
 dx.doi.org
 leawo.org
@@ -177,6 +177,7 @@ cfyx.dnspod.20237737.xyz
 sunkist.com
 w3.org
 www.applevis.com
+avido.cf.3666888.xyz
 eteaf.cf.3666888.xyz
 1.cf.3666888.xyz
 yg8.ygkkk.dpdns.org
@@ -197,4 +198,3 @@ japan.com
 fbi.gov
 mogas.com
 jp.cf.3666888.xyz
-cf.cf.3666888.xyz
