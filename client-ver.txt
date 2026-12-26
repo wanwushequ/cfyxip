@@ -25,7 +25,7 @@ MetaCubeX/ClashMetaForAndroid|2.11.39|2026-12-24
 MetaCubeX/ClashX.Meta|1.4.50|2026-12-25
 MetaCubeX/mihomo|1.19.36|2026-12-24
 Nemu-x/SlothClash|1.0.0|2026-12-19
-Openwrt-Passwall/openwrt-passwall|26.12.13-1|2026-12-13
+Openwrt-Passwall/openwrt-passwall|26.12.26-1|2026-12-26
 Openwrt-Passwall/openwrt-passwall2|26.12.1-1|2026-12-01
 PhoenixNil/XrayUI-dev|2.0.0|2026-12-09
 RoperYoung/clash-mihomo-for-haymonyos|2.11.27-meta-harmony-r1|2026-05-25
