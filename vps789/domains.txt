@@ -171,6 +171,7 @@ scalacube.com
 blog.cloudflare.com
 store.ubi.com
 www.npmjs.com
+moodle.org
 help.kolet.com
 hk.cf.3666888.xyz
 jp.cf.3666888.xyz
@@ -180,7 +181,6 @@ digitalocean.com
 videodelivery.net
 icook.tw
 www.postman.com
-moodle.org
 cdn.555586.xyz
 xx.knit.bid
 appstorrent.ru
@@ -197,4 +197,4 @@ neko.cloudflaree.eu.org
 rargb.to
 noc.one
 smapi.xystem138.com
-royalroad.com
+images.weserv.nl
