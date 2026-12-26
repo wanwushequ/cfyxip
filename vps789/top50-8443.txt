@@ -1,4 +1,4 @@
-162.159.198.1:8443#VPS789优选域名 TOP50 | 12-26 11:40 | BestCF.pages.dev
+162.159.198.1:8443#VPS789优选域名 TOP50 | 12-26 12:14 | BestCF.pages.dev
 jobsdb.com:8443#VPS789优选 | jobsdb.com
 www.shopify.com:8443#VPS789优选 | www.shopify.com
 gh-proxy.com:8443#VPS789优选 | gh-proxy.com
@@ -36,6 +36,7 @@ da.mfa.gov.ua:8443#VPS789优选 | da.mfa.gov.ua
 www.jp.pima.gov:8443#VPS789优选 | www.jp.pima.gov
 www.dentoncounty.gov:8443#VPS789优选 | www.dentoncounty.gov
 m.iyf.tv:8443#VPS789优选 | m.iyf.tv
+cf.cf.3666888.xyz:8443#VPS789优选 | cf.cf.3666888.xyz
 yg12.ygkkk.dpdns.org:8443#VPS789优选 | yg12.ygkkk.dpdns.org
 www.carousell.sg:8443#VPS789优选 | www.carousell.sg
 www.sloomb.com:8443#VPS789优选 | www.sloomb.com
@@ -48,5 +49,4 @@ openai.com:8443#VPS789优选 | openai.com
 coreweave.com:8443#VPS789优选 | coreweave.com
 cf.877771.xyz:8443#VPS789优选 | cf.877771.xyz
 fn.130519.xyz:8443#VPS789优选 | fn.130519.xyz
-www.5199dy.com:8443#VPS789优选 | www.5199dy.com
 162.159.197.1:8443#VPS789优选域名 | 分享免费优选网 BestCF.pages.dev
