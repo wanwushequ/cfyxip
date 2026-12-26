@@ -1,4 +1,4 @@
-162.159.198.1:443#VPS789优选域名 TOP50 | 12-27 05:40 | BestCF.pages.dev
+162.159.198.1:443#VPS789优选域名 TOP50 | 12-27 06:10 | BestCF.pages.dev
 cf.xreak.top:443#VPS789优选 | cf.xreak.top
 ip.skk.moe:443#VPS789优选 | ip.skk.moe
 w3.org:443#VPS789优选 | w3.org
@@ -18,6 +18,7 @@ china-mobile.cname.cloudflare.468123.xyz:443#VPS789优选 | china-mobile.cname.c
 cdn.jwcmdr.top:443#VPS789优选 | cdn.jwcmdr.top
 down.anycast.mom:443#VPS789优选 | down.anycast.mom
 cf.legspcpd.top:443#VPS789优选 | cf.legspcpd.top
+cloudflare.182682.xyz:443#VPS789优选 | cloudflare.182682.xyz
 cf-cname.xingpingcn.top:443#VPS789优选 | cf-cname.xingpingcn.top
 cfsaas.080112.xyz:443#VPS789优选 | cfsaas.080112.xyz
 www.mastervolt.com:443#VPS789优选 | www.mastervolt.com
@@ -32,7 +33,6 @@ play.mc.js.cool:443#VPS789优选 | play.mc.js.cool
 cloudflare.19931110.xyz:443#VPS789优选 | cloudflare.19931110.xyz
 delta68.cf.090227.xyz:443#VPS789优选 | delta68.cf.090227.xyz
 m.iyf.tv:443#VPS789优选 | m.iyf.tv
-cloudflare.182682.xyz:443#VPS789优选 | cloudflare.182682.xyz
 ct.090227.xyz:443#VPS789优选 | ct.090227.xyz
 www.ntu.edu.sg:443#VPS789优选 | www.ntu.edu.sg
 cu.877774.xyz:443#VPS789优选 | cu.877774.xyz
