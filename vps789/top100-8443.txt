@@ -1,4 +1,4 @@
-162.159.198.1:8443#VPS789优选域名 TOP100 | 12-28 07:10 | BestCF.pages.dev
+162.159.198.1:8443#VPS789优选域名 TOP100 | 12-28 07:41 | BestCF.pages.dev
 linear.app:8443#VPS789优选 | linear.app
 funko.com:8443#VPS789优选 | funko.com
 kickstarter.com:8443#VPS789优选 | kickstarter.com
@@ -98,5 +98,5 @@ keji.cf.3666888.xyz:8443#VPS789优选 | keji.cf.3666888.xyz
 sanwang.cf.3666888.xyz:8443#VPS789优选 | sanwang.cf.3666888.xyz
 hfqek.cf.3666888.xyz:8443#VPS789优选 | hfqek.cf.3666888.xyz
 kniu.cc:8443#VPS789优选 | kniu.cc
-cloudflare.468123.xyz:8443#VPS789优选 | cloudflare.468123.xyz
+cfgo.timelate.com:8443#VPS789优选 | cfgo.timelate.com
 162.159.197.1:8443#VPS789优选域名 | 分享免费优选网 BestCF.pages.dev
