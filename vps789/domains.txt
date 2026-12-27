@@ -85,6 +85,7 @@ dianomi.com
 www.nexusmods.com
 china-mobile.cname.cloudflare.468123.xyz
 prompt.gzcrtw.com
+cfip-avg.stoeaves.us.ci
 www.deepl.com
 cloudflare.19931110.xyz
 doordash.com
@@ -99,7 +100,6 @@ kniu.cc
 cloudflare.468123.xyz
 cfgo.timelate.com
 www.carousell.sg
-cfip-avg.stoeaves.us.ci
 1.cloudflare.19931110.xyz
 cloudflare.seeck.cn
 cfsaas.080112.xyz
@@ -112,12 +112,11 @@ www.xiaoshuofen.com
 www.trump.com
 www.dg22.top
 coke.cf.3666888.xyz
-cf.itv888.cn
 videodelivery.net
 www.speedtest.net
 yg13.ygkkk.dpdns.org
 chinwa.cf.090227.xyz
-prizepicks.com
+cf.itv888.cn
 cf.777791.xyz
 mail.notion.com
 midjourney.com
@@ -134,6 +133,7 @@ www.jp.pima.gov
 www.vmware.com
 3.cf.3666888.xyz
 10.cf.3666888.xyz
+prizepicks.com
 play.mc.js.cool
 53.fs1.hubspotusercontent-na1.net
 curseforge.com
@@ -153,8 +153,8 @@ elron.ee
 codexradar.com
 noc.one
 nodejs.org
-mvnrepository.com
 api.uniapi.io
+mvnrepository.com
 www.broadcom.com
 registry.yarnpkg.com
 rankmath.com
@@ -188,7 +188,6 @@ challenges.cloudflare.com
 5.cf.3666888.xyz
 test.509666.xyz
 www.chess.com
-gamebanana.com
 modrinth.com
 papermc.io
 131.youxuan.cf.090227.xyz
@@ -198,3 +197,4 @@ dx.doi.org
 www.hugedomains.com
 www.ox.ac.uk
 envato.com
+moodle.org
