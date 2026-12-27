@@ -72,7 +72,6 @@ yg12.ygkkk.dpdns.org
 www.galgamex.net
 ct.hw.090227.xyz
 www.akasantech.com
-www.giannidelprete.it
 cf.qq.ms
 cm.cf.090902.xyz
 comet57.cf.090227.xyz
@@ -85,6 +84,7 @@ dianomi.com
 w3.org
 www.nexusmods.com
 china-mobile.cname.cloudflare.468123.xyz
+www.giannidelprete.it
 prompt.gzcrtw.com
 www.deepl.com
 cloudflare.19931110.xyz
@@ -163,7 +163,6 @@ investor.apple.com
 blog.cloudflare.com
 smapi.xystem138.com
 zabc.net
-cmcc.vvvv.ee
 cf1s.cf.3666888.xyz
 avido.cf.3666888.xyz
 adnjv.cf.3666888.xyz
@@ -193,6 +192,7 @@ modrinth.com
 papermc.io
 131.youxuan.cf.090227.xyz
 example.com
+cmcc.vvvv.ee
 dx.doi.org
 www.hugedomains.com
 www.ox.ac.uk

@@ -1,4 +1,4 @@
-162.159.198.1:443#VPS789优选域名 TOP100 | 12-28 06:40 | BestCF.pages.dev
+162.159.198.1:443#VPS789优选域名 TOP100 | 12-28 07:10 | BestCF.pages.dev
 linear.app:443#VPS789优选 | linear.app
 funko.com:443#VPS789优选 | funko.com
 kickstarter.com:443#VPS789优选 | kickstarter.com
@@ -73,7 +73,6 @@ yg12.ygkkk.dpdns.org:443#VPS789优选 | yg12.ygkkk.dpdns.org
 www.galgamex.net:443#VPS789优选 | www.galgamex.net
 ct.hw.090227.xyz:443#VPS789优选 | ct.hw.090227.xyz
 www.akasantech.com:443#VPS789优选 | www.akasantech.com
-www.giannidelprete.it:443#VPS789优选 | www.giannidelprete.it
 cf.qq.ms:443#VPS789优选 | cf.qq.ms
 cm.cf.090902.xyz:443#VPS789优选 | cm.cf.090902.xyz
 comet57.cf.090227.xyz:443#VPS789优选 | comet57.cf.090227.xyz
@@ -86,6 +85,7 @@ dianomi.com:443#VPS789优选 | dianomi.com
 w3.org:443#VPS789优选 | w3.org
 www.nexusmods.com:443#VPS789优选 | www.nexusmods.com
 china-mobile.cname.cloudflare.468123.xyz:443#VPS789优选 | china-mobile.cname.cloudflare.468123.xyz
+www.giannidelprete.it:443#VPS789优选 | www.giannidelprete.it
 prompt.gzcrtw.com:443#VPS789优选 | prompt.gzcrtw.com
 www.deepl.com:443#VPS789优选 | www.deepl.com
 cloudflare.19931110.xyz:443#VPS789优选 | cloudflare.19931110.xyz
