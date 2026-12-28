@@ -19,6 +19,7 @@ p.etime.vip
 www.jp.pima.gov
 www.mastervolt.com
 www.mc.js.cool
+www.leics.police.uk
 youxuan.cf.090227.xyz
 vip.cf.3666888.xyz
 cf.cf.3666888.xyz
@@ -41,7 +42,6 @@ neko.cloudd.eu.org
 www.deepl.com
 53.fs1.hubspotusercontent-na1.net
 www.ntu.edu.sg
-www.leics.police.uk
 openai.com
 cu.877774.xyz
 store.ubi.com
@@ -59,12 +59,14 @@ adnjv.cf.3666888.xyz
 yg6.ygkkk.dpdns.org
 yg8.ygkkk.dpdns.org
 wppaunz.com
+www.galgamex.net
 dongbanghong.com
 play.mc.js.cool
 cloudflare.19931110.xyz
 down.anycast.mom
 kinsta.com
 use.fontawesome.com
+www.ventusky.com
 cf-cname.xingpingcn.top
 gh-proxy.com
 www.bis.gov
@@ -72,7 +74,6 @@ sanwang.cf.3666888.xyz
 hk.cf.3666888.xyz
 fw8je9.cf.3666888.xyz
 6.cf.3666888.xyz
-www.galgamex.net
 uspto.gov
 cf.468123.xyz
 www.carousell.sg
@@ -89,7 +90,6 @@ www.zendesk.com
 cloudflare-ip.mofashi.ltd
 www.shopify.com
 da.mfa.gov.ua
-www.ventusky.com
 hfqek.cf.3666888.xyz
 china.mfa.gov.ua
 yg12.ygkkk.dpdns.org
@@ -107,6 +107,7 @@ yx.cf.090227.xyz
 www.giannidelprete.it
 cloudflare.seeck.cn
 networksolutions.com
+uac.cf.3666888.xyz
 blog.cloudflare.com
 obsidian.md
 constitution.congress.gov
@@ -123,7 +124,6 @@ doordash.com
 cd.cloudflare.19931110.xyz
 time.is
 cfvip.cf.3666888.xyz
-uac.cf.3666888.xyz
 cdn.ddeed.de
 my.vultr.com
 cf.090227.xyz
@@ -134,6 +134,7 @@ yg13.ygkkk.dpdns.org
 www.apnic.net
 cloudflare.468123.xyz
 api.cloudflare.com
+www.trumpinternationalrealty.com
 cf.xreak.top
 www.people.inc
 v.recipes
@@ -150,6 +151,7 @@ cf.v8.longsays.com
 cloudflare.net
 www.whatismyip.com
 fbi.gov
+cmcc.vvvv.ee
 www.dentoncounty.gov
 serviceshub.samsclub.com
 jquery.com
@@ -157,7 +159,6 @@ cdnjs.cloudflare.com
 ct.hw.090227.xyz
 newsroom.avalara.com
 www.trumpgolf.com
-www.trumpinternationalrealty.com
 yx.oracle-img.eu.org
 registry.npmjs.org
 cf.yj250.bond
@@ -171,11 +172,12 @@ cloudflare.tv
 99.co
 ahrefs.com
 rocketreach.co
+cfyx.qdqqd.com
 i.loli.net
 dash.cloudflare.com
 bestcf.030101.xyz
 cdnjs.com
-cmcc.vvvv.ee
+www.whoer.net
 tajikistan.mfa.gov.ua
 www.npmjs.com
 tinyurl.com
@@ -196,5 +198,3 @@ www.ox.ac.uk
 journeys.com
 encryptedsni.com
 9mod.com
-store.epicgames.com
-leawo.org
