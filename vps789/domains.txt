@@ -72,6 +72,7 @@ sanwang.cf.3666888.xyz
 hk.cf.3666888.xyz
 fw8je9.cf.3666888.xyz
 6.cf.3666888.xyz
+www.galgamex.net
 uspto.gov
 cf.468123.xyz
 www.carousell.sg
@@ -91,7 +92,6 @@ www.ventusky.com
 hfqek.cf.3666888.xyz
 china.mfa.gov.ua
 yg12.ygkkk.dpdns.org
-www.galgamex.net
 www.hdmoli.com
 www.xiaoshuofen.com
 www.bangbenjiaju.com
@@ -120,6 +120,7 @@ prompt.gzcrtw.com
 cloudflare.com
 cdn.jwcmdr.top
 doordash.com
+cd.cloudflare.19931110.xyz
 time.is
 cfvip.cf.3666888.xyz
 uac.cf.3666888.xyz
@@ -135,7 +136,6 @@ cloudflare.468123.xyz
 api.cloudflare.com
 yd.hhhhh.eu.org
 cf.xreak.top
-cd.cloudflare.19931110.xyz
 v.recipes
 api.uniapi.io
 www.postman.com
@@ -170,7 +170,6 @@ cloudflare.tv
 ahrefs.com
 rocketreach.co
 codeforces.com
-store.epicgames.com
 i.loli.net
 bestcf.030101.xyz
 cdnjs.com
@@ -189,12 +188,13 @@ cf.yj250.bond
 iphey.com
 lmt.mom
 harbor58.cf.123456.xyz
+videodelivery.net
 gitlab.com
 www.hugedomains.com
 www.ox.ac.uk
 journeys.com
 encryptedsni.com
 9mod.com
+store.epicgames.com
 leawo.org
 www.government.is
-helium.computer
