@@ -1,4 +1,4 @@
-162.159.198.1:443#VPS789优选域名 TOP50 | 12-29 04:10 | BestCF.pages.dev
+162.159.198.1:443#VPS789优选域名 TOP50 | 12-29 04:40 | BestCF.pages.dev
 chinwa.cf.090227.xyz:443#VPS789优选 | chinwa.cf.090227.xyz
 test.509666.xyz:443#VPS789优选 | test.509666.xyz
 kickstarter.com:443#VPS789优选 | kickstarter.com
@@ -13,6 +13,7 @@ cloudflare.182682.xyz:443#VPS789优选 | cloudflare.182682.xyz
 ct.090227.xyz:443#VPS789优选 | ct.090227.xyz
 ip.skk.moe:443#VPS789优选 | ip.skk.moe
 mfa.gov.ua:443#VPS789优选 | mfa.gov.ua
+fn.130519.xyz:443#VPS789优选 | fn.130519.xyz
 p.etime.vip:443#VPS789优选 | p.etime.vip
 www.wto.org:443#VPS789优选 | www.wto.org
 www.jp.pima.gov:443#VPS789优选 | www.jp.pima.gov
@@ -43,7 +44,6 @@ cdns.doon.eu.org:443#VPS789优选 | cdns.doon.eu.org
 www.ntu.edu.sg:443#VPS789优选 | www.ntu.edu.sg
 www.leics.police.uk:443#VPS789优选 | www.leics.police.uk
 openai.com:443#VPS789优选 | openai.com
-fn.130519.xyz:443#VPS789优选 | fn.130519.xyz
 cu.877774.xyz:443#VPS789优选 | cu.877774.xyz
 store.ubi.com:443#VPS789优选 | store.ubi.com
 linear.app:443#VPS789优选 | linear.app

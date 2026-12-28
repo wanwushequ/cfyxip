@@ -12,6 +12,7 @@ cloudflare.182682.xyz
 ct.090227.xyz
 ip.skk.moe
 mfa.gov.ua
+fn.130519.xyz
 p.etime.vip
 www.wto.org
 www.jp.pima.gov
@@ -42,7 +43,6 @@ cdns.doon.eu.org
 www.ntu.edu.sg
 www.leics.police.uk
 openai.com
-fn.130519.xyz
 cu.877774.xyz
 store.ubi.com
 linear.app
@@ -75,6 +75,7 @@ uspto.gov
 cf.468123.xyz
 www.carousell.sg
 www.blibli.com
+cdn.2x.nz
 cfip-avg.stoeaves.us.ci
 cm.cf.090902.xyz
 cf.777791.xyz
@@ -95,6 +96,7 @@ www.bangbenjiaju.com
 1.cloudflare.19931110.xyz
 comet57.cf.090227.xyz
 midjourney.com
+cf.legspcpd.top
 delta68.cf.090227.xyz
 www.sloomb.com
 www.5199dy.com
@@ -113,13 +115,11 @@ cdn.cf.3666888.xyz
 7.cf.3666888.xyz
 www.mlkj888.com
 hzytjy.cn
-cdn.2x.nz
 www.giannidelprete.it
 prompt.gzcrtw.com
 cdn.jwcmdr.top
 doordash.com
 time.is
-www.hugedomains.com
 cfvip.cf.3666888.xyz
 uac.cf.3666888.xyz
 cdn.ddeed.de
@@ -137,6 +137,7 @@ cd.cloudflare.19931110.xyz
 v.recipes
 api.uniapi.io
 www.postman.com
+www.hugedomains.com
 kwiat.com
 npmjs.com
 www.dwk.com
@@ -148,10 +149,11 @@ cloudflare.net
 www.whatismyip.com
 fbi.gov
 serviceshub.samsclub.com
+jquery.com
 cdnjs.cloudflare.com
 ct.hw.090227.xyz
-deepseek.com.hk
 newsroom.avalara.com
+www.trumpinternationalrealty.com
 registry.npmjs.org
 curseforge.com
 nova21.cf.090227.xyz
@@ -159,13 +161,11 @@ modrinth.com
 icook.tw
 debot.ai
 cloudflare.tv
-jquery.com
 99.co
 ahrefs.com
 rocketreach.co
 codeforces.com
 9mod.com
-www.trumpinternationalrealty.com
 i.loli.net
 bestcf.030101.xyz
 cdnjs.com
@@ -178,6 +178,7 @@ www.crazygames.fr
 avido.cf.3666888.xyz
 9.cf.3666888.xyz
 greim.no
+deepseek.com.hk
 www.trumpgolf.com
 www.dg22.top
 yx.oracle-img.eu.org
@@ -187,7 +188,6 @@ lmt.mom
 harbor58.cf.123456.xyz
 gitlab.com
 yong.880805.xyz
-cn.vuejs.org
 www.ox.ac.uk
 journeys.com
 encryptedsni.com
@@ -197,4 +197,4 @@ helium.computer
 scalacube.com
 131.youxuan.cf.090227.xyz
 kick.com
-store.rg-adguard.net
+hentaiverse.org
