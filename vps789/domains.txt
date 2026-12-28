@@ -163,9 +163,11 @@ jquery.com
 99.co
 ahrefs.com
 rocketreach.co
+codeforces.com
 9mod.com
 www.trumpinternationalrealty.com
 i.loli.net
+bestcf.030101.xyz
 cdnjs.com
 tajikistan.mfa.gov.ua
 dx.doi.org
@@ -176,16 +178,15 @@ www.crazygames.fr
 avido.cf.3666888.xyz
 9.cf.3666888.xyz
 greim.no
-china-mobile.cname.cloudflare.468123.xyz
 www.trumpgolf.com
 www.dg22.top
 yx.oracle-img.eu.org
+registry.yarnpkg.com
 iphey.com
 lmt.mom
 harbor58.cf.123456.xyz
 gitlab.com
 yong.880805.xyz
-redis.io
 cn.vuejs.org
 www.ox.ac.uk
 journeys.com
@@ -197,4 +198,3 @@ scalacube.com
 131.youxuan.cf.090227.xyz
 kick.com
 store.rg-adguard.net
-warframe.market
