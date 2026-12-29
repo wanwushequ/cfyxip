@@ -143,7 +143,9 @@ investor.apple.com
 cloudflare.com
 www.visa.com.tw
 singapore.com
+www.hugedomains.com
 www.ox.ac.uk
+store.rg-adguard.net
 example.com
 gamebanana.com
 cloudflare.182682.xyz
@@ -157,14 +159,12 @@ cdn.fiatnorm.us.kg
 www.cloudflare.com
 digitalocean.com
 xn--b6gac.eu.org
-www.hugedomains.com
 unpkg.com
 tinyurl.com
 networksolutions.com
 codeforces.com
 help.kolet.com
 www.6i5.com
-store.rg-adguard.net
 registry.yarnpkg.com
 www.spaceship.com
 dash.cloudflare.com
@@ -174,6 +174,7 @@ gitlab.com
 fbi.gov
 store.ubi.com
 tajikistan.mfa.gov.ua
+dx.doi.org
 www.redboxtools.com
 keji.cf.3666888.xyz
 www.hdmoli.com
@@ -197,4 +198,3 @@ yd.hhhhh.eu.org
 alternativeto.net
 noc.one
 gateway.ipfsscan.io
-dx.doi.org
