@@ -55,6 +55,7 @@ academy.7shifts.com
 dianomi.com
 www.vmware.com
 m.iyf.tv
+www.ventusky.com
 adnjv.cf.3666888.xyz
 11.cf.3666888.xyz
 yg6.ygkkk.dpdns.org
@@ -68,7 +69,6 @@ down.anycast.mom
 kinsta.com
 use.fontawesome.com
 w3.org
-www.ventusky.com
 cf-cname.xingpingcn.top
 gh-proxy.com
 www.bis.gov
@@ -97,17 +97,17 @@ yg12.ygkkk.dpdns.org
 www.hdmoli.com
 www.xiaoshuofen.com
 www.bangbenjiaju.com
+www.giannidelprete.it
 1.cloudflare.19931110.xyz
 comet57.cf.090227.xyz
 midjourney.com
+cloudflare.seeck.cn
 cf.legspcpd.top
 networksolutions.com
 www.sloomb.com
 www.5199dy.com
 china-telecom.cname.cloudflare.468123.xyz
 yx.cf.090227.xyz
-www.giannidelprete.it
-cloudflare.seeck.cn
 uac.cf.3666888.xyz
 blog.cloudflare.com
 obsidian.md
@@ -115,10 +115,12 @@ cmcc.vvvv.ee
 constitution.congress.gov
 coreweave.com
 cdn.cf.3666888.xyz
+cfyx.qdqqd.com
 5.cf.3666888.xyz
 7.cf.3666888.xyz
 www.mlkj888.com
 hzytjy.cn
+cloudflare.468123.xyz
 prompt.gzcrtw.com
 cloudflare.com
 cdn.jwcmdr.top
@@ -126,7 +128,6 @@ doordash.com
 cd.cloudflare.19931110.xyz
 time.is
 cfvip.cf.3666888.xyz
-cfyx.qdqqd.com
 cdn.ddeed.de
 my.vultr.com
 cf.090227.xyz
@@ -135,11 +136,12 @@ youxuan.cf.3666888.xyz
 yg9.ygkkk.dpdns.org
 yg13.ygkkk.dpdns.org
 www.apnic.net
-cloudflare.468123.xyz
 api.cloudflare.com
 www.trumpgolf.com
 www.trumpinternationalrealty.com
+cdn.fiatnorm.us.kg
 cf.xreak.top
+cf.yj250.bond
 www.people.inc
 v.recipes
 api.uniapi.io
@@ -164,7 +166,6 @@ ct.hw.090227.xyz
 newsroom.avalara.com
 yx.oracle-img.eu.org
 registry.npmjs.org
-cf.yj250.bond
 curseforge.com
 nova21.cf.090227.xyz
 modrinth.com
@@ -191,7 +192,6 @@ avido.cf.3666888.xyz
 greim.no
 deepseek.com.hk
 www.dg22.top
-cdn.fiatnorm.us.kg
 iphey.com
 lmt.mom
 harbor58.cf.123456.xyz
