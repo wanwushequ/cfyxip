@@ -26,6 +26,7 @@ nexusmods.com
 www.mastervolt.com
 coreweave.com
 dianomi.com
+jobsdb.com
 youxuan.cf.090227.xyz
 cdn.cf.3666888.xyz
 jp.cf.3666888.xyz
@@ -93,6 +94,7 @@ cloudflare.19931110.xyz
 cloudflare-ip.mofashi.ltd
 www.5199dy.com
 cf.3666888.xyz
+www.mc.js.cool
 m.iyf.tv
 hfqek.cf.3666888.xyz
 cnllm.com
@@ -100,7 +102,6 @@ cdn.2x.nz
 nova21.cf.090227.xyz
 serviceshub.samsclub.com
 www.vmware.com
-jobsdb.com
 3.cf.3666888.xyz
 7.cf.3666888.xyz
 test.509666.xyz
@@ -112,10 +113,8 @@ images.chesscomfiles.com
 doordash.com
 kinsta.com
 delta68.cf.090227.xyz
-www.mc.js.cool
 yg11.ygkkk.dpdns.org
 vip.cf.3666888.xyz
-hzytjy.cn
 cfplus.255520.xyz
 mail.notion.com
 www.ntu.edu.sg
@@ -126,6 +125,7 @@ dynadot.com
 cfvip.cf.3666888.xyz
 qocu.cf.3666888.xyz
 4.cf.3666888.xyz
+hzytjy.cn
 uspto.gov
 www.vastnovel.com
 aimagazine.com
@@ -143,6 +143,7 @@ investor.apple.com
 cloudflare.com
 www.visa.com.tw
 singapore.com
+gitlab.com
 www.hugedomains.com
 www.ox.ac.uk
 store.rg-adguard.net
@@ -165,18 +166,18 @@ networksolutions.com
 codeforces.com
 help.kolet.com
 www.6i5.com
-registry.yarnpkg.com
 www.spaceship.com
 dash.cloudflare.com
 www.epicgames.com
 cdn.nodeimage.com
-gitlab.com
 fbi.gov
 store.ubi.com
 tajikistan.mfa.gov.ua
 dx.doi.org
 www.redboxtools.com
 keji.cf.3666888.xyz
+sg.cf.3666888.xyz
+yg7.ygkkk.dpdns.org
 www.hdmoli.com
 ct.hw.090227.xyz
 macked.app
@@ -184,6 +185,7 @@ cf.neko.cloudflaree.eu.org
 neko.cloudd.eu.org
 nodejs.org
 my.vultr.com
+registry.yarnpkg.com
 merlin.ns.cloudflare.com
 cd.cloudflare.19931110.xyz
 iphey.com
@@ -196,5 +198,3 @@ rocketreach.co
 challenges.cloudflare.com
 yd.hhhhh.eu.org
 alternativeto.net
-noc.one
-gateway.ipfsscan.io
