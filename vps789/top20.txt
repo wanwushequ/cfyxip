@@ -1,7 +1,6 @@
-162.159.198.1:443#VPS789优选域名 TOP20 | 12-29 08:40 | BestCF.pages.dev
+162.159.198.1:443#VPS789优选域名 TOP20 | 12-29 09:10 | BestCF.pages.dev
 chinwa.cf.090227.xyz:443#VPS789优选 | chinwa.cf.090227.xyz
 test.509666.xyz:443#VPS789优选 | test.509666.xyz
-cdns.doon.eu.org:443#VPS789优选 | cdns.doon.eu.org
 kickstarter.com:443#VPS789优选 | kickstarter.com
 staticdelivery.nexusmods.com:443#VPS789优选 | staticdelivery.nexusmods.com
 cf.130519.xyz:443#VPS789优选 | cf.130519.xyz
@@ -15,6 +14,7 @@ neko.cloudd.eu.org:443#VPS789优选 | neko.cloudd.eu.org
 cdn1.jwcmdr.top:443#VPS789优选 | cdn1.jwcmdr.top
 cf78z1.cf.090227.xyz:443#VPS789优选 | cf78z1.cf.090227.xyz
 cloudflare.182682.xyz:443#VPS789优选 | cloudflare.182682.xyz
+cdns.doon.eu.org:443#VPS789优选 | cdns.doon.eu.org
 ct.090227.xyz:443#VPS789优选 | ct.090227.xyz
 ip.skk.moe:443#VPS789优选 | ip.skk.moe
 mfa.gov.ua:443#VPS789优选 | mfa.gov.ua
