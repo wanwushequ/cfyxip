@@ -1,11 +1,11 @@
 chinwa.cf.090227.xyz
 cf-cname.xingpingcn.top
 test.509666.xyz
+www.wto.org
 kickstarter.com
 staticdelivery.nexusmods.com
 cf.130519.xyz
 p.etime.vip
-www.wto.org
 jobsdb.com
 uac.cf.3666888.xyz
 8.cf.3666888.xyz
@@ -13,7 +13,6 @@ ikankeji.com
 www.akasantech.com
 neko.cloudd.eu.org
 cdn1.jwcmdr.top
-cf78z1.cf.090227.xyz
 cloudflare.182682.xyz
 cdns.doon.eu.org
 ct.090227.xyz
@@ -44,6 +43,7 @@ cf.qq.ms
 funko.com
 www.deepl.com
 53.fs1.hubspotusercontent-na1.net
+cf78z1.cf.090227.xyz
 www.ntu.edu.sg
 openai.com
 cu.877774.xyz
@@ -61,7 +61,6 @@ adnjv.cf.3666888.xyz
 11.cf.3666888.xyz
 yg8.ygkkk.dpdns.org
 wppaunz.com
-www.galgamex.net
 dongbanghong.com
 prizepicks.com
 www.zendesk.com
@@ -96,6 +95,7 @@ da.mfa.gov.ua
 hfqek.cf.3666888.xyz
 china.mfa.gov.ua
 yg12.ygkkk.dpdns.org
+www.galgamex.net
 www.hdmoli.com
 www.xiaoshuofen.com
 www.bangbenjiaju.com
@@ -122,6 +122,7 @@ cfyx.qdqqd.com
 www.mlkj888.com
 hzytjy.cn
 cloudflare.468123.xyz
+www.trumpgolf.com
 prompt.gzcrtw.com
 cloudflare.com
 cf.yj250.bond
@@ -131,14 +132,12 @@ doordash.com
 time.is
 cfvip.cf.3666888.xyz
 cdn.ddeed.de
-my.vultr.com
 cf.090227.xyz
 www.udacity.com
 youxuan.cf.3666888.xyz
 7.cf.3666888.xyz
 yg9.ygkkk.dpdns.org
 www.apnic.net
-www.trumpgolf.com
 cf.xreak.top
 v.recipes
 api.uniapi.io
@@ -148,6 +147,7 @@ npmjs.com
 investor.apple.com
 zen-browser.app
 yd.hhhhh.eu.org
+my.vultr.com
 www.spaceship.com
 cloudflare.net
 icook.tw
@@ -166,10 +166,9 @@ yx.oracle-img.eu.org
 cdn.fiatnorm.us.kg
 registry.npmjs.org
 curseforge.com
-nova21.cf.090227.xyz
 modrinth.com
 yong.880805.xyz
-debot.ai
+vayyar.com
 cloudflare.tv
 99.co
 ahrefs.com
@@ -179,6 +178,7 @@ registry.yarnpkg.com
 i.loli.net
 cf.v8.longsays.com
 www.visa.com.tw
+dash.cloudflare.com
 bestcf.030101.xyz
 www.epicgames.com
 cdnjs.com
@@ -193,8 +193,8 @@ greim.no
 deepseek.com.hk
 api-scout.reflexapi.net
 iphey.com
+nova21.cf.090227.xyz
 lmt.mom
 harbor58.cf.123456.xyz
 videodelivery.net
 gitlab.com
-www.hugedomains.com
