@@ -1,5 +1,4 @@
 chinwa.cf.090227.xyz
-cf-cname.xingpingcn.top
 test.509666.xyz
 kickstarter.com
 staticdelivery.nexusmods.com
@@ -7,7 +6,6 @@ cf.130519.xyz
 p.etime.vip
 www.wto.org
 jobsdb.com
-uac.cf.3666888.xyz
 8.cf.3666888.xyz
 ikankeji.com
 www.akasantech.com
@@ -48,7 +46,6 @@ www.ntu.edu.sg
 openai.com
 cu.877774.xyz
 store.ubi.com
-cmcc.vvvv.ee
 linear.app
 cf.3666888.xyz
 nexusmods.com
@@ -90,6 +87,7 @@ cm.cf.090902.xyz
 cf.777791.xyz
 delta68.cf.090227.xyz
 cloudflare-ip.mofashi.ltd
+cf-cname.xingpingcn.top
 www.shopify.com
 cfsaas.080112.xyz
 da.mfa.gov.ua
@@ -112,8 +110,10 @@ www.5199dy.com
 china-telecom.cname.cloudflare.468123.xyz
 yx.cf.090227.xyz
 cd.cloudflare.19931110.xyz
+uac.cf.3666888.xyz
 blog.cloudflare.com
 obsidian.md
+cmcc.vvvv.ee
 constitution.congress.gov
 coreweave.com
 cdn.cf.3666888.xyz
@@ -124,7 +124,6 @@ hzytjy.cn
 cloudflare.468123.xyz
 prompt.gzcrtw.com
 cloudflare.com
-cf.yj250.bond
 www.people.inc
 cdn.jwcmdr.top
 doordash.com
@@ -138,8 +137,10 @@ youxuan.cf.3666888.xyz
 7.cf.3666888.xyz
 yg9.ygkkk.dpdns.org
 www.apnic.net
+api.cloudflare.com
 www.trumpgolf.com
 cf.xreak.top
+cf.yj250.bond
 v.recipes
 api.uniapi.io
 www.postman.com
@@ -158,9 +159,7 @@ serviceshub.samsclub.com
 jquery.com
 mogas.com
 cdnjs.cloudflare.com
-pt.btschool.club
 newsroom.avalara.com
-api.cloudflare.com
 www.trumpinternationalrealty.com
 yx.oracle-img.eu.org
 cdn.fiatnorm.us.kg
@@ -176,14 +175,15 @@ ahrefs.com
 rocketreach.co
 www.dwk.com
 registry.yarnpkg.com
+api-scout.reflexapi.net
 i.loli.net
 cf.v8.longsays.com
-www.visa.com.tw
+dash.cloudflare.com
 bestcf.030101.xyz
-www.epicgames.com
 cdnjs.com
 www.whoer.net
 tajikistan.mfa.gov.ua
+tinyurl.com
 www.crazygames.fr
 9mod.com
 avido.cf.3666888.xyz
@@ -191,10 +191,10 @@ avido.cf.3666888.xyz
 yg13.ygkkk.dpdns.org
 greim.no
 deepseek.com.hk
-api-scout.reflexapi.net
 iphey.com
 lmt.mom
 harbor58.cf.123456.xyz
 videodelivery.net
 gitlab.com
 www.hugedomains.com
+www.ox.ac.uk
