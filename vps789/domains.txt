@@ -9,7 +9,6 @@ yg12.ygkkk.dpdns.org
 www.blibli.com
 cf-cname.xingpingcn.top
 mfa.gov.ua
-cmcc.vvvv.ee
 linear.app
 spring.io
 www.mastervolt.com
@@ -33,6 +32,7 @@ www.maricopa.edu
 cf78z1.yx.cf.090227.xyz
 ip.skk.moe
 store.ubi.com
+cmcc.vvvv.ee
 coreweave.com
 dianomi.com
 www.mc.js.cool
@@ -153,6 +153,7 @@ adnjv.cf.3666888.xyz
 eteaf.cf.3666888.xyz
 www.hdmoli.com
 ct.hw.090227.xyz
+hzytjy.cn
 mail.zrf.me
 images.chesscomfiles.com
 video.ouo.chat
@@ -187,8 +188,8 @@ japan.com
 staticdelivery.nexusmods.com
 www.dentoncounty.gov
 www.ventusky.com
+cfdl.3666888.xyz
 7.cf.3666888.xyz
-hzytjy.cn
 www.itedev.com
 cm.edu.kg
 worldvectorlogo.com
@@ -197,4 +198,3 @@ curseforge.com
 xn--b6gac.eu.org
 cdn.nodeimage.com
 singapore.com
-yong.880805.xyz
