@@ -6,10 +6,12 @@ academy.7shifts.com
 jp.cf.3666888.xyz
 yg12.ygkkk.dpdns.org
 www.blibli.com
+cloudflare.182682.xyz
 cf-cname.xingpingcn.top
 mfa.gov.ua
 linear.app
 www.mastervolt.com
+jobsdb.com
 123.cf.3666888.xyz
 fw8je9.cf.3666888.xyz
 5.cf.3666888.xyz
@@ -21,14 +23,12 @@ china-telecom.cname.cloudflare.468123.xyz
 cf.468123.xyz
 cdn.2x.nz
 cfip-ct.stoeaves.us.ci
-cdn1.jwcmdr.top
 comet57.cf.090227.xyz
 kinsta.com
 cf.legspcpd.top
 cd.cloudflare.19931110.xyz
 www.maricopa.edu
 cf78z1.yx.cf.090227.xyz
-cloudflare.182682.xyz
 ip.skk.moe
 store.ubi.com
 coreweave.com
@@ -52,6 +52,7 @@ www.dg22.top
 www.akasantech.com
 funko.com
 cm.cf.090902.xyz
+cdn1.jwcmdr.top
 use.fontawesome.com
 cf78z1.cf.090227.xyz
 www.giannidelprete.it
@@ -67,6 +68,7 @@ www.jp.pima.gov
 w3.org
 sanwang.cf.3666888.xyz
 cf1s.cf.3666888.xyz
+cfyx.qdqqd.com
 8.cf.3666888.xyz
 cdn.7zz.cn
 www.carousell.sg
@@ -82,7 +84,6 @@ www.bis.gov
 youxuan.cf.090227.xyz
 cdn.cf.3666888.xyz
 vip.cf.3666888.xyz
-cfyx.qdqqd.com
 yg13.ygkkk.dpdns.org
 china-mobile.cname.cloudflare.468123.xyz
 cfgo.timelate.com
@@ -114,9 +115,7 @@ cdn.ddeed.de
 play.mc.js.cool
 spring.io
 cloudflare-ip.mofashi.ltd
-cf.877771.xyz
 tajikistan.mfa.gov.ua
-jobsdb.com
 3.cf.3666888.xyz
 9.cf.3666888.xyz
 11.cf.3666888.xyz
@@ -126,6 +125,7 @@ greim.no
 cfplus.255520.xyz
 cf.qq.ms
 cloudflare.com
+cf.877771.xyz
 www.galgamex.net
 53.fs1.hubspotusercontent-na1.net
 www.shopify.com
@@ -136,16 +136,19 @@ cfvip.cf.3666888.xyz
 www.postman.com
 oxylabs.io
 static.elfsight.com
+db-ip.com
 www.spaceship.com
 dash.cloudflare.com
 www.whoer.net
 fbi.gov
+dx.doi.org
 dnew.cc
 2.cf.3666888.xyz
 adnjv.cf.3666888.xyz
 eteaf.cf.3666888.xyz
 ct.hw.090227.xyz
 yd.hhhhh.eu.org
+yx.oracle-img.eu.org
 mail.zrf.me
 images.chesscomfiles.com
 video.ouo.chat
@@ -153,10 +156,10 @@ cloudflare.seeck.cn
 www.funko.com
 time.is
 gitlab.com
-dx.doi.org
 www.hugedomains.com
 sunkist.com
 leawo.org
+www.dwk.com
 support.communilink.net
 challenges.cloudflare.com
 yg3.ygkkk.dpdns.org
@@ -168,7 +171,7 @@ registry.npmjs.org
 kali.download
 shen6011.pages.dev
 assets.bizclikmedia.net
-db-ip.com
+tarkov-market.com
 obsidian.md
 cf.090227.xyz
 zabc.net
@@ -176,7 +179,7 @@ japan.com
 staticdelivery.nexusmods.com
 redis.io
 www.dentoncounty.gov
-constitution.congress.gov
+ippure.com
 www.ventusky.com
 www.meteorelectrical.com
 yg1.ygkkk.dpdns.org
@@ -194,7 +197,4 @@ yong.880805.xyz
 virtualcommtraining.verizon.com
 kwiat.com
 moodle.org
-ippure.com
 sellerlogic.com
-duggal.com
-absen.com
