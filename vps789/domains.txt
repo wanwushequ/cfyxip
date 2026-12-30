@@ -15,7 +15,6 @@ prompt.gzcrtw.com
 funko.com
 1.cloudflare.19931110.xyz
 cm.cf.090902.xyz
-cloudflare.seeck.cn
 www.carousell.sg
 cdns.doon.eu.org
 openai.com
@@ -47,6 +46,7 @@ play.mc.js.cool
 www.deepl.com
 cf.777791.xyz
 cdn.jwcmdr.top
+cloudflare.seeck.cn
 cf78z1.yx.cf.090227.xyz
 cf-cname.xingpingcn.top
 kickstarter.com
