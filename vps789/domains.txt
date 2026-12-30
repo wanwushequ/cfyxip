@@ -78,13 +78,11 @@ cf.xreak.top
 cf.777791.xyz
 cmcc.vvvv.ee
 www.nexusmods.com
-ct.090227.xyz
 cf.3666888.xyz
 www.bis.gov
 youxuan.cf.090227.xyz
 cdn.cf.3666888.xyz
 vip.cf.3666888.xyz
-yg13.ygkkk.dpdns.org
 china-mobile.cname.cloudflare.468123.xyz
 cfgo.timelate.com
 cfip-avg.stoeaves.us.ci
@@ -93,12 +91,14 @@ cdn1.jwcmdr.top
 midjourney.com
 delta68.cf.090227.xyz
 cu.877774.xyz
+ct.090227.xyz
 cf.v8.longsays.com
 kickstarter.com
 uac.cf.3666888.xyz
 hfqek.cf.3666888.xyz
 1.cf.3666888.xyz
 test.509666.xyz
+www.xiaoshuofen.com
 www.mfyx.cn
 101yaoye.com
 china-unicom.cname.cloudflare.468123.xyz
@@ -112,6 +112,7 @@ openai.com
 cfsaas.080112.xyz
 www.vmware.com
 avido.cf.3666888.xyz
+yg13.ygkkk.dpdns.org
 kniu.cc
 cdn.ddeed.de
 play.mc.js.cool
@@ -155,6 +156,7 @@ yd.hhhhh.eu.org
 mail.zrf.me
 images.chesscomfiles.com
 video.ouo.chat
+tarkov-market.com
 cloudflare.seeck.cn
 www.cloudflare.com
 www.funko.com
@@ -177,7 +179,6 @@ registry.npmjs.org
 kali.download
 shen6011.pages.dev
 assets.bizclikmedia.net
-tarkov-market.com
 obsidian.md
 cf.090227.xyz
 zabc.net
@@ -185,6 +186,7 @@ japan.com
 staticdelivery.nexusmods.com
 www.dentoncounty.gov
 www.ventusky.com
+7.cf.3666888.xyz
 hzytjy.cn
 www.itedev.com
 cm.edu.kg
@@ -196,5 +198,3 @@ xn--b6gac.eu.org
 cdn.nodeimage.com
 singapore.com
 yong.880805.xyz
-kwiat.com
-moodle.org
