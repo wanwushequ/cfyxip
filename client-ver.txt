@@ -1,9 +1,9 @@
 2dust/v2rayN|7.25.6|2026-10-11
 2dust/v2rayNG|2.3.15|2026-11-01
 666OS/ClashMac|27.1.9|2026-11-18
-Asterisk4Magisk/AsteriskBOX|1.2.7|2026-12-25
-Asterisk4Magisk/AsteriskMETA|1.3.6|2026-12-25
-Asterisk4Magisk/AsteriskNG|1.5.7|2026-12-25
+Asterisk4Magisk/AsteriskBOX|1.2.8|2026-12-30
+Asterisk4Magisk/AsteriskMETA|1.3.7|2026-12-30
+Asterisk4Magisk/AsteriskNG|1.5.8|2026-12-30
 CluvexStudio/ZedSecure|3.3.0|2026-12-14
 ExclaveNetwork/Exclave|0.17.86|2026-12-24
 GUI-for-Cores/GUI.for.Clash|2.0.0-dev|2026-12-27
@@ -53,7 +53,7 @@ htoay/Bettbox|ohos-v1.20.5|2026-12-22
 huawei=com.droi.tong|1.0.11.2|2026-12-22
 huawei=com.easy.hmos.abroad|1.02.60|2026-10-27
 huawei=com.ly.fluxway|0.0.5|2026-12-25
-huawei=com.tunbox.client|0.9.9.9|2026-12-29
+huawei=com.tunbox.client|1.0.0|2026-12-30
 huawei=org.xbgroup.clashbox|2.1.1|2026-12-16
 huixiao666/HarmonyOS-sing-box|1.1.5|2026-12-28
 ibigbug/clash-rs|0.14.1|2026-12-25
