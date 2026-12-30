@@ -112,7 +112,6 @@ openai.com
 cfsaas.080112.xyz
 www.vmware.com
 avido.cf.3666888.xyz
-yg13.ygkkk.dpdns.org
 kniu.cc
 cdn.ddeed.de
 play.mc.js.cool
@@ -135,6 +134,7 @@ cloudflare.net
 www.npmjs.com
 m.iyf.tv
 cfvip.cf.3666888.xyz
+yg13.ygkkk.dpdns.org
 db-ip.com
 www.postman.com
 www.dwk.com
@@ -152,11 +152,9 @@ sg.cf.3666888.xyz
 adnjv.cf.3666888.xyz
 eteaf.cf.3666888.xyz
 ct.hw.090227.xyz
-yd.hhhhh.eu.org
 mail.zrf.me
 images.chesscomfiles.com
 video.ouo.chat
-tarkov-market.com
 cloudflare.seeck.cn
 www.cloudflare.com
 www.funko.com
@@ -174,11 +172,13 @@ yg3.ygkkk.dpdns.org
 www.apnic.net
 zen-browser.app
 scalacube.com
+yd.hhhhh.eu.org
 www.chess.com
 registry.npmjs.org
 kali.download
 shen6011.pages.dev
 assets.bizclikmedia.net
+tarkov-market.com
 obsidian.md
 cf.090227.xyz
 zabc.net
