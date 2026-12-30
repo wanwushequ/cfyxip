@@ -145,6 +145,7 @@ dash.cloudflare.com
 www.whoer.net
 fbi.gov
 dx.doi.org
+constitution.congress.gov
 dnew.cc
 ippure.com
 sg.cf.3666888.xyz
@@ -166,6 +167,7 @@ gitlab.com
 redis.io
 www.hugedomains.com
 sunkist.com
+www.stayaka.com
 leawo.org
 www.meteorelectrical.com
 support.communilink.net
@@ -186,15 +188,13 @@ cf.090227.xyz
 zabc.net
 japan.com
 staticdelivery.nexusmods.com
+yong.880805.xyz
 www.dentoncounty.gov
 www.ventusky.com
 cfdl.3666888.xyz
 7.cf.3666888.xyz
-www.itedev.com
 cm.edu.kg
 worldvectorlogo.com
 my.vultr.com
 curseforge.com
 xn--b6gac.eu.org
-cdn.nodeimage.com
-singapore.com
