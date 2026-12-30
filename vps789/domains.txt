@@ -101,7 +101,6 @@ cdn.2x.nz
 nova21.cf.090227.xyz
 serviceshub.samsclub.com
 www.vmware.com
-adnjv.cf.3666888.xyz
 3.cf.3666888.xyz
 7.cf.3666888.xyz
 test.509666.xyz
@@ -124,6 +123,7 @@ pure.coupert.com
 dynadot.com
 cfvip.cf.3666888.xyz
 qocu.cf.3666888.xyz
+adnjv.cf.3666888.xyz
 ct.hw.090227.xyz
 hzytjy.cn
 uspto.gov
@@ -167,7 +167,8 @@ digitalocean.com
 xn--b6gac.eu.org
 unpkg.com
 networksolutions.com
-codeforces.com
+alternativeto.net
+noc.one
 my.vultr.com
 www.spaceship.com
 dash.cloudflare.com
@@ -180,7 +181,7 @@ dx.doi.org
 www.redboxtools.com
 keji.cf.3666888.xyz
 sg.cf.3666888.xyz
-4.cf.3666888.xyz
+yg1.ygkkk.dpdns.org
 www.hdmoli.com
 macked.app
 cf.neko.cloudflaree.eu.org
@@ -193,8 +194,7 @@ iphey.com
 lmt.mom
 hashi.sbs
 mvnrepository.com
+codeforces.com
 leawo.org
 challenges.cloudflare.com
-alternativeto.net
-noc.one
 youxuan.cf.123456.xyz
