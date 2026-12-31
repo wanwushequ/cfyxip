@@ -35,7 +35,7 @@ Siu-Leung/NekoPro|1.5.10|2026-12-24
 Starfie1d1272/Cexing|1.0.0|2026-12-23
 Starfie1d1272/zashboard|3.31.1|2026-12-23
 VOD-Studio/ArkClash|0.7.4|2026-12-20
-XTLS/Xray-core|26.12.22|2026-12-22
+XTLS/Xray-core|26.12.31|2026-12-31
 Zzz-IT/GoclashZ|2.0.1|2026-12-01
 appshubcc/Bettbox|1.20.6|2026-12-24
 chen08209/FlClash|0.9.7|2026-12-21
