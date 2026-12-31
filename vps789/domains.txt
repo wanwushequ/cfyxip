@@ -71,7 +71,6 @@ youxuan.cf.090227.xyz
 yg11.ygkkk.dpdns.org
 www.nexusmods.com
 cdn.7zz.cn
-cloudflare.468123.xyz
 www.akasantech.com
 prompt.gzcrtw.com
 131.youxuan.cf.090227.xyz
@@ -85,6 +84,7 @@ sanwang.cf.3666888.xyz
 vip.cf.3666888.xyz
 adnjv.cf.3666888.xyz
 chinwa.cf.090227.xyz
+cloudflare.468123.xyz
 cfgo.timelate.com
 www.carousell.sg
 cfip-avg.stoeaves.us.ci
@@ -121,6 +121,7 @@ www.npmjs.com
 11.cf.3666888.xyz
 yg9.ygkkk.dpdns.org
 www.hdmoli.com
+hzytjy.cn
 greim.no
 cfplus.255520.xyz
 cf.qq.ms
@@ -132,7 +133,6 @@ www.shopify.com
 m.iyf.tv
 cf1s.cf.3666888.xyz
 cfvip.cf.3666888.xyz
-hzytjy.cn
 www.dg22.top
 cdn.fiatnorm.us.kg
 db-ip.com
@@ -156,10 +156,8 @@ ct.hw.090227.xyz
 mail.zrf.me
 images.chesscomfiles.com
 video.ouo.chat
-www.maricopa.edu
 www.funko.com
 time.is
-www.hugedomains.com
 www.meteorelectrical.com
 support.communilink.net
 totoro.im
@@ -169,18 +167,15 @@ www.apnic.net
 zen-browser.app
 yd.hhhhh.eu.org
 registry.npmjs.org
-kali.download
 assets.bizclikmedia.net
 static.elfsight.com
 obsidian.md
-cf.090227.xyz
 zabc.net
 japan.com
 www.speedtest.net
 staticdelivery.nexusmods.com
 redis.io
 www.dentoncounty.gov
-dnew.cc
 npmjs.com
 ippure.com
 cdnjs.cloudflare.com
@@ -193,8 +188,13 @@ my.vultr.com
 example.com
 curseforge.com
 tarkov-market.com
+blog.646474.xyz
 www.cloudflare.com
 xn--b6gac.eu.org
 cdn.nodeimage.com
 singapore.com
 gitlab.com
+www.hugedomains.com
+sunkist.com
+kwiat.com
+moodle.org
