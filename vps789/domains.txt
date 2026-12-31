@@ -85,7 +85,6 @@ youxuan.cf.090227.xyz
 cdn.cf.3666888.xyz
 vip.cf.3666888.xyz
 cfgo.timelate.com
-www.dg22.top
 cfip-avg.stoeaves.us.ci
 lt.1930812.xyz
 cdn1.jwcmdr.top
@@ -105,6 +104,7 @@ www.mfyx.cn
 china-unicom.cname.cloudflare.468123.xyz
 china-mobile.cname.cloudflare.468123.xyz
 chinwa.cf.090227.xyz
+www.dg22.top
 yx.oracle-img.eu.org
 www.zendesk.com
 down.anycast.mom
@@ -116,7 +116,6 @@ avido.cf.3666888.xyz
 kniu.cc
 cdn.ddeed.de
 play.mc.js.cool
-doordash.com
 cloudflare-ip.mofashi.ltd
 tajikistan.mfa.gov.ua
 3.cf.3666888.xyz
@@ -135,7 +134,10 @@ cf.877771.xyz
 www.npmjs.com
 m.iyf.tv
 cfvip.cf.3666888.xyz
+cdn.fiatnorm.us.kg
 db-ip.com
+doordash.com
+cloudflare.seeck.cn
 modrinth.com
 www.postman.com
 www.dwk.com
@@ -159,7 +161,6 @@ mail.zrf.me
 images.chesscomfiles.com
 video.ouo.chat
 tarkov-market.com
-cloudflare.seeck.cn
 www.cloudflare.com
 www.funko.com
 time.is
@@ -169,6 +170,7 @@ www.hugedomains.com
 sunkist.com
 www.stayaka.com
 leawo.org
+www.meteorelectrical.com
 support.communilink.net
 challenges.cloudflare.com
 totoro.im
@@ -191,10 +193,8 @@ yong.880805.xyz
 www.dentoncounty.gov
 npmjs.com
 www.ventusky.com
-www.meteorelectrical.com
 cdnjs.cloudflare.com
 7.cf.3666888.xyz
 cm.edu.kg
 worldvectorlogo.com
 my.vultr.com
-curseforge.com
