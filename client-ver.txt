@@ -93,8 +93,8 @@ xiaobaigroup/ClashBox|1.7.4|2026-04-02
 xiaoli8571/NekoBox4Harmony|2.7.0|2026-11-01
 xiaoli8571/TunBox|1.0.0|2026-12-29
 xinggaoya/sing-box-windows|2.5.0|2026-12-11
-xishang0128/sparkle|1.26.11|2026-12-01
-yabi-zzh/HoKit|2.2.0|2026-12-20
+xishang0128/sparkle|1.26.12|2026-12-31
+yabi-zzh/HoKit|2.2.2|2026-12-31
 yanue/v2rayu|5.4.2|2026-12-23
 yaog6700-bit/Swell-Proxy|5.0.3|2026-12-01
 yichya/openwrt-xray|26.12.22|2026-12-23
