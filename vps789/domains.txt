@@ -69,6 +69,7 @@ nova21.cf.090227.xyz
 delta68.cf.090227.xyz
 cloudflare-ip.mofashi.ltd
 cdns.doon.eu.org
+tajikistan.mfa.gov.ua
 www.wto.org
 guide.for.edu.sg
 sg.cf.3666888.xyz
@@ -77,6 +78,7 @@ vip.cf.3666888.xyz
 2.cf.3666888.xyz
 10.cf.3666888.xyz
 yg12.ygkkk.dpdns.org
+yg13.ygkkk.dpdns.org
 wppaunz.com
 www.xiaoshuofen.com
 kniu.cc
@@ -109,9 +111,7 @@ kinsta.com
 cf.legspcpd.top
 azul.com
 www.udacity.com
-tajikistan.mfa.gov.ua
 youxuan.cf.090227.xyz
-yg13.ygkkk.dpdns.org
 101yaoye.com
 chinwa.cf.090227.xyz
 cfplus.255520.xyz
@@ -174,7 +174,6 @@ s.bookcdn.com
 merlin.ns.cloudflare.com
 i.111666.best
 gateway.ipfsscan.io
-cf.877771.xyz
 cdn.nodeimage.com
 constitution.congress.gov
 sunkist.com
@@ -193,6 +192,7 @@ i.loli.net
 dash.cloudflare.com
 cloudflare.net
 v.recipes
+cf.877771.xyz
 racerseseries.sky.com
 jquery.com
 www.crazygames.fr
