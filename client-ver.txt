@@ -27,7 +27,7 @@ MetaCubeX/mihomo|1.19.36|2026-12-24
 Nemu-x/SlothClash|1.1.0|2026-12-30
 Openwrt-Passwall/openwrt-passwall|26.12.26-1|2026-12-26
 Openwrt-Passwall/openwrt-passwall2|26.12.1-1|2026-12-01
-PhoenixNil/XrayUI-dev|2.0.0|2026-12-09
+PhoenixNil/XrayUI-dev|2.0.1|2026-12-31
 RoperYoung/clash-mihomo-for-haymonyos|2.11.27-meta-harmony-r1|2026-05-25
 SagerNet/sing-box|1.14.13|2026-12-31
 Sitoi/ClashBar|0.3.7|2026-12-24
