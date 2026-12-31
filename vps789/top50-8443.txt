@@ -1,4 +1,4 @@
-162.159.198.1:8443#VPS789优选域名 TOP50 | 12-31 11:10 | BestCF.pages.dev
+162.159.198.1:8443#VPS789优选域名 TOP50 | 12-31 11:40 | BestCF.pages.dev
 www.wto.org:8443#VPS789优选 | www.wto.org
 cloudflare.182682.xyz:8443#VPS789优选 | cloudflare.182682.xyz
 yg6.ygkkk.dpdns.org:8443#VPS789优选 | yg6.ygkkk.dpdns.org
@@ -34,6 +34,7 @@ cf.legspcpd.top:8443#VPS789优选 | cf.legspcpd.top
 cd.cloudflare.19931110.xyz:8443#VPS789优选 | cd.cloudflare.19931110.xyz
 cf78z1.yx.cf.090227.xyz:8443#VPS789优选 | cf78z1.yx.cf.090227.xyz
 ip.skk.moe:8443#VPS789优选 | ip.skk.moe
+cu.877774.xyz:8443#VPS789优选 | cu.877774.xyz
 store.ubi.com:8443#VPS789优选 | store.ubi.com
 tajikistan.mfa.gov.ua:8443#VPS789优选 | tajikistan.mfa.gov.ua
 coreweave.com:8443#VPS789优选 | coreweave.com
@@ -48,5 +49,4 @@ china.mfa.gov.ua:8443#VPS789优选 | china.mfa.gov.ua
 img.css.sd:8443#VPS789优选 | img.css.sd
 cnllm.com:8443#VPS789优选 | cnllm.com
 www.mlkj888.com:8443#VPS789优选 | www.mlkj888.com
-cloudflare.468123.xyz:8443#VPS789优选 | cloudflare.468123.xyz
 162.159.197.1:8443#VPS789优选域名 | 分享免费优选网 BestCF.pages.dev
