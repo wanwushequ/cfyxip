@@ -29,7 +29,6 @@ comet57.cf.090227.xyz
 kinsta.com
 cf.legspcpd.top
 cd.cloudflare.19931110.xyz
-www.maricopa.edu
 cf78z1.yx.cf.090227.xyz
 ip.skk.moe
 store.ubi.com
@@ -65,7 +64,6 @@ cdns.doon.eu.org
 www.udacity.com
 fn.130519.xyz
 cf.130519.xyz
-cmcc.vvvv.ee
 gh-proxy.com
 nexusmods.com
 www.jp.pima.gov
@@ -81,6 +79,8 @@ prompt.gzcrtw.com
 www.deepl.com
 cf.xreak.top
 cf.777791.xyz
+www.maricopa.edu
+cmcc.vvvv.ee
 cf.3666888.xyz
 www.bis.gov
 youxuan.cf.090227.xyz
@@ -97,6 +97,7 @@ ct.090227.xyz
 cf.v8.longsays.com
 kickstarter.com
 uac.cf.3666888.xyz
+adnjv.cf.3666888.xyz
 hfqek.cf.3666888.xyz
 1.cf.3666888.xyz
 test.509666.xyz
@@ -114,7 +115,6 @@ www.leics.police.uk
 openai.com
 cfsaas.080112.xyz
 avido.cf.3666888.xyz
-adnjv.cf.3666888.xyz
 kniu.cc
 cdn.ddeed.de
 play.mc.js.cool
@@ -132,10 +132,8 @@ cf.877771.xyz
 www.npmjs.com
 m.iyf.tv
 cfvip.cf.3666888.xyz
-9.cf.3666888.xyz
 www.dg22.top
 cdn.fiatnorm.us.kg
-db-ip.com
 cloudflare.seeck.cn
 modrinth.com
 www.postman.com
@@ -143,6 +141,7 @@ www.dwk.com
 oxylabs.io
 static.elfsight.com
 dash.cloudflare.com
+www.ntu.edu.sg
 cloudflare.net
 www.whoer.net
 fbi.gov
@@ -158,6 +157,7 @@ ct.hw.090227.xyz
 hzytjy.cn
 mail.zrf.me
 images.chesscomfiles.com
+db-ip.com
 video.ouo.chat
 tarkov-market.com
 www.cloudflare.com
@@ -166,6 +166,7 @@ time.is
 gitlab.com
 www.hugedomains.com
 www.stayaka.com
+sellerlogic.com
 www.meteorelectrical.com
 support.communilink.net
 challenges.cloudflare.com
@@ -189,6 +190,7 @@ www.dentoncounty.gov
 npmjs.com
 cdnjs.cloudflare.com
 7.cf.3666888.xyz
+9.cf.3666888.xyz
 cm.edu.kg
 worldvectorlogo.com
 my.vultr.com
@@ -196,5 +198,3 @@ curseforge.com
 doordash.com
 xn--b6gac.eu.org
 cdn.nodeimage.com
-singapore.com
-yong.880805.xyz
