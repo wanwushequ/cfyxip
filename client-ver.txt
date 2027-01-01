@@ -6,7 +6,7 @@ Asterisk4Magisk/AsteriskBOX|1.2.9|2026-12-31
 Asterisk4Magisk/AsteriskMETA|1.3.9|2026-12-31
 Asterisk4Magisk/AsteriskNG|1.5.9|2026-12-31
 CluvexStudio/ZedSecure|3.3.0|2026-12-14
-Efah-Dev/NextBox|3.1.0|2026-12-29
+Efah-Dev/NextBox|3.1.1|2027-01-02
 ExclaveNetwork/Exclave|0.17.86|2026-12-24
 GUI-for-Cores/GUI.for.Clash|2.0.0-dev|2026-12-27
 GUI-for-Cores/GUI.for.SingBox|2.0.0-dev|2026-12-27
