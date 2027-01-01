@@ -1,4 +1,4 @@
-162.159.198.1:443#VPS789优选域名 TOP50 | 01-02 06:40 | BestCF.pages.dev
+162.159.198.1:443#VPS789优选域名 TOP50 | 01-02 07:10 | BestCF.pages.dev
 www.mfyx.cn:443#VPS789优选 | www.mfyx.cn
 kickstarter.com:443#VPS789优选 | kickstarter.com
 www.bis.gov:443#VPS789优选 | www.bis.gov
@@ -8,6 +8,7 @@ cf.468123.xyz:443#VPS789优选 | cf.468123.xyz
 cfplus.255520.xyz:443#VPS789优选 | cfplus.255520.xyz
 cf-cname.xingpingcn.top:443#VPS789优选 | cf-cname.xingpingcn.top
 cu.877774.xyz:443#VPS789优选 | cu.877774.xyz
+coreweave.com:443#VPS789优选 | coreweave.com
 www.crazygames.fr:443#VPS789优选 | www.crazygames.fr
 m.iyf.tv:443#VPS789优选 | m.iyf.tv
 sg.cf.3666888.xyz:443#VPS789优选 | sg.cf.3666888.xyz
@@ -22,7 +23,6 @@ www.shopify.com:443#VPS789优选 | www.shopify.com
 staticdelivery.nexusmods.com:443#VPS789优选 | staticdelivery.nexusmods.com
 gh-proxy.com:443#VPS789优选 | gh-proxy.com
 www.mastervolt.com:443#VPS789优选 | www.mastervolt.com
-coreweave.com:443#VPS789优选 | coreweave.com
 jobsdb.com:443#VPS789优选 | jobsdb.com
 cf.cf.3666888.xyz:443#VPS789优选 | cf.cf.3666888.xyz
 cfvip.cf.3666888.xyz:443#VPS789优选 | cfvip.cf.3666888.xyz

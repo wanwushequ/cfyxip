@@ -7,6 +7,7 @@ cf.468123.xyz
 cfplus.255520.xyz
 cf-cname.xingpingcn.top
 cu.877774.xyz
+coreweave.com
 www.crazygames.fr
 m.iyf.tv
 sg.cf.3666888.xyz
@@ -21,7 +22,6 @@ www.shopify.com
 staticdelivery.nexusmods.com
 gh-proxy.com
 www.mastervolt.com
-coreweave.com
 jobsdb.com
 cf.cf.3666888.xyz
 cfvip.cf.3666888.xyz
@@ -76,6 +76,7 @@ yg8.ygkkk.dpdns.org
 uspto.gov
 china-mobile.cname.cloudflare.468123.xyz
 cloudflare.468123.xyz
+www.blibli.com
 cdn.ddeed.de
 cf.qq.ms
 cf.777791.xyz
@@ -126,6 +127,7 @@ fw8je9.cf.3666888.xyz
 www.visa.com.hk
 npmjs.com
 avido.cf.3666888.xyz
+adnjv.cf.3666888.xyz
 3.cf.3666888.xyz
 api.producthunt.com
 azul.com
@@ -136,8 +138,6 @@ mogas.com
 sanwang.cf.3666888.xyz
 cf.090227.xyz
 cloudflare.net
-adnjv.cf.3666888.xyz
-www.blibli.com
 www.giannidelprete.it
 rargb.to
 yfvsdf.cf.3666888.xyz
@@ -147,11 +147,13 @@ obsidian.md
 dash.cloudflare.com
 cmcc.vvvv.ee
 www.stayaka.com
+cdnjs.cloudflare.com
 newsroom.avalara.com
 cloudflare.com
 api2-ide.imgnxa.com
 smapi.xystem138.com
 www.leics.police.uk
+pt.btschool.club
 www.people.inc
 cloudflare.182682.xyz
 icook.tw
@@ -161,7 +163,6 @@ www.speedtest.net
 www.hugedomains.com
 racerseseries.sky.com
 hostinger.com
-cdnjs.cloudflare.com
 uac.cf.3666888.xyz
 www.hdmoli.com
 mail.murata.com
@@ -197,4 +198,3 @@ my.vultr.com
 opencode.ai
 xn--b6gac.eu.org
 time.is
-cdn.555586.xyz
