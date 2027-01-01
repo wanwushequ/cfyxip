@@ -69,6 +69,7 @@ nova21.cf.090227.xyz
 delta68.cf.090227.xyz
 cloudflare-ip.mofashi.ltd
 cdns.doon.eu.org
+cu.877774.xyz
 tajikistan.mfa.gov.ua
 www.wto.org
 guide.for.edu.sg
@@ -79,7 +80,6 @@ vip.cf.3666888.xyz
 10.cf.3666888.xyz
 yg12.ygkkk.dpdns.org
 yg13.ygkkk.dpdns.org
-wppaunz.com
 www.xiaoshuofen.com
 kniu.cc
 ct.hw.090227.xyz
@@ -99,6 +99,7 @@ cdn.cf.3666888.xyz
 5.cf.3666888.xyz
 china.mfa.gov.ua
 yg8.ygkkk.dpdns.org
+wppaunz.com
 www.hdmoli.com
 www.mlkj888.com
 www.bangbenjiaju.com
@@ -158,6 +159,7 @@ registry.yarnpkg.com
 www.whatismyip.com
 redis.io
 www.npmjs.com
+www.crazygames.fr
 cdnjs.cloudflare.com
 cdn.555586.xyz
 9.cf.3666888.xyz
@@ -180,21 +182,19 @@ encryptedsni.com
 hostinger.com
 www.elysee.fr
 challenges.cloudflare.com
+yg2.ygkkk.dpdns.org
 yg3.ygkkk.dpdns.org
 www.donaldjtrump.com
 lt.zhuqq.qzz.io
 yd.hhhhh.eu.org
-macked.app
 static.elfsight.com
+www.spaceship.com
 i.loli.net
+visa.com
 dash.cloudflare.com
 cloudflare.net
 v.recipes
 cf.877771.xyz
-www.speedtest.net
 cmcc.vvvv.ee
 racerseseries.sky.com
 jquery.com
-www.crazygames.fr
-uptimerobot.com
-adnjv.cf.3666888.xyz
