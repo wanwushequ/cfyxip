@@ -156,7 +156,6 @@ codeforces.com
 webn.cc
 registry.yarnpkg.com
 www.whatismyip.com
-www.speedtest.net
 redis.io
 www.npmjs.com
 cdnjs.cloudflare.com
@@ -178,7 +177,6 @@ cdn.nodeimage.com
 constitution.congress.gov
 sunkist.com
 encryptedsni.com
-aftership.com
 hostinger.com
 www.elysee.fr
 challenges.cloudflare.com
@@ -189,12 +187,14 @@ yd.hhhhh.eu.org
 macked.app
 static.elfsight.com
 i.loli.net
-visa.com
 dash.cloudflare.com
 cloudflare.net
 v.recipes
 cf.877771.xyz
+www.speedtest.net
 cmcc.vvvv.ee
 racerseseries.sky.com
 jquery.com
 www.crazygames.fr
+uptimerobot.com
+adnjv.cf.3666888.xyz
