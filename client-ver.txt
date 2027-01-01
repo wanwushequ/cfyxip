@@ -5,6 +5,7 @@ Asterisk4Magisk/AsteriskBOX|1.2.9|2026-12-31
 Asterisk4Magisk/AsteriskMETA|1.3.9|2026-12-31
 Asterisk4Magisk/AsteriskNG|1.5.9|2026-12-31
 CluvexStudio/ZedSecure|3.3.0|2026-12-14
+Efah-Dev/NextBox|3.1.0|2026-12-29
 ExclaveNetwork/Exclave|0.17.86|2026-12-24
 GUI-for-Cores/GUI.for.Clash|2.0.0-dev|2026-12-27
 GUI-for-Cores/GUI.for.SingBox|2.0.0-dev|2026-12-27
@@ -27,6 +28,7 @@ MetaCubeX/mihomo|1.19.36|2026-12-24
 Nemu-x/SlothClash|1.1.0|2026-12-30
 Openwrt-Passwall/openwrt-passwall|27.1.1-1|2027-01-01
 Openwrt-Passwall/openwrt-passwall2|27.1.1-1|2027-01-01
+Own716/OwnBoxForAndroid|27.1.1|2027-01-01
 PhoenixNil/XrayUI-dev|2.0.1|2026-12-31
 RoperYoung/clash-mihomo-for-haymonyos|2.11.27-meta-harmony-r1|2026-05-25
 SagerNet/sing-box|1.14.13|2026-12-31
@@ -73,6 +75,7 @@ popsiclelmlm/Hey|1.3.5|2026-09-22
 qr243vbi/nekobox|5.11.28.3|2026-08-27
 reF1nd/sing-box-releases|1.14.12-reF1nd|2026-12-30
 richerfu/Paws|1.2.0|2026-10-16
+riftglow/Rift|0.2.49|2027-01-01
 shadowsocks/shadowsocks-android|5.3.5-nightly|2026-02-10
 shadowsocks/shadowsocks-rust|1.25.0|2026-08-27
 shadowsocks/shadowsocks-windows|4.4.1.0|2022-02-08
