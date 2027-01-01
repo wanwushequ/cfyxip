@@ -40,7 +40,7 @@ Starfie1d1272/zashboard|3.31.1|2026-12-23
 VOD-Studio/ArkClash|0.7.4|2026-12-20
 XTLS/Xray-core|26.12.31|2026-12-31
 Zzz-IT/GoclashZ|2.0.1|2026-12-01
-appshubcc/Bettbox|1.20.6|2026-12-24
+appshubcc/Bettbox|1.20.7|2027-01-01
 chen08209/FlClash|0.9.7|2026-12-21
 clash-verge-rev/clash-verge-rev|2.6.0|2026-12-15
 dododook/FlowZ|4.3.3|2026-08-26
