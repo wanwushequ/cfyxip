@@ -82,7 +82,7 @@ snakem982/Pandora-Box|1.0.27|2026-12-19
 songzhengpei/Slclash|2.3.3|2026-12-30
 starifly/NekoBoxForAndroid|1.4.2-rev-24|2026-08-22
 throneproj/Throne|1.5.1|2027-01-01
-throneproj/ThroneForAndroid|2.2.1|2027-01-01
+throneproj/ThroneForAndroid|2.2.0|2026-12-29
 tljk/FlClash-ohos|0.8.99+2026121201|2026-12-12
 v2fly/v2ray-core|5.53.0|2026-08-03
 v2rayA/v2rayA|2.5.18|2026-12-17
