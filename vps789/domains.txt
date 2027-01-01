@@ -20,6 +20,7 @@ cdns.doon.eu.org
 www.shopify.com
 staticdelivery.nexusmods.com
 gh-proxy.com
+www.mastervolt.com
 coreweave.com
 jobsdb.com
 cf.cf.3666888.xyz
@@ -112,7 +113,6 @@ cnllm.com
 www.dg22.top
 cfip-avg.stoeaves.us.ci
 cloudflare.seeck.cn
-www.mastervolt.com
 digitalocean.com
 cloudflare-ip.mofashi.ltd
 serviceshub.samsclub.com
@@ -124,6 +124,7 @@ qocu.cf.3666888.xyz
 openai.com
 fw8je9.cf.3666888.xyz
 www.visa.com.hk
+npmjs.com
 avido.cf.3666888.xyz
 3.cf.3666888.xyz
 api.producthunt.com
@@ -135,6 +136,7 @@ mogas.com
 sanwang.cf.3666888.xyz
 cf.090227.xyz
 cloudflare.net
+adnjv.cf.3666888.xyz
 www.blibli.com
 www.giannidelprete.it
 rargb.to
@@ -164,13 +166,14 @@ uac.cf.3666888.xyz
 www.hdmoli.com
 mail.murata.com
 top-fast.cf.3666888.xyz
+static.elfsight.com
 stonexbullion.com
 xx.knit.bid
 yg3.ygkkk.dpdns.org
 www.trumpinternationalrealty.com
-codexradar.com
 www.proxyrarbg.to
 www.spaceship.com
+ping.pe
 bestcf.030101.xyz
 www.whatismyip.com
 fbi.gov
@@ -183,18 +186,15 @@ uptimerobot.com
 easylist.to
 keji.cf.3666888.xyz
 vip.cf.3666888.xyz
-adnjv.cf.3666888.xyz
 yg2.ygkkk.dpdns.org
 www.mlkj888.com
 elron.ee
 api.cloudflare.com
 oxylabs.io
+codexradar.com
 nodejs.org
 my.vultr.com
 opencode.ai
 xn--b6gac.eu.org
 time.is
 cdn.555586.xyz
-dns.163189.xyz
-worldvectorlogo.com
-rarbg.proxyninja.org
