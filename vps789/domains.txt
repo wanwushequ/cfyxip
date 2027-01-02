@@ -28,7 +28,6 @@ cf.cf.3666888.xyz
 cfvip.cf.3666888.xyz
 yg6.ygkkk.dpdns.org
 yg13.ygkkk.dpdns.org
-www.xiaoshuofen.com
 www.bangbenjiaju.com
 china-telecom.cname.cloudflare.468123.xyz
 cfgo.timelate.com
@@ -53,6 +52,7 @@ test.509666.xyz
 yg9.ygkkk.dpdns.org
 yg12.ygkkk.dpdns.org
 www.nexusmods.com
+www.xiaoshuofen.com
 kniu.cc
 ct.hw.090227.xyz
 chinwa.cf.090227.xyz
